@@ -1,0 +1,578 @@
+{
+  "date": "2026-11-30",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 11/29 约 08:05，即 UTC 11/29 00:05）至本期（11/30 约 08:05，UTC 11/30 00:05），约 24 小时，覆盖欧美周日（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 150 条标题。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：周日标题约 150 条（上期约 137 条），体育、网购促销和英国本地新闻占比仍高，但西班牙大选结果、以色列组阁、黄仁勋听证、海湾局势与多起网络攻击均有实质新内容。需注意：第 1 条席位为接近最终的计票数，各来源略有差异；第 4 条星链指控来自匿名来源且遭 SpaceX 否认，胡塞战果为单方声明；第 5 条中大学理事会与 RuneScape 部分各为单一来源；第 6 条为单一来源。本窗口之后关注：12/1 黄仁勋众议院闭门质询与参院民主党领袖投票（范霍伦对舒默）、12/2 英伟达总法律顾问作证、12/3 参院银行委员会公开听证、12/6 艾森科特组阁期限、DWP 服务恢复与周一付款、西班牙 PP 与 Vox 组阁谈判、United Fidelity 周一国会简报、12 月 8–9 日美联储议息。",
+  "vsYesterday": "相对上一期（11/29）：续报：西班牙大选结果揭晓——人民党居首、与极右翼 Vox 合计过半，桑切斯认输（上期仅有选前分析）；以色列内塔尼亚胡—艾森科特周日会谈未达成协议、暂无后续会谈；黄仁勋本周国会听证日程确定（周二闭门、周四公开），CNBC 称美方新规堵住海外租用算力漏洞；海湾——SpaceX 否认《华邮》星链报道并要求撤稿，胡塞称袭击吉达港和天然气设施，巴基斯坦宣布派兵沙特；英国 DWP 内部系统恢复、对外仍离线，另有美国大学理事会疑遭 AI 协助入侵、《RuneScape》泄露。新话题：美国 United Fidelity Bank 倒闭（2024 年以来最大）；瑞士公投放宽武器出口。缅甸空袭死亡人数升至至少 70 人（半岛电视台）列入索引；维州、台湾选举后续评论列入索引；AI 加密传闻、Anthropic「破坏」否认、COP31、Anthropic IPO、深圳会晤、黎曼猜想本窗口无实质新进展（卫报一篇专题提到数学界对 AI 解题浪潮的焦虑，列入索引）；巴基斯坦俾路支省 11 名矿工遇害、刚果（金）M23 新一轮暴力、克里特岛两天约 2000 名移民抵达、布克尔威胁海地帮派、杜特尔特国际刑事法院审判即将开始、范霍伦挑战舒默参院多数党领袖之位（12/1 投票）、谷歌比利时数据中心因无证施工停工等列入索引。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：欧洲政治",
+      "title": "西班牙大选：人民党（PP）居首、与极右翼呼声党（Vox）合计过半，桑切斯认输、八年执政结束；极右翼有望自 1975 年佛朗哥去世后首次进入西班牙全国政府，特朗普称「好消息」",
+      "facts": [
+        "结果：卫报称，截至周日（11/29）午夜计票逾 99.5%，PP 预计获 132 席、桑切斯的工人社会党（PSOE）116 席、Vox 52 席、左翼「广泛阵线」10 席；PP 与 Vox 合计 184 席，超过 350 席众议院过半所需的 176 席（卫报直播把 UPN-PP 计入后右翼阵营为 186 席）。较早时（计票约 92%）半岛电视台与 CNBC（援引路透）报出的数字为 PP 134、PSOE 115、Vox 53；Vox 2023 年为 33 席。最终席位以官方结果为准。",
+        "投票率：卫报称超过 78%，为 40 年来最高；半岛电视台援引内政部称，截至当地时间 20 时投票站关闭时投票率为 79.1%（两处口径不一）。",
+        "认输与表态：卫报、CNBC（援引西班牙官方通讯社 EFE）称桑切斯致电 PP 领袖费霍祝贺其胜选；桑切斯称这是西班牙「悲伤的一天」，但「我们所代表的开放、宽容、进步的西班牙今晚不会结束……不要放弃，坚持住」。费霍称「伟大的胜利带来巨大的责任」，将「为所有西班牙人执政」，并打断高喊「把桑切斯送进监狱」的支持者说「那已经过去了」。Vox 领袖阿瓦斯卡尔称「任务完成」。",
+        "下一步：卫报直播称 PP 需与 Vox 组成联合政府，新议会将于圣诞节前首次开会、新首相预计 1 月产生；半岛电视台称路透此前援引的分析人士认为 Vox 也可能在不担任部长职务的情况下支持 PP 少数政府，PP 目前已在四个大区与 Vox 共治。",
+        "背景：卫报称桑切斯 10 月在 PP、Vox 与加泰罗尼亚独立派 Junts 否决其住房法案后宣布提前大选；9 月一名 87 岁老人因无力承担投资基金要求的 230% 涨租被逐出马德里住所，引发全国抗议；10 月底第二起致命铁路事故造成 69 人死亡；夏季休达约 8 万人从摩洛哥越境（CNBC 称逾 7 万）；其身边人士涉腐败调查。CNBC 称西班牙三季度 GDP 同比增长 2.7%，但 10 月通胀 4.9%、11 月初值 4.1%，过去十年房价近乎翻倍。",
+        "国际反应：特朗普称结果是「好消息……他干得很糟，活该输」；CNBC 称桑切斯曾在北约开支、加沙及拒绝美军使用西班牙基地对伊朗作战等问题上与特朗普冲突，特朗普一度威胁切断与西班牙的「所有贸易」。卫报直播称意大利总理梅洛尼、法国的勒庞和匈牙利前总理欧尔班祝贺 Vox 取得突破。",
+        "政策分歧：CNBC 称 PP 主张废除 2023 年住房法和租金上限、延长核电站寿命、替换对大型数据中心的可再生能源要求；Vox 也要废除住房法并让西班牙公民优先获得补贴住房；两党在移民上存在张力，2024 年 Vox 曾因无人陪伴移民儿童安置问题退出多个大区联合政府。"
+      ],
+      "readingA": "这是住房与生活成本危机、腐败调查、移民和铁路事故叠加下对执政八年的桑切斯的清算；随着法国、意大利、希腊、波兰明年选举，西班牙右转被视为欧洲「选举超级周期」的开端，中左翼在欧洲理事会更显孤立。",
+      "readingB": "右翼胜选不等于对极右翼议程的明确授权：PSOE 仍拿下 116 席、投票率创 40 年新高，PP 与 Vox 在移民、欧盟一体化和北约等议题上分歧明显（CNBC），Vox 入阁还是外部支持、政府能否稳定都未定。",
+      "disagree": "选民主要是在惩罚桑切斯和「桑切斯主义」，还是在认可 Vox 的移民与住房优先主张；Vox 是正式入阁还是只提供议会支持。",
+      "synthesis": "确定的是：PP 第一、PP+Vox 超过 176 席、桑切斯已认输。不确定的是联合政府形式与政策取向，答案要等 12 月新议会开会和随后的首相授权投票。",
+      "unknown": "最终官方席位；PP 与 Vox 的组阁谈判形式与时间表；Vox 会获得哪些部委；对西班牙与美国、欧盟关系（包括基地使用）的具体影响；桑切斯是否继续领导 PSOE。",
+      "confidence": "高（卫报、半岛电视台、CNBC 对胜负与大致席位一致）；席位细数与投票率存在小幅口径差异；对组阁形式的判断：中。",
+      "sources": [
+        {
+          "label": "卫报：西班牙右翼政党赢得议会多数，桑切斯时代结束",
+          "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+        },
+        {
+          "label": "卫报直播：桑切斯认输，称这是西班牙「悲伤的一夜」",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+        },
+        {
+          "label": "半岛电视台：右翼与极右翼政党将赢得西班牙大选",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+        },
+        {
+          "label": "CNBC：桑切斯认输，选举或令马德里向华盛顿靠拢",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：以色列政治",
+      "title": "内塔尼亚胡与艾森科特周日会谈约两小时，联合声明称「务实」、双方「寻求弥合重大分歧」；以媒称不再安排后续会谈，艾森科特转而与本阵营政党组阁，称利库德可「在政府组成后加入」",
+      "facts": [
+        "会谈：半岛电视台称两人周日在特拉维夫会谈两小时，是本月第二次会面（第一次被描述为对艾森科特的安全简报）；NPR 称会谈以安全简报开始，随后讨论「组建全国团结政府」。联合声明：「讨论是务实的，双方都在寻求弥合彼此之间的重大分歧。」",
+        "结果：半岛电视台称艾森科特发言人证实双方没有计划进一步会谈；以色列第 12 频道引述艾森科特对内塔尼亚胡说「我忠于（反对派）阵营的伙伴，欢迎你在政府组成后加入」。BBC 称希伯来媒体报道严重分歧仍在，决定谈判团队不再会面；《国土报》消息人士称艾森科特将推进与本阵营政党的组阁谈判。卫报称 Yashar 党消息人士告诉《国土报》，会谈因与利库德存在重大分歧而结束。",
+        "提议细节：BBC 称内塔尼亚胡的轮换方案不包括阿拉伯政党，也未说明艾森科特先任总理多久。",
+        "期限：艾森科特组阁期限为 12 月 6 日。NPR 称若届时未达成协议，他可请求总统给予两周延期，若仍失败内塔尼亚胡可能获得下一次机会，再失败则可能重新选举；卫报称艾森科特周五已承诺不使用 14 天延期。",
+        "席位与阵营：10 月 27 日选举中内塔尼亚胡阵营 53 席、艾森科特四党阵营 48 席，均未过 61 席；卫报称 Yashar 已与民主党和以色列我们的家园党签约，合计 36 席。两个阿拉伯政党联盟共获空前的 19 席；半岛电视台称联合名单领袖贾巴林表示准备加入艾森科特领导的联合政府（卫报则称联合名单预计只从外部支持、不入阁）。半岛电视台还称议会否决了一项冻结逮捕逃避兵役的极端正统派男子的法案，艾森科特阵营反对、内塔尼亚胡阵营支持。",
+        "观点：NPR 援引以色列民主研究所民调负责人赫尔曼称「团结政府是把阿拉伯人踢出去的另一种说法」，投票求变的选民会视艾森科特与内塔尼亚胡共治为背叛；前总理贝内特则欢迎内塔尼亚胡的提议。"
+      ],
+      "readingA": "会谈基本宣告「轮换总理」方案搁浅：艾森科特选择守住反对派阵营、把利库德放在「事后加入」的位置，组阁路径转向依靠本阵营并可能需要阿拉伯政党支持。",
+      "readingB": "艾森科特阵营目前已签约席位远不足 61 席，且内部在阿拉伯政党和极端正统派问题上分歧未解；若 12 月 6 日前凑不齐多数，内塔尼亚胡的提议仍可能卷土重来，或走向重新选举。",
+      "disagree": "拒绝团结政府是兑现「求变」选民的承诺，还是冒着组阁失败、重新选举的风险；阿拉伯政党应入阁还是外部支持。",
+      "synthesis": "确定的是：会谈已举行、未达成协议、暂无后续会谈。下一关键节点是 12 月 6 日期限前艾森科特能否宣布凑齐 61 席。",
+      "unknown": "拉姆党、联合名单与贝内特所在 Beyachad 的最终立场；艾森科特是否真的放弃延期；内塔尼亚胡会否再提新方案。",
+      "confidence": "高（BBC、半岛电视台、NPR、卫报对会谈与联合声明的描述一致）；「不再会谈」来自以媒与发言人；对结果的判断：低。",
+      "sources": [
+        {
+          "label": "BBC：以色列领导人竞争对手讨论分歧，据报不再安排会谈",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+        },
+        {
+          "label": "半岛电视台：艾森科特淡化与内塔尼亚胡组建团结政府的可能",
+          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu"
+        },
+        {
+          "label": "NPR：内塔尼亚胡与艾森科特会面讨论组建「全国团结政府」",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+        },
+        {
+          "label": "卫报：艾森科特似拒绝内塔尼亚胡的团结政府方案",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：科技/AI与政治",
+      "title": "黄仁勋本周赴国会：周二（12/1）众议院三个委员会闭门质询、周三英伟达总法律顾问闭门作证、周四（12/3）参议院银行委员会公开听证；希姆斯称要问他「向 Alice Huang 透露了什么」；CNBC 称美方堵住海外租用算力的漏洞，中美 AI 差距或扩大",
+      "facts": [
+        "日程：The Verge 称周二情报、外交等三个众议院委员会成员将与黄仁勋闭门会谈，预计就其与疑似中国间谍 Alice Huang 的关系及向可能走私芯片至中国的中间商销售芯片一事接受质询；英伟达总法律顾问蒂姆·特特周三在众议院特别委员会闭门作证；周四黄仁勋出席参议院银行委员会公开听证。",
+        "议员表态：卫报称即将出任众议院情报委员会主席的民主党人希姆斯周日对 CNN 说「我们下周可以问黄仁勋的是：你给了她什么信息」，并称 Alice Huang 是信息流向中国的「桥梁」，「我怀疑她短期内不会回美国」。卫报称其行踪未经证实，《海峡时报》称她本月早些时候据称在北京；她曾领导新加坡云计算公司 Megaspeed International，该公司购买了近 50 亿美元 AI 芯片和先进硬件。加州众议员卡纳称将追问其丈夫 Kang Wei 是否按中国政府要求建设数据中心。",
+        "共和党与白宫：卫报称共和党众议员麦考尔对 ABC 说特朗普推动黄仁勋复职「是国家安全风险」；白宫经济顾问哈塞特称如果最新芯片确有「少量」流入不当之手，「绝对必须收紧」，但「我们仍能赢得竞赛」。财长贝森特此前指责商务部长卢特尼克所在部门拖延对部分英伟达芯片的出口限制、未及早将 Megaspeed 列入黑名单。",
+        "利益冲突：卫报援引 CBS 称特朗普 2025 年底持有 1300 万至 5800 万美元英伟达股票，2025 年 1 月至 2026 年 9 月交易英伟达股票逾 100 次、金额最高 9800 万美元；伦理监督组织 Democracy Defenders Fund 称特朗普施压董事会令英伟达市值上涨 33%、使其个人财富增加 1500 万美元。前小布什政府白宫伦理律师佩因特称总统给公司董事会打电话指定 CEO「是社会主义体制里才会发生的事」。",
+        "出口管制：CNBC 称美国商务部工业与安全局（BIS）本月出台规则，阻止中国企业使用位于中国境外数据中心的英伟达芯片；《金融时报》称英伟达已要求供应商停止向四个东南亚国家运送服务器；路透称智谱（Z.AI）下一代旗舰模型进度落后、月之暗面预计开发周期拉长。Futurum 分析师佩欣斯预计中美最强前沿模型的差距将扩大至 2027 年，直到华为等国产芯片足量供应；Counterpoint 的沙阿称阿里、腾讯、字节跳动有 GPU 库存和自研芯片缓冲。"
+      ],
+      "readingA": "本周听证是黄仁勋复职后首次正式问责：两党都有人质疑国家安全风险，民主党还将其与特朗普的持股和「交易式」干预挂钩；叠加 BIS 新规，英伟达在华及东南亚业务的政治风险上升。",
+      "readingB": "白宫与黄仁勋一方强调「保护天才」和赢得 AI 竞赛，哈塞特承认需要收紧但淡化后果；闭门听证信息有限，Alice Huang 本人缺席，问询可能难以取得关键证据。",
+      "disagree": "问题核心是黄仁勋个人的安全风险、英伟达的渠道合规，还是总统干预私营企业与利益冲突；出口管制收紧是在拉开中美差距，还是会加速中国芯片替代。",
+      "synthesis": "可确定的是听证日程（周二闭门、周四公开）以及新出口规则已在影响中国实验室的进度（据路透）。黄仁勋究竟知道什么、芯片如何流入中国，需要看听证披露和后续调查。",
+      "unknown": "闭门听证内容是否会被公开；参院公开听证中黄仁勋的说法；特朗普持股的准确数额（各来源区间不同）；BIS 新规的执行细节与东南亚影响范围。",
+      "confidence": "中高（日程来自 The Verge 与卫报一致）；涉及间谍与走私的指控来自美国情报评估与议员说法，未经公开证据证实；特朗普财富增加数字来自单一监督组织。",
+      "sources": [
+        {
+          "label": "The Verge：黄仁勋本周将在国会作证",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "label": "卫报：民主党人将追问黄仁勋向 Alice Huang 提供了什么信息",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+        },
+        {
+          "label": "卫报：特朗普干预英伟达显示其漠视选民的腐败担忧",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang"
+        },
+        {
+          "label": "CNBC：华盛顿收紧芯片获取，中美 AI 差距可能扩大",
+          "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：海湾/伊朗战争",
+      "title": "SpaceX 称《华盛顿邮报》「伊朗用星链对付美军」报道「完全错误」、要求撤稿道歉，特朗普却称「有可能」，五角大楼只否认存在相关报告；胡塞称袭击吉达港和沙特天然气设施，巴基斯坦宣布派兵加强沙特防御；IEA 署长称全球能源体系「回不去了」",
+      "facts": [
+        "SpaceX 否认：CNBC、半岛电视台、TechCrunch 称 SpaceX 周日在 X 上称报道「完全错误、严重失实」，「我们无论内部还是从五角大楼都没有证据显示伊朗部队使用过星链，因为这从未发生」，要求《华邮》撤稿并向 SpaceX 和美国人民道歉，并称「数周前」已告知该报报道不实；CNBC 称《华邮》在报道中写道 SpaceX 未回应多次置评请求。",
+        "《华邮》报道内容（转述）：CNBC 称《华邮》援引四名知情人士，半岛电视台称援引两名匿名人士（口径不一）；称马斯克 3 月得知伊朗未经授权使用星链，一份呈交国防部长赫格塞斯的中央司令部机密报告描述了伊朗军方的使用。TechCrunch 称报道提到伊朗用星链指挥攻击无人机行动，并提及 3 月 1 日伊朗无人机袭击科威特舒艾巴港军事设施致 6 名美军死亡。",
+        "官方回应：五角大楼发言人帕内尔称「国防部没有任何中央司令部就此主题呈交部长办公室的报告记录」，CNBC 称该声明未直接回应伊朗是否用过星链。特朗普周日被问及时说「他们有可能会这么做……我们能获取所有人拥有的东西」，未说明美方是否掌握证据。希姆斯称这「在 SpaceX 需要回答的问题清单上」。CNBC 称据 FedScout 数据，SpaceX 今年截至 10 月 1 日至少获得 67.8 亿美元联邦合同。",
+        "也门—沙特：BBC 称胡塞武装称袭击了吉达港、天然气设施等沙特目标，沙特未证实、损失不明；沙特主导联军称打击了也门拉斯伊萨港 5 个目标及另外 19 个与胡塞导弹和无人机发射有关的目标，并拦截 3 枚巡航导弹。联合国估计也门约 33 万人因冲突升级流离失所。半岛电视台视频称联军发言人马利基表示若胡塞接受联合国支持的和平方案，战争「明天」就能结束，并称「这不是我们的战争」。",
+        "巴基斯坦派兵：NPR（美联社稿）称巴基斯坦军方周日宣布将派兵在沙特境内履行职责以加强其防御，未透露人数、任务和时间；此前巴基斯坦、土耳其、沙特官员两天前在伊斯兰堡重申 8 月 7 日签署的「麦加联合防御协定」（攻击一方即攻击三方）；一个多月前埃及也表示将向沙特提供防空等军事支持。",
+        "能源：BBC 称国际能源署署长比罗尔表示，难以想象能源体系回到伊朗战争前的状态——「花瓶已经碎了」；若欧洲冬季严寒价格可能「更高」，一切首先取决于霍尔木兹海峡能否「令市场信服地」重新开放。英国数百万家庭能源账单将于 2027 年 1 月上涨 26%。"
+      ],
+      "readingA": "伊朗战争的外溢在多条线上同时加深：星链争议把马斯克的商业帝国卷入国家安全审查（民主党 1 月将掌控国会），胡塞与沙特的直接交火正把巴基斯坦、埃及、土耳其等国拉入沙特防务，能源价格风险随之延续。",
+      "readingB": "星链指控目前只有《华邮》的匿名来源，SpaceX 明确否认、五角大楼否认存在该报告；胡塞的战果声明同样未获沙特证实。在交战各方信息战激烈的情况下，许多说法仍需独立核实。",
+      "disagree": "伊朗是否真用过星链，以及 SpaceX 是否知情或应担责；沙特寻求盟友派兵是威慑与防御，还是冲突进一步地区化的信号。",
+      "synthesis": "确定的是：SpaceX 否认并要求撤稿、特朗普未排除可能、巴基斯坦宣布派兵、胡塞与联军继续互袭。指控本身真伪未定，可能成为新国会对 SpaceX 调查的议题之一。",
+      "unknown": "《华邮》是否回应或撤稿；中央司令部报告是否存在；巴基斯坦派兵规模与驻地；胡塞对吉达和天然气设施的袭击是否造成损失；霍尔木兹海峡何时重开。",
+      "confidence": "SpaceX 否认与各方表态：高（三家以上媒体一致）；星链指控本身：低（匿名来源、遭否认）；胡塞袭击：低至中（单方声明）；巴基斯坦派兵：高（官方声明）。",
+      "sources": [
+        {
+          "label": "CNBC：马斯克的 SpaceX 否认《华邮》伊朗用星链对付美军的报道，要求撤稿",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+        },
+        {
+          "label": "半岛电视台：SpaceX 称伊朗用星链攻击美国的说法「完全错误」",
+          "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us"
+        },
+        {
+          "label": "TechCrunch：SpaceX 否认星链被伊朗军方用于对付美国",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        },
+        {
+          "label": "BBC：胡塞称袭击沙特天然气设施和吉达港",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+        },
+        {
+          "label": "NPR：巴基斯坦将派兵赴沙特加强防御",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+        },
+        {
+          "label": "BBC：IEA 署长警告欧洲严冬或令能源价格「更高」",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：网络安全/AI",
+      "title": "网络攻击接连：英国 DWP 内部系统已恢复、对外服务仍暂停，周一加派电话人手，内阁大臣称此类攻击「可能更频繁」；美国大学理事会称黑客「很可能」借开源 AI 工具 ARTEX 入侵学生账户，助学金表格下线；《RuneScape》数百万玩家邮箱遭泄露",
+      "facts": [
+        "DWP 进展：BBC 称 DWP 周日表示内部系统已恢复，但外部访问仍暂停，未给出恢复时间表；从周一起将在电话热线加派人手，有「紧急问题」的申领人可致电；无法赴约或无法在线更新情况者不会受处罚；部门每天发放约 250 万笔款项，常规养老金和福利照常发放，目前认为个人信息未遭泄露，国家网络安全中心（NCSC）等正在调查原因。",
+        "政府表态：卫报称事件于周四夜间被发现，国家养老金、通用福利（UC）、个人独立津贴（PIP）等门户下线；教育大臣露西·鲍威尔拒绝猜测俄罗斯是否幕后黑手，称「这类事件可能会更频繁发生」，网络安全与韧性法案将在数周内成为法律；DWP 已通报信息专员办公室（ICO）。卫报称该部门可能面临数以万计需人工处理的积压款项；NCSC 本月早些时候称今年收到 1831 起网络攻击报告，其中 80 起属「全国性重大」。",
+        "大学理事会：NPR 称运营 SAT 和 AP 考试的美国大学理事会周五表示，黑客进入了学生和专业人员创建账户及提交 CSS Profile 助学金申请的系统，获取了「一部分」用户的姓名和邮箱，部分情况下重置了密码；未发现考试成绩或内容被访问。其发言人称事件「具有由 ARTEX 协助的特征」，这是一款开源 AI 工具；联邦调查局本月早些时候警告称 ARTEX 自 8 月以来被用于攻击多家企业和政府机构。截至周日上午 CSS Profile 仍处于停用状态，正值大学申请季最后几周。",
+        "其他：NPR 称近期攻击还包括多次入侵美国空军主要云计算平台、国际足联及数十艘商船。The Verge 称游戏开发商 Jagex 周六检测到未授权访问后关闭《RuneScape》和《Old School RuneScape》，确认数百万玩家邮箱及可能的哈希密码和身份验证器信息外泄；服务已恢复，建议所有玩家立即改密码，身份验证器双重认证暂时停用。"
+      ],
+      "readingA": "一周内政府、教育和游戏系统连遭入侵，且出现 AI 工具被用于攻击的说法，说明攻击门槛在下降、频率在上升；英国政府自己也承认这类事件会更常见。",
+      "readingB": "多数受害方称核心数据（福利支付、考试成绩、支付信息）未受影响；「AI 协助」目前是大学理事会的初步判断，ARTEX 的实际作用尚无公开技术细节，需警惕把所有攻击都归因于 AI。",
+      "disagree": "AI 是否已实质性改变网络攻击的规模与能力；英国公共部门的脆弱性主要源于老旧技术和投入不足（前政府首席技术官诺特的说法），还是来自国家级对手。",
+      "synthesis": "确定的是：DWP 对外服务仍未恢复、大学理事会表格仍下线、Jagex 已恢复服务。攻击者身份与 AI 的实际作用都尚未确认。",
+      "unknown": "DWP 攻击者身份与恢复时间；周一应付款项能否按时处理；大学理事会受影响用户数量；ARTEX 在攻击中的具体作用；《RuneScape》泄露的确切人数。",
+      "confidence": "DWP：高（BBC、卫报一致）；大学理事会：中（单一来源 NPR，AI 归因为当事方说法）；RuneScape：中（单一来源 The Verge）。",
+      "sources": [
+        {
+          "label": "BBC：DWP 加派人手，遭网络攻击后服务仍离线",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o"
+        },
+        {
+          "label": "卫报：高级大臣警告 DWP 遭黑客攻击后更多网络攻击的风险",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+        },
+        {
+          "label": "NPR：大学理事会称黑客可能利用 AI 访问学生账户",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+        },
+        {
+          "label": "The Verge：RuneScape 遭入侵，开发商建议尽快改密码",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新：美国金融",
+      "title": "美国监管机构接管并关闭 United Fidelity Bank：今年第七家倒闭银行、2024 年以来规模最大，First Citizens 接手其 59 亿美元存款和资产，FDIC 估计存款保险基金损失 18.3 亿美元",
+      "facts": [
+        "接管：卫报称美国财政部下属的货币监理署（OCC）周五声明认定这家银行处于「不安全或不稳健的经营状态」，随即将其查封关闭；该行总部位于印第安纳州埃文斯维尔，在四个州及美属维尔京群岛设有分行，是 2026 年第七家倒闭的美国银行。",
+        "接手：联邦存款保险公司（FDIC）称北卡罗来纳州的 First Citizens Bank 将承接 United Fidelity 全部 59 亿美元存款和资产；First Citizens 称客户可照常使用账户，系统转换将在之后进行。",
+        "成本与规模：FDIC 估计此次关闭将使存款保险基金损失 18.3 亿美元；卫报称这是继 2023 年硅谷银行、一年后第一共和银行等倒闭以来最大的一次银行倒闭。",
+        "原因与后续：卫报称导致该行困境的原因尚不清楚。印第安纳州共和党参议员吉姆·班克斯称作为银行委员会成员，他将于周一听取全面简报，并正与 FDIC 和 OCC 合作「限制对储户的影响」。"
+      ],
+      "readingA": "在伊朗战争推高通胀与利率、科技股剧烈波动的背景下，又一家地区银行倒闭，且损失率不低，提示中小银行资产质量压力值得关注。",
+      "readingB": "这是一家规模有限的地区银行，存款已被整体承接、客户照常使用账户；在原因未明前，不宜将其直接解读为系统性风险。",
+      "disagree": "这是个别银行的经营问题，还是地区银行业更广泛压力的征兆。",
+      "synthesis": "可确定的是：银行已被接管、存款由 First Citizens 承接、FDIC 估算损失 18.3 亿美元。原因需等周一国会简报和监管说明。",
+      "unknown": "倒闭原因（资产类别、损失来源）；是否有其他银行承压；周一简报内容；对地区银行股的市场反应。",
+      "confidence": "中（单一来源卫报，数字引自监管机构）。",
+      "sources": [
+        {
+          "label": "卫报：监管机构接管 United Fidelity Bank，为 2024 年以来美国最大银行倒闭",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新：欧洲安全",
+      "title": "瑞士公投以 54.3% 赞成放宽武器出口限制：可向 36 个西方国家出口、即使对方处于交战状态，并基本取消再出口须经伯尔尼同意的要求；乌克兰仍被排除在外",
+      "facts": [
+        "结果：BBC、卫报称周日公投中 54.3% 选民赞成、45.7% 反对。",
+        "内容：BBC 称修订案对 36 个国家取消限制，包括除列支敦士登（无军队）外的所有欧盟和欧洲自由贸易联盟成员，以及阿根廷、澳大利亚、日本、加拿大、新西兰、美国和英国；购买国今后不必事事征得瑞士许可即可转售，卫报称瑞士仍保留出于中立或外交政策原因要求同意的权利。",
+        "乌克兰：BBC 称政府表示对乌克兰出口仍被禁止，俄罗斯受禁运、瑞士因中立法也不能向基辅输送武器；卫报称向乌克兰的间接转让仍受限制。支持者、中间党的宾德称乌克兰被排除是「美中不足」。",
+        "背景：卫报称瑞士此前因拒绝放行瑞士制弹药和武器转运乌克兰受到欧洲盟友批评，例如德国三十年前购买的「猎豹」防空坦克弹药被阻止转运；联邦委员会去年称越来越多国家把瑞士排除在采购项目和供应链之外。议会 2025 年投票放宽限制后，左翼和绿党反对者发起公投。两个月前瑞士选民否决了一项会要求减少与北约合作并放弃对俄制裁的严格中立定义提案。",
+        "反对意见：国际特赦组织瑞士分部称此举使瑞士武器更可能流向犯下战争罪和严重侵犯人权的国家。BBC 援引瑞典斯德哥尔摩国际和平研究所称瑞士 2021—25 年是全球第 19 大武器出口国，占 0.4%。"
+      ],
+      "readingA": "俄乌战争后的安全环境正在重塑瑞士的中立实践：选民选择让军工业重回西方供应链，避免被视为「不可靠伙伴」。",
+      "readingB": "放宽对象明确排除乌克兰，中立的法律框架仍在；人权组织担心更宽松的规则会削弱对武器最终用途的控制。",
+      "disagree": "这是务实地调整中立以保全国防工业，还是对传统中立的实质侵蚀。",
+      "synthesis": "确定的是：公投通过，36 国名单与对乌限制保留。实际出口变化取决于具体许可执行。",
+      "unknown": "新规生效时间；首批受益订单；欧洲国家是否会恢复与瑞士军工的合作项目；对乌间接转让限制的具体执行。",
+      "confidence": "高（BBC、卫报一致）。",
+      "sources": [
+        {
+          "label": "BBC：瑞士投票放宽严格的武器出口规则",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+        },
+        {
+          "label": "卫报：瑞士投票放宽对武器出口的严格限制",
+          "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Spain’s rightwing parties win parliamentary majority, ending Sánchez era",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+    },
+    {
+      "n": 2,
+      "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+    },
+    {
+      "n": 3,
+      "title": "Spain election updates: People’s Party wins as Pedro Sanchez concedes",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race"
+    },
+    {
+      "n": 4,
+      "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+    },
+    {
+      "n": 5,
+      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great"
+    },
+    {
+      "n": 6,
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+    },
+    {
+      "n": 7,
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+    },
+    {
+      "n": 8,
+      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu"
+    },
+    {
+      "n": 9,
+      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+    },
+    {
+      "n": 10,
+      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+    },
+    {
+      "n": 11,
+      "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa"
+    },
+    {
+      "n": 12,
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    },
+    {
+      "n": 13,
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+    },
+    {
+      "n": 14,
+      "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang"
+    },
+    {
+      "n": 15,
+      "title": "The Jensen Huang saga shows how Trump’s crony capitalism endangers America | Robert Reich",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism"
+    },
+    {
+      "n": 16,
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+    },
+    {
+      "n": 17,
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+    },
+    {
+      "n": 18,
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us"
+    },
+    {
+      "n": 19,
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    },
+    {
+      "n": 20,
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+    },
+    {
+      "n": 21,
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+    },
+    {
+      "n": 22,
+      "title": "Saudi-led coalition urges Houthis to return to negotiations",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations"
+    },
+    {
+      "n": 23,
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo"
+    },
+    {
+      "n": 24,
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o"
+    },
+    {
+      "n": 25,
+      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+    },
+    {
+      "n": 26,
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    },
+    {
+      "n": 27,
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+    },
+    {
+      "n": 28,
+      "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+    },
+    {
+      "n": 29,
+      "title": "Switzerland votes to ease strict restrictions on arms exports",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+    },
+    {
+      "n": 30,
+      "title": "Switzerland votes to ease strict arms export rules",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+    },
+    {
+      "n": 31,
+      "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+    },
+    {
+      "n": 32,
+      "title": "Myanmar air raids kill at least 70 civilians, including children",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
+    },
+    {
+      "n": 33,
+      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan"
+    },
+    {
+      "n": 34,
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo"
+    },
+    {
+      "n": 35,
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+    },
+    {
+      "n": 36,
+      "title": "Bukele threatens Haitian gang members if they do not surrender",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
+    },
+    {
+      "n": 37,
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war"
+    },
+    {
+      "n": 38,
+      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+    },
+    {
+      "n": 39,
+      "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage"
+    },
+    {
+      "n": 40,
+      "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal"
+    },
+    {
+      "n": 41,
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
+    },
+    {
+      "n": 42,
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    },
+    {
+      "n": 43,
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+    },
+    {
+      "n": 44,
+      "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket"
+    },
+    {
+      "n": 45,
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    },
+    {
+      "n": 46,
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+      "n": 47,
+      "title": "Trump-backed crypto token takes another dive",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+    },
+    {
+      "n": 48,
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o"
+    },
+    {
+      "n": 49,
+      "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation"
+    },
+    {
+      "n": 50,
+      "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism"
+    },
+    {
+      "n": 51,
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+    },
+    {
+      "n": 52,
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo"
+    },
+    {
+      "n": 53,
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo"
+    },
+    {
+      "n": 54,
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o"
+    }
+  ]
+}
