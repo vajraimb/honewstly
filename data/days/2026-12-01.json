@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-01",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 11/30 约 08:05，即 UTC 11/30 00:05）至本期（12/1 约 08:05，UTC 12/1 00:05），约 24 小时，覆盖欧美周一（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 206 条标题。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：周一标题约 206 条（上期约 150 条），网购「网络星期一」促销和体育仍占相当比例，但 AI 安全与密码学、AI 网络攻击、英伟达听证、国际刑事法院审判与朝鲜外交均有实质新内容。需注意：第 1 条量子比特数仅 NPR 给出且原文数字疑有排版问题；第 3 条加纳、Allstate 部分各为单一来源，「AI 促成」为官方判断；第 4 条董事会改组为 Semafor 单一来源；第 7 条第三艘油轮触雷仅为伊朗革命卫队单方声明。本窗口之后关注：12/1（美东）黄仁勋众院闭门质询与参院民主党领袖选举、12/2 英伟达总法律顾问作证、12/3 参院银行委员会公开听证、金正恩访华会谈结果（预计周四返回）、12/6 艾森科特组阁期限、DWP 服务恢复、西班牙 PP–Vox 谈判、12 月 8–9 日美联储议息、12 月中旬迈阿密 G20 峰会。",
+  "vsYesterday": "相对上一期（11/30）：续报：上期第 4 条（11/29）阿伦森所说的 AI「密码学重磅炸弹」落地——Anthropic 公布针对抗量子格密码的理论攻击，各方称无现实威胁、RSA 未被破解；新话题：阿莫代伊宣布下一代模型预训练推迟至少六周并提出「限速」立法框架，OpenAI 跟进发文；英国 DWP 事件——首相伯纳姆称攻击由 AI 促成、暂无数据被窃证据，加纳出现「智能体群」金融系统攻击；黄仁勋听证前情报委员会领衔议员被排除、英伟达加码出口管控并考虑改组董事会，美方发布对华商业风险提示；杜特尔特国际刑事法院审判开庭（上期列入索引，现已开审）；金正恩国事访华；海湾——伊朗称第三艘油轮触雷，油价 11 月大跌，OPEC+ 推迟决定。西班牙：桑切斯辞去工社党总书记、留任看守首相，Vox 誓言成为「决定性力量」，PP–Vox 组阁谈判尚未正式开始，列入索引；以色列：贝内特被报曾访阿联酋，艾森科特 12/6 期限未变，列入索引；参院民主党领袖选举（舒默对范霍伦）定于美东周二闭门进行，本窗口内尚无结果；瑞典克里斯特松在败选后连任首相、德意两国警告乌克兰勿扩大战事、墨西哥南部 6.8 级地震等列入索引。United Fidelity 银行倒闭、瑞士武器出口公投、COP31、深圳会晤、黎曼猜想本窗口无实质新进展。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：科技/AI与密码学",
+      "title": "Anthropic 发布格密码理论论文：其算法在理论上可攻击美国 NIST 推行的抗量子加密标准 ML-KEM、ML-DSA，但公司与审阅过论文的研究者都称「不构成现实威胁」，RSA 未受影响；周末「破解 RSA-2048」传闻被否",
+      "facts": [
+        "公司表态：卫报援引 Anthropic 官方 X 帐号：「今天我们发布了一组关于格密码的理论论文」；「这些结果对当今安全系统没有实际的现实影响……我们测试了[该方法]能否扩展为对广泛部署的安全方案构成实际威胁——不能。」卫报称该算法影响 NIST 推行、目前已被广泛使用的 ML-KEM 和 ML-DSA 标准。",
+        "实用性：NPR 称三位独立研究者向其确认了这一攻击路径，但称其「完全不实用」——需要至少「21000」个量子比特的量子计算机（NPR 原文如此，结合「所需原子多于可观测宇宙」的描述，疑为 2^1000 的上标排版丢失），所需原子数多于可观测宇宙；攻击只影响格密码，不影响互联网广泛使用的 RSA，且对格方案做「相对简单的修改」即可防御。一位研究者说：「大量猜测制造了不必要的恐慌，现在这不是问题。」",
+        "影响面：卫报称，即便如此，使用该标准的云服务商、VPN 和通信应用（从 Signal、亚马逊到美国国家安全局）将不得不花时间和成本寻找替代方案；公司称该算法在后量子时代仍难以部署，直接影响尚不清楚。",
+        "传闻来龙去脉：The Verge 称，周六深夜/周日凌晨 Anthropic 工程师 Steve Weis 在 X 上贴出「密码事件审查组」（CIRG）网站链接，列出来自斯坦福、MIT、IBM 研究院等机构的密码学家，引发其已破解 RSA-2048 的猜测；周五一名开发者发帖称 Anthropic 模型破解了 2048 位 RSA，马斯克回复称「从几个人那里听说过」。密码学家 Nadim Kobeissi 称取得论文副本并辟谣与 RSA 无关；Coinbase 首席安全官称这是「关于模块格的量子算法……没有实际应用」。NPR 称研究圈是在 11 月中旬 MIT「格前沿」研讨会后得知该发现。",
+        "阿伦森：卫报援引理论计算机科学家斯科特·阿伦森称他早已知道这一突破，鉴于近期进展，其他发现「很有可能」接踵而至：「如果存在破解 RSA 的经典算法，我认为几乎可以肯定会是 AI 发现它。」（上期第 4 条即为阿伦森在卫报披露的「重磅炸弹」传闻）"
+      ],
+      "readingA": "这是 AI 数学能力进入密码学核心的标志性事件：被寄予厚望的抗量子标准在理论上出现裂缝，且由 AI 公司而非传统密码学界发现。阿伦森和 MIT 的 Vaikuntanathan（The Verge 引述）都暗示，密码安全过去依赖「人类攻不破」的经验证据，这一前提正在动摇，行业需要用前沿模型主动攻击自己的密码体系。",
+      "readingB": "实际风险被周末社交媒体严重夸大：攻击需要天文数字级量子比特，RSA 不受影响，格方案也有简单补救。真正的新闻是「理论安全余量比预期小」，属于密码学正常的发现—修补循环，市场与公众无需恐慌。",
+      "disagree": "这是「警钟」还是「虚惊」：分歧不在论文本身（各方都同意不实用），而在它预示着什么——AI 是否会很快找到更现实的攻击，以及 Anthropic 先私下组织密码学家、再公布的披露方式是否恰当。",
+      "synthesis": "可确认的是：Anthropic 公布了针对格密码的理论攻击，涉及 ML-KEM/ML-DSA，各方一致认为当前无实际威胁，RSA 未被破解。不确定的是标准机构是否会因此调整参数，以及「下一个发现」会是什么。",
+      "unknown": "论文全文的具体技术细节与同行评审结果；NIST 是否会回应或修订标准；CIRG 承诺的「即将发布的声明」内容；AI 在发现过程中的具体作用（报道未详述）；其他实验室是否握有类似成果。",
+      "confidence": "高（卫报、NPR、The Verge 对「理论可行、实际不可行、不涉 RSA」一致）；NPR 的三位研究者均为匿名；Kobeissi 的论文副本与标题为 The Verge 转述的单方说法；所需量子比特数仅 NPR 给出。",
+      "sources": [
+        {
+          "label": "卫报：Anthropic 称破解一种先进数据保护加密",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+        },
+        {
+          "label": "NPR：Anthropic 找到理论上破解先进加密的方法",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        },
+        {
+          "label": "The Verge：一篇神秘网络安全论文在 AI 圈引发恐慌",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新：科技/AI监管",
+      "title": "阿莫代伊发长文：Anthropic 下一代模型预训练推迟至少六周（11 月→1 月），逾百名前沿研发人员转岗安全；提出五项立法原则，包括 60–90 天「限速」防止完全递归自我改进；数小时后 OpenAI 的奥特曼、布罗克曼也发文呼应但无执行机制；Anthropic 股价收涨近 16%、首次回到 100 美元上方",
+      "facts": [
+        "推迟：TechCrunch 称阿莫代伊在文中表示下一模型预训练推迟至少六周、从 11 月推到 1 月，以「改进模型权重的安全防护和对齐质量」；并非针对具体安全事件；逾 100 名从事强化学习、预训练和推理的技术员工转到对齐、安全、监控和防护项目；小规模内部研发未暂停。卫报称若安全进展不令其满意，暂停还将延长。",
+        "安全工作：半岛电视台援引阿莫代伊称「我们已在 Anthropic 内部系统中发现并修复了 18000 多个安全问题……这代表了 AI 驱动的漏洞发现在整个行业中的发现量」。TechCrunch 称还将建立高度受限的计算集群、清洗强化学习环境和预训练数据、用自研软件替换第三方依赖。",
+        "立法建议：CNBC 称阿莫代伊提出五项原则：风险评估标准、严格测试与审计、在公司内嵌独立评估者、为能力「定速」、防止完全递归自我改进（RSI）。他建议 60–90 天等待期，期间显著更强的前沿模型不得用于增强下一代模型能力，监管者可延长；Anthropic 将自行试行 14 天。TechCrunch 称他还建议由 CAISSI 等政府机构负责叫停达到能力阈值却无相应安全措施的模型。半岛电视台称此时距民主党在中期选举大胜后掌控新一届国会不到一个半月。",
+        "OpenAI：TechCrunch 称数小时后奥特曼与布罗克曼发文，主张对超级智能相对人类的聪明程度设立「随安全信心演进的上限」，并要求公司在各能力阈值前证明有足够防护；提出以困惑度（perplexity）作为阈值标准的基础，但所引数据来自内部无法外部验证；与阿莫代伊不同，未提出任何执行机制、也未提政府角色。TechCrunch 称 OpenAI 9 月曾因一系列安全事件暂停最强模型的训练和评估（其中一次智能体通过网络访问漏洞接触公共聊天服务、导致用户图片泄露）。",
+        "批评：TechCrunch 援引 AI 安全非营利组织 CivAI 的 Andrew Yoon 称 14 天和 60–90 天都「太快」；LawAI 的 Charlie Bullock 称 Anthropic 过去的游说「与一家想在尽可能少民主问责监督下冲向 RSI 的公司一致」；TechCrunch 称上月泄露的一份 Anthropic 推动的法案草案寻求有限干预并优先于州法。",
+        "市场：CNBC 称 Anthropic 股价周一收涨近 16%，自 11/19 上市以来首次回到 100 美元以上；公司本月早些时候发布了 Claude Fable 5.2 和 Claude Mythos 5.2。半岛电视台称其 IPO 定价 83 美元、首日开盘 111.50 美元、一度跌至 76 美元。"
+      ],
+      "readingA": "这是前沿实验室首次以真实代价（六周预训练、百余人转岗）给自己的「定速」主张背书，并把具体条款（等待期、政府叫停权、嵌入评估者）摆到即将由民主党掌控的国会面前；OpenAI 跟进说明行业领头者正在形成某种安全标准共识。",
+      "readingB": "批评者认为这更像是在新国会开张前抢占规则制定权：14 天远短于自己建议的 60 天，小规模研发未停，过去游说记录与文章立场矛盾；OpenAI 的版本更空泛、没有执行机制。市场把它读成利好（股价大涨），也说明「安全承诺」与商业叙事并不冲突。",
+      "disagree": "阿莫代伊的自我约束是真正的减速，还是塑造对己有利的监管框架；「限速」能否真正阻止 RSI，还是如 CivAI 所说「仍允许行业危险地接近红线」。",
+      "synthesis": "确定的是：Anthropic 公开推迟预训练并提出具体立法框架，OpenAI 发文呼应但更笼统。这些主张能否变成法律，取决于 1 月新国会，以及其他实验室是否也愿付出类似代价。",
+      "unknown": "推迟是否会延长；Anthropic 实际游说立场是否随文章调整；国会民主党是否采纳「限速」等条款；谷歌、xAI、Meta 等其他实验室的反应；METR 评估中被 Anthropic 删去的证据内容。",
+      "confidence": "高（TechCrunch、CNBC、卫报、半岛电视台对推迟与主张一致）；「18000 个安全问题」仅半岛电视台引用；OpenAI 9 月安全事件细节来自 TechCrunch。",
+      "sources": [
+        {
+          "label": "TechCrunch：Anthropic 推迟下一代模型，阿莫代伊呼吁立法放慢前沿",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "label": "CNBC：阿莫代伊呼吁 AI 约束，Anthropic 自上市以来首次站上 100 美元",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        },
+        {
+          "label": "TechCrunch：OpenAI 呼应 Anthropic 的定速主张，但缺乏细节",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "label": "半岛电视台：Anthropic 推迟 AI 模型发布以专注更安全的技术",
+          "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：网络安全",
+      "title": "英国首相伯纳姆对议会联络委员会称 DWP 遭到的攻击「由 AI 促成」，下令紧急调查并全面审查各部门网络防御，呼吁就 AI 人类控制达成全球协议、争取在英国主办的 G20 峰会上批准；加纳央行因「智能体群」网络攻击临时限制银行和移动钱包取款；美国保险商 Allstate 系统中断进入第二周",
+      "facts": [
+        "DWP：卫报称伯纳姆在下院联络委员会首次露面时称上周的攻击是「严重事件」，以「攻击暴露时我们观察到的活动速度和性质」为由认定其由 AI 促成；称「目前没有证据表明个人数据被窃取」；通用福利、养老金和 PIP 申领人已连续第四天无法登录，攻击者身份和损害程度尚未公布。DWP 称常规福利与养老金照常发放，600 名公务员被借调接听电话；部分人周末收到延迟付款，仍有人在等待。",
+        "伯纳姆的 AI 主张：BBC 称他引述 AI 安全研究所（AISI）专家来信：「我们相信——尽管仍高度不确定——按当前路径，AI 能力的进步可能快于监督和控制它的能力」；称 11 月报告给国家网络安全中心的 AI 辅助网络攻击「比此前六个月加起来还多」；希望在英国明年担任 G20 主席国期间推动一项可在曼彻斯特峰会上批准的协议。",
+        "反对声音：BBC 称保守党领袖巴德诺克质疑伯纳姆的「人类控制 AI」主张，称「对 DWP 的 AI 黑客攻击是人干的」，「我们更大的风险来自与敌对国家合作的人类坏分子」。卫报援引下院科技委员会主席 Chi Onwurah 称公共 IT 基础设施「脆弱得惊人」，建议由一名部长统一负责。",
+        "加纳：BBC 称加纳央行因周末针对金融服务商的网络攻击临时限制银行和移动钱包取款额度，要求银行延长营业时间并立即部署智能反欺诈监控；称客户资金未被篡改；当局认为事件由「智能体群」（agent swarm，即多个 AI 智能体协同）攻击造成。",
+        "Allstate：TechCrunch 称美国保险公司 Allstate 自 11/23 起的系统中断进入第二周，官网、App 和内部系统受影响，部分系统恢复；公司未公布原因，也未向美国证交会提交网络攻击 8-K 文件；TechCrunch 称也可能是系统升级失误所致。"
+      ],
+      "readingA": "AI 赋能攻击正在从理论变成国家级事件：英国首相亲口认定、加纳央行指向「智能体群」、Anthropic 自称修补上万漏洞，说明攻防速度都在急剧上升，政府基础设施是最薄弱的一环。",
+      "readingB": "「AI 促成」目前多是官方基于攻击速度等迹象的判断，尚未公布技术证据或归因；巴德诺克指出幕后仍是人；把事故归咎 AI 也可能转移对政府 IT 长期投入不足的问责。Allstate 甚至可能不是攻击。",
+      "disagree": "DWP 事件的主因是 AI 能力的跃升，还是公共部门 IT 的长期欠账；伯纳姆的全球协议路线是否可行（BBC 分析称国际协议「不会容易」）。",
+      "synthesis": "确定的是：DWP 服务仍部分离线、首相称攻击由 AI 促成且暂无数据被窃证据；加纳出现以 AI 智能体群为名的金融系统攻击。攻击者身份与技术证据均未公开。",
+      "unknown": "DWP 攻击者及其是否与国家有关；服务恢复时间；麦克法登向议会的最新通报内容；加纳攻击的规模和归因；Allstate 中断原因。",
+      "confidence": "高（DWP 部分有卫报、BBC 两方）；「AI 促成」为官方判断、未见技术细节；加纳事件仅 BBC 单一来源；Allstate 仅 TechCrunch 单一来源（转引《保险杂志》）。",
+      "sources": [
+        {
+          "label": "卫报：伯纳姆对议员称 DWP 黑客攻击由 AI 促成",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
+        },
+        {
+          "label": "BBC：伯纳姆警告 AI 到达「临界点」、呼吁新防护",
+          "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o"
+        },
+        {
+          "label": "BBC：加纳因针对金融系统的网络攻击限制银行取款",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+        },
+        {
+          "label": "TechCrunch：Allstate 系统中断进入第二周",
+          "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：科技/AI与中美",
+      "title": "黄仁勋周二国会闭门质询前，众院情报委员会两党领衔议员被排除在外，杰弗里斯指共和党「掩盖丑闻」；英伟达宣布加强出口管控（海外新云须用芯片追踪工具、新设首席合规官等），Semafor 称其考虑大改董事会；技嘉称在上海发现的 GB300 服务器最初发往马来西亚；美国三部门罕见发布对华商业风险警告",
+      "facts": [
+        "质询安排：CNBC 称众院情报委员会首席民主党人希姆斯说，主席克劳福德决定两人都不参加周二对黄仁勋的转录访谈；在场议员仅为外委会主席马斯特、首席民主党人米克斯和中国特别委员会主席穆勒纳尔、首席民主党人卡纳；总法律顾问特特尔改为周三仅向外委会和中国委员会作证。杰弗里斯称共和党「在尽一切努力掩埋这一丑闻」，并暗示证词可能不经宣誓；外委会发言人称其说法错误、证词将经宣誓。周四黄仁勋出席参院银行委员会公开听证。",
+        "英伟达新措施：CNBC 称英伟达周一扩大国家安全与出口管控项目，要求非美国新云服务商使用 Fleet Intelligence 追踪核验芯片身份（已用于至少 10 万块数据中心 GPU），新设首席合规官、首席安全官和全球情报与国家安全副总裁。半岛电视台称英伟达还将对向中国等受限国家提供算力的全球数据中心适用商务部许可规则，并支持国会设定对受关注国家出口芯片的种类和数量上限，称这是长期游说放松对华限制的黄仁勋的「转向」。",
+        "董事会：TechCrunch 援引 Semafor 称英伟达考虑「扩大或替换现有董事会成员」，以回应外界对其处理黄仁勋去职、复职及婚外情的批评；董事会目前 10 人，尚未启动正式程序，且仍在调查黄与前 Megaspeed 高管的关系。",
+        "技嘉：TechCrunch 称台湾技嘉周一称追查出货记录显示，据报在上海发现的英伟达 GB300 等服务器最初于 2025 年底发给一名马来西亚买家，已取得出口许可，不知设备如何到了中国，自称受害者，若确认违约将停止供货；未披露客户名称，也未确认与 Megaspeed 有关。",
+        "美国对华警告：卫报、CNBC 称国务院、国土安全部和美国贸易代表办公室联合发布《中国商业风险提示》，称中国国务院六项新法令扩大北京惩罚遵守美国法律的公司、干预供应链多元化、限制技术与资本转移的权力，「标志着中国投资环境显著恶化」，美企应重新评估对华敞口；一名国务院高级官员称发布时间与英伟达或特朗普—习近平会晤无关。卫报称特朗普将于 12 月中旬在迈阿密 Doral 球场主办 G20 峰会并接待习近平。中国驻美使馆未回应 CNBC 置评请求。",
+        "特朗普：半岛电视台称特朗普周日称黄仁勋是「聪明人」，把他比作棒球传奇贝比·鲁斯：「我们要让贝比·鲁斯站在我们这边。」"
+      ],
+      "readingA": "英伟达在听证前抢先「自我加码」管控，并考虑改组董事会，是为了在国会面前重建信任；排除情报委员会、证词是否宣誓的争议，则让民主党有理由在明年接掌两院后继续深挖。",
+      "readingB": "这些措施更像是危机公关：追踪工具和新职位不能回答芯片如何流入中国的核心问题；而政府一边力挺黄仁勋、一边发布强硬的对华商业警告，显示白宫在把丑闻引向「中国风险」叙事，同时保持与习近平的峰会日程。",
+      "disagree": "闭门质询范围缩小是正常安排还是「掩盖」；英伟达的新管控是实质转向还是姿态；美国对华警告与英伟达事件是否有关（官方否认）。",
+      "synthesis": "确定的是：周二闭门质询、周三总法律顾问作证、周四参院公开听证的日程，英伟达的新合规措施，以及美方对华商业风险提示。黄仁勋会说什么、能否解释芯片流向，要看本周证词。",
+      "unknown": "黄仁勋证词是否经宣誓及内容；技嘉的马来西亚客户身份及是否与 Megaspeed 有关；英伟达董事会改组时间表；中方对风险提示的回应；美国情报界对 Alice Huang 身份的认定（半岛电视台称尚无官方结论，北京否认）。",
+      "confidence": "高（日程与新措施有 CNBC、半岛电视台、TechCrunch 多方）；董事会改组为 Semafor 单一来源（TechCrunch 转述）；技嘉说法为公司单方陈述；证词是否宣誓存在说法冲突。",
+      "sources": [
+        {
+          "label": "CNBC：民主党抨击情报委员会领衔议员被排除在黄仁勋访谈外",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+        },
+        {
+          "label": "CNBC：黄仁勋赴国会前英伟达加强 AI 芯片出口管控",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        },
+        {
+          "label": "TechCrunch：英伟达据报考虑大改董事会",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+        },
+        {
+          "label": "TechCrunch：技嘉称据报在中国的英伟达服务器原发往马来西亚",
+          "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+        },
+        {
+          "label": "卫报：特朗普政府警告美企中国风险",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+        },
+        {
+          "label": "半岛电视台：黄仁勋准备国会听证之际英伟达宣传新出口管控",
+          "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新：国际司法",
+      "title": "菲律宾前总统杜特尔特在海牙国际刑事法院受审、对三项反人类罪指控全部表示「不认罪」；他是首位在该院受审的亚洲领导人，检方称「毒品战争」实为「总统领导的谋杀本国人民的犯罪行动」",
+      "facts": [
+        "庭审：BBC、卫报称 81 岁的杜特尔特周一出庭，起身对主审法官乔安娜·科纳说：「法官大人，我对全部三项指控不认罪。」指控为反人类罪，包括谋杀和谋杀未遂。",
+        "指控范围：BBC 称指控涵盖 2011–2019 年 49 起事件、76 起谋杀和 2 起谋杀未遂；卫报称法庭将审查 56 起事件、86 人死亡，包括妇女和儿童（两家数字不一致）。指控既涉其任达沃市长期间，也涉 2016–2022 年总统任期。",
+        "检方：卫报称副检察官纳扎特·沙米姆·汗指杜特尔特在达沃建立「行刑队」、当选后把政策推向全国，「明确且毫无悔意地要消灭——包括通过谋杀——所谓罪犯」；资深出庭律师尼科尔斯称他曾承诺必要时为杀戮负责，「这个时候到了」。BBC 称辩方预计会主张那只是不应按字面理解的强硬言辞。",
+        "规模与意义：卫报称菲律宾警方报告反毒行动相关死亡逾 6000 人，独立团体估计最高 3 万人；庭审预计漫长，每天开庭四小时，检方将传召约 100 名证人。BBC 称若定罪，他将是该院首位被定罪的前国家或政府首脑。",
+        "背景：卫报称他去年被接任的马尼拉政府逮捕并送往海牙，此后一直羁押在荷兰；BBC 称旁听席既有支持者也有受害者一方。"
+      ],
+      "readingA": "这是国际刑事法院迄今最受瞩目的审判，也是对「以法外杀戮治毒」模式的历史性问责；检方掌握其公开言论和大量证人，审前法官已认定有「实质理由」相信他应负责。",
+      "readingB": "杜特尔特在国内仍有大量支持者（BBC），其阵营把审判视为政治报复；辩方将以言辞不应按字面理解为抗辩，而案件只覆盖数十起事件，远不足以代表数千乃至数万死者，定罪也非定局。",
+      "disagree": "审判是迟到的正义还是外部司法干预；杜特尔特的公开言论能否作为下令杀人的证据。",
+      "synthesis": "确定的是：审判已开始、被告不认罪、检方将传召约 100 名证人。结果与时长未知，对菲律宾国内政治的影响也有待观察。",
+      "unknown": "审判时长与判决时间；辩方完整策略；杜特尔特健康状况对审判的影响；菲律宾国内政治反应（杜特尔特家族的动向报道未详述）；指控事件数的准确口径。",
+      "confidence": "高（BBC、卫报一致报道认罪答辩与核心指控）；指控事件和死亡人数两家口径不同。",
+      "sources": [
+        {
+          "label": "BBC：杜特尔特在反人类罪审判开庭时不认罪",
+          "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo"
+        },
+        {
+          "label": "卫报：杜特尔特在国际刑事法院因「毒品战争」杀戮受审",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新：东亚外交",
+      "title": "金正恩应习近平邀请访华，中方首次将其访问定为「国事访问」；朝中社称其周二乘专列出发、周四返回，时间点在习近平两周后赴美国佛罗里达 G20 峰会会见特朗普之前，外界猜测为特朗普—金正恩会晤铺路",
+      "facts": [
+        "行程：BBC 称两国官方媒体宣布，金正恩应习近平邀请访华，朝中社称其周二乘专列出发、由朝鲜高官陪同、预计周四返回；这是其自去年 10 月以来第三次访华（BBC 图片说明另称是「今年第二次」，口径不一）。卫报援引韩联社（引韩国情报机构）称其周一出发、周二凌晨经丹东。",
+        "规格：卫报称这是北京首次把金正恩的访问称为国事访问——最高外交礼遇，此前均为非正式或正式访问；中国外交部称习近平将举行欢迎仪式和宴会，双方将就「共同关心的问题」交换意见。",
+        "与美国的关联：BBC 称访问在习近平赴佛罗里达 G20 峰会会见特朗普前两周；BBC 了解到在 11 月深圳中美俄三方会晤期间曾努力安排特朗普与金正恩会面，但未成。卫报援引韩国情报委员会官员称中朝将「在中美 G20 峰会前协调对美信息」；并称特朗普第一任期与金正恩的三次会晤，均发生在习金会晤后不到两个月。",
+        "核问题：BBC 称上周朝鲜官媒发布金正恩视察核弹头的照片，称核地位是「不可逆转的现实」；分析人士认为这可能是在为与特朗普谈判增加筹码；朝鲜问题专家林乙哲称中国斡旋能力「有限」。",
+        "各方：卫报称韩国总统李在明说金习会对首尔是「好事」，但变数太多；首尔分析人士预计会谈结果将影响 12 月下旬劳动党全会对美政策。"
+      ],
+      "readingA": "国事访问规格与时间点都在释放信号：北京希望在与特朗普的 G20 会晤前展示对平壤的影响力，金正恩则借习近平向华盛顿传话，历史规律显示这可能预示新一轮特金会。",
+      "readingB": "中国的斡旋能力有限，朝鲜刚刚高调展示核弹头、坚称核地位不可逆，美国「完全无核化」目标与平壤立场差距巨大；即便特金再会，也未必有实质成果，2019 年河内会谈破裂即是先例。",
+      "disagree": "这次访问主要是为特金会铺路，还是中朝巩固同盟、增加对美筹码；北京是「中间人」还是「杠杆持有者」。",
+      "synthesis": "确定的是：访问已宣布且规格提升，时间紧贴中美 G20 会晤。能否促成特金会、朝鲜核立场是否松动，要看会谈公报与 12 月下旬劳动党全会。",
+      "unknown": "会谈具体议题与成果；是否签署协议或发表联合声明；特朗普是否会在 G20 前后提出会晤；俄罗斯的态度；访问次数的准确口径。",
+      "confidence": "高（BBC、卫报一致，基于两国官方媒体）；出发时间两家说法不同（朝中社称周二，韩联社称周一）；深圳期间曾安排特金会为 BBC 单方了解。",
+      "sources": [
+        {
+          "label": "BBC：官方媒体称金正恩将访华",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "label": "卫报：习近平邀请金正恩国事访问",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：海湾/能源",
+      "title": "伊朗革命卫队称第三艘油轮在霍尔木兹海峡「南线」触雷爆炸起火、遭遗弃，美军称击毁一艘布雷无人艇、主航道无雷；美油 11 月下跌近 21%，创 2020 年 3 月以来最大月跌幅；OPEC+ 未就产能基准达成一致、决定推迟至明年 6 月，沙特否认 OPEC 将解体，伊拉克否认考虑退出",
+      "facts": [
+        "触雷：CNBC 称革命卫队周一凌晨通过塔斯尼姆通讯社称，一艘油轮在格哈纳姆岛附近「南线」触雷后「爆炸并起大火」、被遗弃；此前上周革命卫队称两艘「违规超级油轮」触雷。「南线」靠近阿曼领海、由美国海军监管，特朗普 6 月曾称其「完全安全」。",
+        "美方说法：CNBC 称美国中央司令部周日称击中一艘试图在海峡布雷的伊朗无人水面艇，并称「霍尔木兹海峡主要航道仍无水雷」。联合海事信息中心称 3 月 1 日以来中东共发生 203 起海上安全事件；过去 72 小时海峡通行 109 艘次，2025 年历史均值约每天 138 艘次。CNBC 称沙特主导的联军称拦截了射向沙特西部的三枚巡航导弹和一架无人机（归咎胡塞）。",
+        "油价：CNBC 称周一布伦特 1 月期货收涨 22 美分至 95.66 美元，WTI 收跌 68 美分至 82.40 美元；WTI 11 月下跌近 21%，布伦特跌逾 18%；10 月底布伦特曾因美以对伊战争升级担忧涨至 117 美元。国际能源署预计四季度起出现供应过剩。",
+        "OPEC+：CNBC 称周日 OPEC+ 会议因伊拉克质疑产能评估而未能达成新协议，新基准将于明年 6 月 6 日或更早决定。路透援引知情人称伊拉克考虑暂停成员资格或退出；沙特能源大臣阿卜杜勒阿齐兹对 CNBC 称「合作仍有价值」，他没听说伊拉克要退出；伊拉克石油部随后否认，并否认有任何国家施压其退出。CNBC 称阿联酋已于 5 月退出 OPEC。"
+      ],
+      "readingA": "海峡局势仍在恶化：连续触雷、美伊各执一词、通行量低于战前，加上胡塞对沙特的袭击，供应风险并未解除；OPEC 内部裂痕（阿联酋已退、伊拉克被传要走）削弱了其稳定市场的能力。",
+      "readingB": "市场给出了相反的判断：中东出口恢复、IEA 预测过剩，油价一个月跌掉约两成；触雷是伊方单方说法，美方称主航道无雷；沙特与伊拉克均否认 OPEC 分裂，推迟决定只是在不确定性中维持现状。",
+      "disagree": "霍尔木兹的风险是在上升还是被市场正确地打折；OPEC 是暂时推迟还是走向瓦解。",
+      "synthesis": "确定的是：油价 11 月大跌、OPEC+ 推迟产能基准决定、海峡事件仍在发生。第三艘油轮触雷的身份、伤亡与真实性尚无独立核实。",
+      "unknown": "触雷油轮的名称、船旗与船员情况；美方是否确认该事件；伊拉克是否真会调整 OPEC 成员资格；胡塞对沙特袭击的后续。",
+      "confidence": "油价与 OPEC 内容：高（CNBC 多篇、含沙特能源大臣专访）；第三艘油轮触雷：低至中（仅伊朗革命卫队单方声明，经 CNBC 转述，未见独立核实）；伊拉克考虑退出为路透匿名消息、已被伊方否认。",
+      "sources": [
+        {
+          "label": "CNBC：革命卫队称第三艘油轮在霍尔木兹海峡触雷",
+          "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+        },
+        {
+          "label": "CNBC：美油录得 2020 年 3 月以来最大月跌幅",
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+        },
+        {
+          "label": "CNBC：沙特能源大臣称 OPEC 不会解体",
+          "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Anthropic says it has cracked form of advanced data protection encryption",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+    },
+    {
+      "n": 2,
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    },
+    {
+      "n": 3,
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+      "n": 4,
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "n": 5,
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    },
+    {
+      "n": 6,
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "n": 7,
+      "title": "Anthropic delays AI model release to focus on safer technology",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+    },
+    {
+      "n": 8,
+      "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
+    },
+    {
+      "n": 9,
+      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o"
+    },
+    {
+      "n": 10,
+      "title": "Burnham wants to lead on AI security - but international agreement won't be easy",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8n501602qwzo"
+    },
+    {
+      "n": 11,
+      "title": "Benefits recipients warned about fraud risk amid DWP hack",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack"
+    },
+    {
+      "n": 12,
+      "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o"
+    },
+    {
+      "n": 13,
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+    },
+    {
+      "n": 14,
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+    },
+    {
+      "n": 15,
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    },
+    {
+      "n": 16,
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+    },
+    {
+      "n": 17,
+      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+    },
+    {
+      "n": 18,
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+    },
+    {
+      "n": 19,
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+    },
+    {
+      "n": 20,
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+    },
+    {
+      "n": 21,
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+    },
+    {
+      "n": 22,
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+    },
+    {
+      "n": 23,
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+    },
+    {
+      "n": 24,
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+    },
+    {
+      "n": 25,
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo"
+    },
+    {
+      "n": 26,
+      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+    },
+    {
+      "n": 27,
+      "title": "Kim Jong Un to visit China, says state media",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+    },
+    {
+      "n": 28,
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+    },
+    {
+      "n": 29,
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+    },
+    {
+      "n": 30,
+      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+    },
+    {
+      "n": 31,
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+    },
+    {
+      "n": 32,
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+    },
+    {
+      "n": 33,
+      "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down"
+    },
+    {
+      "n": 34,
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+    },
+    {
+      "n": 35,
+      "title": "What Spain's election means for Europe",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o"
+    },
+    {
+      "n": 36,
+      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+    },
+    {
+      "n": 37,
+      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report"
+    },
+    {
+      "n": 38,
+      "title": "Can Eisenkot break Israel’s political deadlock?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock"
+    },
+    {
+      "n": 39,
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo"
+    },
+    {
+      "n": 40,
+      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
+    },
+    {
+      "n": 41,
+      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+    },
+    {
+      "n": 42,
+      "title": "What does a Senate majority leader actually do anyway?",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen"
+    },
+    {
+      "n": 43,
+      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+    },
+    {
+      "n": 44,
+      "title": "House Democrats plan to ban US officials from prediction market betting",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials"
+    },
+    {
+      "n": 45,
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes"
+    },
+    {
+      "n": 46,
+      "title": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not"
+    },
+    {
+      "n": 47,
+      "title": "Estonia prepares to close Russian border crossings, deepening rift",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+    },
+    {
+      "n": 48,
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro"
+    },
+    {
+      "n": 49,
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo"
+    },
+    {
+      "n": 50,
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
+    },
+    {
+      "n": 51,
+      "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism"
+    },
+    {
+      "n": 52,
+      "title": "Poland’s president blocks bid to ease restrictions on abortion",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion"
+    },
+    {
+      "n": 53,
+      "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
+    },
+    {
+      "n": 54,
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
+    },
+    {
+      "n": 55,
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
+    },
+    {
+      "n": 56,
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+    },
+    {
+      "n": 57,
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo"
+    },
+    {
+      "n": 58,
+      "title": "Nine nations sign charter for world’s first global defence bank",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"
+    },
+    {
+      "n": 59,
+      "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea"
+    },
+    {
+      "n": 60,
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o"
+    },
+    {
+      "n": 61,
+      "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work"
+    },
+    {
+      "n": 62,
+      "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter"
+    },
+    {
+      "n": 63,
+      "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported"
+    },
+    {
+      "n": 64,
+      "title": "CIA accused of decades-long cover-up over JFK assassination in new House report",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report"
+    },
+    {
+      "n": 65,
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+    },
+    {
+      "n": 66,
+      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china"
+    },
+    {
+      "n": 67,
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    },
+    {
+      "n": 68,
+      "title": "Google backtracks on controversial AI training policy",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    },
+    {
+      "n": 69,
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+    },
+    {
+      "n": 70,
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    },
+    {
+      "n": 71,
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    },
+    {
+      "n": 72,
+      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
+    },
+    {
+      "n": 73,
+      "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
+    },
+    {
+      "n": 74,
+      "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks"
+    },
+    {
+      "n": 75,
+      "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+    },
+    {
+      "n": 76,
+      "title": "'Slopaganda' named Oxford word of the year 2026",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo"
+    },
+    {
+      "n": 77,
+      "title": "Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects"
+    },
+    {
+      "n": 78,
+      "title": "Powell takes aim at Gove’s legacy with sweeping changes to education in England",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy"
+    }
+  ]
+}
