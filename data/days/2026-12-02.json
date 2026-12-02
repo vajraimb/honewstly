@@ -1,0 +1,733 @@
+{
+  "date": "2026-12-02",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/1 约 08:05，即 UTC 12/1 00:05）至本期（12/2 约 08:05，UTC 12/2 00:05），约 24 小时，覆盖欧美周二（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 215 条标题。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：周二标题约 215 条（上期约 206 条），体育与零售仍占一定比例，但巴菲特逝世、黄仁勋国会质询、参院民主党领袖选举、BAAJA 法案、金正恩访华会谈、AI 网络安全与以色列政局均有实质新内容。需注意：巴菲特卸任董事长的月份（CNBC 称 9 月、卫报称 2 月）及身家/市值数字各源略有出入；黄仁勋听证为闭门进行，目前主要依据会前书面陈述，记录稿尚未公布；舒默 38-12 的票数为媒体转述秘密投票，非正式公布；加拿大「AI 赋能」为官方判断，AISI 测试细节目前主要来自卫报；联合国黎巴嫩报告的伤亡数字两源不一致；西岸教堂袭击者身份尚未查明；也门沙特境内袭击为「据报」。本窗口之后关注：12/2 英伟达总法律顾问特特尔作证、12/3 黄仁勋出席参院银行委员会公开听证、商务部长拉特尼克是否出席 12/10 听证、金正恩预计周四返回、艾森科特组阁表决（以方媒体称最早周四，上期关注的 12/6 时限仍在）、特朗普是否签署 BAAJA、周五英王查尔斯召集的 AI 安全峰会、DWP 服务恢复、西班牙 12/23 新国会召集与 PP–Vox 谈判、12 月 8–9 日美联储议息、12 月中旬迈阿密 G20 峰会。",
+  "vsYesterday": "相对上一期（12/1）：新话题：沃伦·巴菲特去世，享年 96 岁；美国众议院通过 BAAJA 许可改革法案，送交特朗普签署。续报：黄仁勋周二在众院外交事务委员会与中国问题特别委员会闭门质询前发表书面陈述，否认向爱丽丝·黄提供敏感信息、否认知情芯片流入中国，特朗普称陈述「听起来很真实」并讨论对华出售 Blackwell，商务部长拉特尼克被指可能缺席 12/10 听证；参院民主党以约 38-12 选举舒默连任领袖、击败范霍伦；金正恩与习近平在北京举行会谈，习称对金「坚定支持」不变；加拿大发现疑似 AI 赋能的政府网络入侵并警告部分公共服务可能下线，英国 AISI 称 OpenAI 前沿模型在约 5 小时内破解其最难网络测试，DWP 中断进入第五天；以色列——特朗普与艾森科特首次直接通话，反对党联盟更接近组阁，联合国人权机构发布黎巴嫩冲突报告，约旦河西岸教堂遭纵火。上期已报的 Anthropic 格密码论文与阿莫代伊「限速」主张，本窗口多为复述或股价讨论，无实质新进展，列入索引。杜特尔特辩护称「行刑队」为「民间传说」；西班牙人民党领袖费霍公开讲话未提 Vox，新国会定于 12 月 23 日召集；俄军对乌克兰发动大规模导弹与无人机袭击，基辅有人员伤亡，英国驻基辅大使官邸被弹片击中；也门胡塞武装据报在沙特境内的袭击造成也门士兵重大伤亡（卫报为「据报」，尚未被多方证实）。加州暴雨、众议院通过第二项爱泼斯坦相关法案、萨尔瓦多对 560 余名涉嫌帮派成员的大规模审判等列入索引。霍尔木兹第三艘油轮、OPEC+、Allstate、加纳取款限制本窗口无实质新进展。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新故事：全球/商业",
+      "title": "沃伦·巴菲特去世，享年 96 岁：伯克希尔·哈撒韦宣布这位名誉董事长「安详离世」，未公布原因；格雷格·阿贝尔已于 2025 年底接任首席执行官，其子霍华德今年接任董事长",
+      "facts": [
+        "公司宣布：多家媒体援引伯克希尔·哈撒韦声明称，名誉董事长沃伦·巴菲特于周二去世，享年 96 岁。半岛电视台称公司表示他「安详离世」（passed away peacefully），未提供更多细节。卫报称其子霍华德在声明中也使用「安详」一语，并写道：「今天，我们的家庭失去了一位父亲、祖父和曾祖父……伯克希尔和世界失去了一个对许多人意义重大的人。」",
+        "职务交接：CNBC 与 NPR 称，巴菲特于 2025 年底卸任首席执行官，由原非保险业务副董事长格雷格·阿贝尔继任。董事长一职由儿子霍华德接任、巴菲特改任名誉董事长并留在董事会——但卸任董事长的月份各源不一致：CNBC 称是「今年 9 月」，卫报称是「2 月」，NPR 只写「今年早些时候」。阿贝尔在声明中称：「历史将把沃伦记录为有史以来最伟大的投资者。」",
+        "身家与公司规模：卫报援引彭博亿万富豪指数，称其去世时净资产为 1580 亿美元；CNBC 称个人财富约 1600 亿美元，半岛电视台称逾 1500 亿美元。CNBC 称，在他执掌伯克希尔的六十年里，公司年化复合回报率近 20%，几乎是标普 500 指数的两倍；2024 年 8 月伯克希尔成为首家市值超过 1 万亿美元的非科技公司，周二收盘市值为 1.2 万亿美元。卫报则将伯克希尔描述为价值 1.1 万亿美元的企业集团，并称 1965 年投入该公司的 100 美元如今价值超过 400 万美元。",
+        "慈善：CNBC 称，巴菲特 2006 年承诺将 99% 的财富捐给慈善后，已捐赠逾 600 亿美元；2026 年 7 月他表示将加快节奏，目标是到 2034 年把全部伯克希尔财富分配给四个与家族相关的基金会；刚刚过去的感恩节，他将年度捐赠提高到 55 亿美元，为原先的四倍以上。",
+        "生平要点：1930 年 8 月 30 日生于内布拉斯加州奥马哈，有「奥马哈先知」之称。长期搭档查理·芒格 2023 年去世。每年伯克希尔股东大会常被称为「资本主义的伍德斯托克」。妻子方面：1952 年与苏珊·汤普森结婚，1970 年代起分居、直至她 2004 年去世；2006 年与长期伴侣阿斯特丽德·门克斯结婚，直至巴菲特去世。"
+      ],
+      "readingA": "权力与慈善安排都已提前铺垫：首席执行官、董事长在他去世前已经交接，加速捐赠也有明确时间表，因此这更像一位已经「交班」的标志性人物的谢幕，而非突如其来的治理真空。各方对他作为价值投资普及者和长期复合回报纪录保持者的历史地位几乎没有争议。",
+      "readingB": "伯克希尔的市值溢价中有相当一部分来自巴菲特个人的信誉与资本配置能力，接班团队尚未在没有他在场的完整周期中接受检验。身家、市值与卸任董事长时间在报道中已出现出入，说明即便是「事实清楚」的讣告，关键数字仍需后续官方确认；市场对他不可替代性的定价可能要到交易中才会显现。",
+      "disagree": "分歧不在他是否是一代最重要的投资者，而在于：伯克希尔在他去世后能否维持长期超额回报，以及加速把财富转入家族基金会，会在多大程度上改变公司的资本结构与社会影响力。",
+      "synthesis": "可以确认的是：巴菲特于周二去世，享年 96 岁，公司称其安详离世但未说明原因；经营职责此前已交给阿贝尔，董事长已由其子接任。不确定的是具体死因、卸任董事长的准确月份，以及市场与捐赠安排的后续影响。",
+      "unknown": "死因、去世地点与具体时间；伯克希尔是否会发表更完整的官方时间线；美股在讣告公布后的交易反应（本窗口截稿时主要报道仍使用周二收盘市值）；阿贝尔与董事会是否调整投资、回购或子公司管理政策。",
+      "confidence": "高（公司声明与 CNBC、卫报、NPR、半岛电视台一致报道去世及「安详离世」）；死因未公布；净资产与市值数字略有出入；卸任董事长月份存在 CNBC 与卫报的直接冲突。",
+      "sources": [
+        {
+          "label": "CNBC：沃伦·巴菲特去世，享年 96 岁",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        },
+        {
+          "label": "卫报：巴菲特去世，其子称其「安详」离世",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
+        },
+        {
+          "label": "NPR：传奇投资者沃伦·巴菲特去世",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+        },
+        {
+          "label": "半岛电视台：打造伯克希尔的美国投资者去世，享年 96 岁",
+          "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：科技/AI与中美",
+      "title": "黄仁勋在众议院闭门质询前发表书面陈述：称不相信曾向爱丽丝·黄提供敏感信息、不相信对方是中国间谍，并称英伟达未在知情情况下向可能把芯片转运至中国的客户出售受限产品；特朗普称陈述「听起来很真实」，并表示愿考虑对华出售 Blackwell；共和党参议员扬言若商务部长拉特尼克拒绝作证将支持发出传票",
+      "facts": [
+        "书面陈述：BBC、CNBC、卫报与 TechCrunch 均援引黄仁勋在周二闭门质询前发布的五页书面陈述。他写道：不相信自己曾向爱丽丝·黄提供有关英伟达或其他事项的敏感或机密信息；在与对方「往来」期间，不相信她是中国情报人员或间谍，也从未收到美国政府针对她的「防御性情报简报」。关于芯片，他表示：相信英伟达遵守了所有适用的出口管制与国家安全法律；英伟达未曾向它认为正在或将会把芯片转运至中国的客户出售受限芯片；「据我所知」客户 Megaspeed 没有把芯片转运到中国。爱丽丝·黄是英伟达新加坡客户 Megaspeed 的前高管，与黄仁勋没有亲属关系；中国方面驳斥针对黄仁勋的间谍指控是「毫无根据的猜测」。",
+        "个人生活：CNBC 称，这是他首次在书面陈述中承认与爱丽丝·黄有「往来」，但并未明确确认两人存在婚外情；陈述广泛承认并后悔多段「婚外情」。他写道：「我在个人生活中犯了严重错误。我对妻子不忠。我的行为伤害了她、我们的孩子和我们的家庭。」BBC 称他在准备好的讲话中也承认了「个人生活中的严重错误」。他在记者包围的走廊里没有回答提问，进入众议院雷伯恩办公楼的听证室。",
+        "听证安排：质询为闭门、有记录的谈话，对象是众议院外交事务委员会与中国问题特别委员会的两党领衔议员，共四人。The Verge 称他在上午约 9 点前进入房间，并在里面待了数小时；在场议员大多在谈话结束前离开时拒绝向记者置评。记录稿预计最早周三公布。原定参加的众院情报委员会已缺席（上期已报）。英伟达总法律顾问蒂姆·特特尔定于周三接受类似质询；黄仁勋周四将出席参议院银行委员会公开听证。The Verge 称，特特尔据报曾在商务部把对 Megaspeed 的调查移交司法部之前，与一名商务部高官沟通，议员就此提出英伟达影响力问题。",
+        "特朗普：黄仁勋抵达国会时未发言。特朗普在白宫会见阿塞拜疆总统阿利耶夫时对记者说，他「一直对黄仁勋感觉很好」，称其是「伟大的绅士」，并称这份陈述「在我听来非常真实」。「他会被问几天，然后我想，如果一切都没问题，我们就得让他回去做生意。」他还表示，相信黄仁勋复职帮助避免了「市场崩溃」，并说美国会「相当仔细地」观察科技领袖是否存在情报妥协，但反复表示不相信黄仁勋本人被外国情报机构拿下。CNBC 称，特朗普还放出风声，表示愿考虑允许英伟达向中国出售比目前已获准出口产品更强的 Blackwell 芯片：他转述黄仁勋称还有两款「令人难以置信」的芯片将使 Blackwell「在某种程度上过时或更旧」，因此希望能卖给中国；并说「包括黄仁勋在内的很多聪明人」主张「把所有东西卖给所有人」，以在竞争对手造出自己的芯片前占领市场，「我也理解这一观点。那是黄仁勋的观点。」",
+        "对华销售立场与后续质询：TechCrunch 与 The Verge 援引书面陈述称，黄仁勋坚持认为有限度对华出售芯片最有利于美国保持 AI 基础设施主导权：「限制美国供应商可能让华为等公司获得受保护的本土市场，从而做大规模、发展与我们竞争的技术和标准，并扩大中国在全球的影响。」他也写道「这并不意味着每一笔销售都应被允许」，并「尊重」不同意见者。民主党众议员米克斯在听证前对 CNBC 说：「我们不能只靠黄仁勋把事情查清楚，我们需要听到政府方面的声音。」民主党人已表示，明年掌控两院后要把调查扩大到特朗普政府官员。The Verge 采访未获准出席的外委会民主党人加布·阿莫称，即便接受「当时不相信她是间谍」，仍需解释她可能如何影响黄仁勋的判断与对公司的指示，并质疑英伟达「直到几天前才有首席合规官」，扁平结构缺乏制衡。",
+        "拉特尼克：CNBC 称，参院银行委员会共和党议员约翰·肯尼迪对记者表示，他了解到商务部长霍华德·拉特尼克「原本定于下周出席，现在却不再愿意出席」，「我不是主席，但我会投票支持向他发出传票」。委员会主席蒂姆·斯科特 11 月曾邀请拉特尼克出席 12 月 10 日有关英伟达与商务部角色的听证；商务部发言人当时曾说拉特尼克「已主动同意自愿出席」。俄亥俄州共和党参议员伯尼·莫雷诺对 Politico 表示，他也听说拉特尼克不会出席，但「他应该出席」。商务部及斯科特、伊丽莎白·沃伦方面未立即回应 CNBC 的问询。",
+        "同期产品与市场：周二英伟达在华盛顿举行 GTC DC 开发者大会。CNBC 称公司公布开源模型家族 Nemotron 4（将有 Ultra、Super、Lightning 三档，其中 Super 计划 2027 年初首发）以及面向太空、将于明年随 SpaceX 发射的 Kyber Galaxy GPU 系统（72 块 Rubin GPU 与 32 块 Vera CPU）。另宣布与竞争对手 Cerebras 达成为期多年的 AI 推理合作：由英伟达系统处理提示、Cerebras 负责生成 token，Cerebras 股价周二上涨 17%；英伟达股价上涨 2.79%。"
+      ],
+      "readingA": "在被要求面对国会的第一天，黄仁勋把关键指控几乎全部否认，并把「从未收到防御性简报」写进记录，等于把责任推向情报与出口管制体系是否提前示警。特朗普高调背书、讨论放宽 Blackwell，并要求「问几天就让他回去做生意」，说明白宫仍视他为美国 AI 战略的核心人物；同期发布开源模型与太空计算，也是在用业务节奏淡化丑闻。",
+      "readingB": "闭门、仅四名议员在场、情报委员会缺席，加上书面陈述大量使用「不相信」「据我所知」，本身并不能证明没有泄密或转运。记录稿尚未公布，外界看到的只是会前口径。拉特尼克被指不愿出席、民主党扬言明年动用传票，说明此次质询可能被做成可控的「走过场」。把 Blackwell 对华销售与个人丑闻绑在同一天讨论，也可能是在把危机转化成政策交易。",
+      "disagree": "核心分歧有两层：一是书面否认在多大程度上可信，必须等到记录稿、特特尔证词和可能的商务部文件；二是特朗普对黄仁勋的庇护和对华芯片松绑，是稳定市场与产业的必要之举，还是把国家安全调查政治化。",
+      "synthesis": "可以确认的是：黄仁勋在闭门质询前发表了系统否认泄密、否认知情转运的书面陈述，并承认对妻子不忠；特朗普公开称其陈述真实，且讨论了对华出售 Blackwell 的可能性。闭门谈话内容、商务部长是否出席 12 月 10 日听证，以及出口管制调查的结论，均尚未揭晓。",
+      "unknown": "闭门质询记录稿将何时、以何种删节程度公布；特特尔与商务部往来的具体内容；拉特尼克是否真的拒绝出席、斯科特是否会启动传票；爱丽丝·黄本人与 Megaspeed 调查的进展；特朗普关于 Blackwell 的表态会否变成实际许可。",
+      "confidence": "高（书面陈述要点经 BBC、CNBC、卫报、TechCrunch、The Verge 交叉引用）；听证过程因闭门而无法核验；拉特尼克「不愿出席」目前是议员转述，当事方未回应；Cerebras 与太空计算为公司单方发布的产品消息。",
+      "sources": [
+        {
+          "label": "BBC：黄仁勋对国会称不相信自己向涉嫌中国间谍提供了敏感信息",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+        },
+        {
+          "label": "CNBC：黄仁勋称不相信爱丽丝·黄是中国间谍",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
+        {
+          "label": "卫报：众院领袖就与涉嫌中国间谍的婚外情质询黄仁勋",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+        },
+        {
+          "label": "TechCrunch：黄仁勋为对华芯片策略辩护，否认违反国家安全规定",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+        },
+        {
+          "label": "CNBC：共和党参议员称若拉特尼克拒绝就英伟达作证将支持传票",
+          "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+        },
+        {
+          "label": "The Verge：黄仁勋的国会关卡才刚刚开始",
+          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：美国政治",
+      "title": "民主党参议员选举舒默连任领袖：秘密投票以约 38 票对 12 票击败范霍伦，这是 1994 年以来该党首次有竞争的领袖选举；两人随后共同见记者淡化分歧，进步派团体称这是「投票维护现状」",
+      "facts": [
+        "结果：CNBC、卫报等称，民主党参议员周二选择让纽约州参议员查克·舒默继续担任领袖，拒绝了马里兰州参议员克里斯·范霍伦的挑战。这是一场秘密投票。卫报称美联社援引熟悉计票的人士报出 38 票对 12 票；CNBC 称 MS NOW 亦报道为 38-12。舒默将在明年 1 月以多数党领袖身份领导参议院——中期选举后民主党预计拥有 56 席对 44 席的多数。这是 1994 年以来民主党在参院首次出现有竞争的领袖选举。",
+        "谁投了票：只有将在明年 1 月就任的 54 名民主党人投票。康涅狄格州参议员克里斯·墨菲因中风康复缺席；即将就任明尼苏达州州长的艾米·克洛布彻没有投票资格。卫报称，当选堪萨斯州参议员的亚当·汉密尔顿、俄勒冈州资深参议员杰夫·默克利投票支持范霍伦；佐治亚州参议员乔恩·奥索夫宣布弃权；即将代表爱荷华州的乔希·图雷克称自己把票投给了伊利诺伊州参议员塔米·达克沃思。威斯康星州参议员塔米·鲍德温等则以中期「创纪录」选情为由支持舒默。",
+        "公开表态：投票后两人共同见记者。舒默称范霍伦的竞选「体面」，「从未变得恶毒或不诚实」，并说「特朗普的乌云笼罩着美国」，责任比以往更重；称已与范霍伦讨论将把立法推向本院，口号是「成本、混乱、腐败」。范霍伦祝贺舒默，并说这次投票「是成员讨论今后如何运作的重要机会，我相信我们会看到一些变化」，同时强调推进「民粹议程」。舒默还称，新国会开始后将「在党团内充分讨论」是否保留阻挠议事（filibuster）规则。",
+        "反弹：进步派团体「不可分割」（Indivisible）联合执行董事埃兹拉·莱文说：「在一场由愤怒选民要求改变所驱动的历史性浪潮选举之后，多数民主党参议员的第一项行动却是投票维护现状。」日出运动（Sunrise Movement）执行董事 Aru Shiney-Ajay 说：「年轻人在 11 月 3 日投票要求改变。选举舒默是对这些选民的拒绝。」卫报称，对舒默的不满在 2025 年 3 月他错过一次迫使政府停摆的机会、以及此后被视为支持结束创纪录拨款断档的协议后公开化，再加上他不愿支持切断对以色列援助和取消阻挠议事规则。CNBC 称《纽约邮报》周一援引 Honan Strategy Group 民调，称奥卡西奥-科尔特斯若在 2028 年民主党初选中对阵舒默将以 52% 对 26% 击败他——该民调为单一来源，且舒默尚未表明是否寻求连任参议员。"
+      ],
+      "readingA": "中期选举为民主党拿下两院多数后，党团把功劳记在舒默名下并选择连续性，避免在特朗普任期最后两年开局就陷入内斗。舒默与范霍伦迅速合体见记者，并承诺讨论阻挠议事规则，说明挑战至少迫使领导层回应「如何运作」的问题，而不必然意味着路线不变。",
+      "readingB": "秘密投票中仍有约四分之一的投票者支持挑战者或另投他人，再加上进步派团体与青年组织的公开愤怒，说明「团结」更多是仪式。若选民在 11 月要的是更强硬地对抗特朗普、更民粹的经济议程，那么第一件事选出 2017 年就任的领袖，可能在明年立法和 2028 年党内初选中反噬。",
+      "disagree": "38-12 是对舒默中期选战能力的认可，还是党团回避选民「要改变」的信号；以及接下来在阻挠议事、对以政策和对特朗普的对抗策略上，范霍伦所说的「变化」会不会真正出现。",
+      "synthesis": "可以确认的是：舒默赢得了这场 30 年来首次出现的领袖挑战，将在 1 月出任多数党领袖；计票数字来自媒体转述而非正式公布。进步派的反弹是公开而迅速的，但党团短期内选择了延续而非换将。",
+      "unknown": "正式的记名或官方核准票数（若永远不公布）；哪些现任与新当选议员投了舒默或范霍伦的完整名单；阻挠议事规则讨论的时间表与实质方案；舒默是否竞选 2028 年连任。",
+      "confidence": "高（选举结果有 CNBC、卫报等多方报道）；38-12 为美联社/MS NOW 转述秘密投票，非正式公布；关于 2028 年初选的民调仅《纽约邮报》单一来源。",
+      "sources": [
+        {
+          "label": "CNBC：舒默击败范霍伦当选参院多数党领袖",
+          "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+        },
+        {
+          "label": "卫报：民主党选择舒默连任领袖，尽管面临进步派挑战",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer"
+        },
+        {
+          "label": "卫报：年轻人痛斥民主党选择舒默是「投票维护现状」",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：朝鲜与中国",
+      "title": "金正恩与习近平在北京举行会谈：中方将此行定为金正恩首次对华「国事访问」，习称对金领导朝鲜社会主义事业的「坚定支持」不会改变；金称中国是「最可信赖」的邻邦，韩国情治部门预计他周四返回",
+      "facts": [
+        "会谈与规格：BBC 与卫报称，金正恩于周二在北京与习近平举行会谈。北京将此行定为他首次对华「国事访问」。BBC 称，上一次北京以国事访问规格接待朝鲜领导人是 1982 年金日成访华、会见邓小平和赵紫阳。卫报称这是金正恩 2011 年执政以来第七次已知的访华行程，今年 10 月他曾一日往返丹东并走过新建的新鸭绿江大桥。",
+        "行程：金正恩周一晚乘坐专列离开平壤。法新社称装甲列车约于周二当地时间 1 时经过中国边境城市丹东，约 14 时驶入北京火车站。朝鲜官媒称，随行人员包括金正恩的主要助手赵勇元、外相崔善姬以及其他党政高级官员；卫报援引朝中社称其妻子李雪主同行。中国央视画面显示，金正恩夫妇周二晚在人民大会堂走红毯出席欢迎仪式。韩国国家情报院称，金正恩预计周四返回平壤。",
+        "双方表态：BBC 援引中国官媒公布的内容称，金正恩说再次见到习近平「非常高兴和荣幸」，称中国是朝鲜「最可信赖」「最可靠」的邻邦；习近平说，今年在两国关系史上是「具有特殊意义的标志性一年」，并强调：「我们对金正恩总书记领导朝鲜民主主义人民共和国社会主义事业的坚定支持不会改变。」卫报援引央视播出的摘录称，习近平还说，中国党和政府「重视中朝传统友谊的坚定立场不会改变」；金正恩称发展对华关系是他「最坚定的战略选择」，并承诺打造「最特殊、最巩固、最真诚的关系」。习近平还表示，应指导政府部门落实已有共识、扩大务实合作、推进跨境基础设施建设，并「以中朝关系发展的确定性应对外部环境变化带来的不确定性」。",
+        "更广背景：此行距深圳三方会晤约两周，也距习近平前往佛罗里达出席 G20、将会见特朗普约两周。BBC 称其了解，深圳会晤期间曾试图安排特朗普与金正恩见面，但未能实现；特朗普曾多次表示希望再次见到金正恩。卫报称，分析人士认为中方接下来可能希望促成金特会，以凸显其调停角色。BBC 称，朝鲜官媒上周公布金正恩视察原子弹头和核材料生产设施的照片。卫报称，去年中朝贸易约 27 亿美元，较 2024 年增长 25%，仍低于疫情前水平。"
+      ],
+      "readingA": "把访问升格为「国事访问」，并在公开表述中承诺「坚定支持」不变、推进跨境基建，表明北京要在金正恩与俄罗斯走近、以及特朗普寻求再办金特会的背景下，重新确认对朝关系的主渠道地位。金正恩在深圳缺席后迅速访华，也可能是为了听取习近平原先与特朗普、普京会谈的结果，并为可能的下一步外交铺路。",
+      "readingB": "目前公布的几乎都是欢迎仪式和官媒口径，未见联合公报中关于核计划、对俄援军或对美接触的具体承诺。「坚定支持」是关系表态，不等于中方会在制裁、军事合作或金特会上给出新的可验证让步。访问安排高度封闭，外界很难判断实质交换是什么，以及这是否只是为迈阿密 G20 前的场面服务。",
+      "disagree": "这是中朝关系的实质性再绑定，还是一次高规格但内容稀薄的展示；以及北京是否真的在为特朗普与金正恩的会面做媒，还是仅在管理各方预期。",
+      "synthesis": "可以确认的是：金正恩已与习近平在北京举行高规格会谈，双方公开强调友谊与「坚定支持」，行程预计持续到周四。核问题、对俄关系和是否安排金特会，均未在已公开内容中得到具体说明。",
+      "unknown": "会谈是否产生未公开的协议或经济、军事安排；金正恩在京其余行程与回程时间是否变化；中方是否会在 G20 前后公开提出金特会安排；朝鲜近期展示核设施与此行有无直接关联。",
+      "confidence": "高（行程与公开表态有 BBC、卫报及中朝官媒交叉报道）；「坚定支持」等表述来自中国官媒/央视摘录；深圳期间曾尝试安排金特会为 BBC「了解到」的说法；分析人士对下一步金特会的判断属于推测。",
+      "sources": [
+        {
+          "label": "BBC：习近平在金正恩国事访问首日承诺「坚定支持」",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "label": "卫报：金正恩在首次对华国事访问中与习近平举行会谈",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新故事：美国政策/能源与科技",
+      "title": "美国众议院以 249 票对 176 票通过 BAAJA 许可改革法案，参议院上月已通过，现送交特朗普签署；法案旨在加快能源与数据中心等基建审批，同时削弱数十年来的环保与司法审查，民主党内部分裂，环保组织与部落反对",
+      "facts": [
+        "表决：NPR、CNBC、卫报与 The Verge 称，众议院周二通过《两党美国可负担性与就业法》（Bipartisan American Affordability and Jobs Act，简称 BAAJA），票数为 249 对 176。卫报称，除 11 名共和党人外均投了赞成票，另有 46 名民主党人打破党团领导层立场投了赞成票。参议院已于上月以 62 票对 33 票通过该法案，现送交特朗普签署。特朗普上月在 Truth Social 称这将是「美国能源独立与主导地位的重大胜利」，并写到立法将把「美国优先能源议程」法典化，确保「管道、矿山和发电厂」能以前所未有的速度建设。卫报称，程序性的开启辩论表决为 213 对 210，未加入修正案。",
+        "法案内容：报道称，法案旨在缩短联邦许可周期，加快从太阳能电站到油气管线等各种能源项目，并便利数据中心建设。支持者与批评者都提到：它将加快输电线路建设，并把更多输电成本转给数据中心。The Verge 称，法案强制采用所谓「and pricing」计费，让数据中心等大型用户既为既有基础设施付费，也为新增输电的增量成本付费；还要求大型数据中心开发商在开工前向公用事业提供财务保证，即使数据中心中途关闭也须覆盖成本，并要求公用事业披露对数据中心的售电量。自然保护协会（NRDC）气候项目主管克里斯蒂·戈德弗斯对 NPR 说，输电相关内容「大约占法案的四分之一」，其余则是改写施行逾 55 年的基础环境法律。卫报称，法案将诉讼期限限制为 150 天，并削弱《清洁水法》《濒危物种法》等在项目审批中的作用。The Verge 称，法案使人们更难在法庭上挑战项目，并豁免某些项目接受《国家环境政策法》（NEPA）审查；即便联邦机构违反 NEPA，法院也不能彻底叫停项目，而只能要求机构补正。",
+        "谁支持、谁反对：CNBC 称，清洁能源团体、工会与化石燃料团体组成的联盟支持法案，环保组织和部落反对。NPR 称，科技与大型能源公司中也有许多支持者。民主党领袖杰弗里斯与凯瑟琳·克拉克、皮特·阿吉拉尔发表联合声明，承认迫切需要许可改革，以使数据中心「付出应有份额」并推动清洁能源，但批评法案「掏空」NEPA、「损害部落主权」、「取消司法审查」，且「未能在法律上保证特朗普政府会落实增加低碳能源产能的项目」。NRDC 总裁马尼什·巴普纳称这是在「现代电网」与环保倒退之间制造「虚假选择」。石油变革国际组织、生物多样性中心、Oceana 等则措辞更为激烈，称法案为管道商、大型科技游说集团和天然气行业而写，且「没有修正案、没有听证会」。两党政策中心的 Xan Fishman 则认为，更新「往往让项目一拖数年甚至数十年」的规则，有助于降低能源成本并减少污染。参议院共同起草人为民主党人本怀特豪斯、马丁·海因里希与共和党人谢莉·摩尔·卡皮托、迈克·李。",
+        "影响评估并不一致：The Verge 称，未来资源研究所（Resources for the Future）的模型显示，到 2041 年平均发电成本最多可能下降 7%；荣鼎集团（Rhodium Group）估计，到 2040 年居民电费每年可能降低 50 至 78 美元，且两家机构都预测可再生能源产能上升、温室气体下降。但 NRDC 周二发布的分析称，若特朗普政府一边支持数据中心、一边阻挠可再生能源、偏向化石燃料，BAAJA 仍会导致更多温室气体排放。"
+      ],
+      "readingA": "这是多年来「让美国重新建得起来」的两党妥协终于落地：在民主党即将拿回国会、共和党仍掌握白宫的窗口期，把加快输电、让数据中心承担成本与缩短诉讼周期打包通过，可能缓解电价压力并给 AI 基建一个更可预期的审批框架。法案由两党参议员共同起草、并已获数十名民主党众议员支持，说明它并非单纯的党派胜利。",
+      "readingB": "所谓「加快清洁能源」是封面，实质是削弱 NEPA、清洁水法和濒危物种法，并限制公众、部落与法院的制约，相当于把钥匙交给化石燃料与大型数据中心开发商。气候模型相互矛盾，说明环境后果高度取决于特朗普政府如何实施；在没有修正案、民主党领袖明确反对的情况下强行送至总统案头，可能在明年新国会面临修订或诉讼。",
+      "disagree": "BAAJA 主要是在修「审批过慢」的制度缺陷，还是在做「五十年来最剧烈的环保回退」；以及数据中心成本转嫁条款，是否足以抵消放松环境审查带来的排放与社区风险。",
+      "synthesis": "可以确认的是：众议院已通过该法案，参议院上月已经通过，只待特朗普签署；表决数字与两党分裂都有多源报道。它对电价、排放和部落权利的实际影响，仍取决于实施细则与后续诉讼。",
+      "unknown": "特朗普签署的时间与是否附加行政声明；各联邦机构将如何改写实施规则；NRDC 与荣鼎、未来资源研究所模型为何结论不同；可能出现的法律挑战及其进度。",
+      "confidence": "高（投票结果与送交总统的事实经 NPR、CNBC、卫报、The Verge 一致报道）；气候与电价影响依赖模型，结论不一；部分措辞激烈的反对声明来自立场团体。",
+      "sources": [
+        {
+          "label": "NPR：众议院把引发环保人士分裂的许可改革法案送交特朗普",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
+        },
+        {
+          "label": "CNBC：众议院通过能源与科技行业寻求的 BAAJA 许可法案",
+          "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+        },
+        {
+          "label": "卫报：美国众议院通过大规模联邦许可规则改革",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill"
+        },
+        {
+          "label": "The Verge：国会通过大型基础设施法案",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报：网络安全",
+      "title": "加拿大称发现疑似由 AI 工具助推的政府网络入侵，警告部分公共网站可能暂时下线；英国 AISI 称 OpenAI 前沿模型以 5 小时 18 分、约 50 美元代币成本破解其最难网络测试；金融行为监管局负责人将网络威胁比作 1939 年；DWP 福利系统中断进入第五天",
+      "facts": [
+        "加拿大：卫报与 TechCrunch 称，加拿大政府表示在其数字网络中发现未经授权的活动，看起来涉及 AI 工具，并警告部分公共网站和服务可能暂时下线。首席信息官办公室称，活动是在过去数周内发现的，任何关闭都将是安装安全补丁期间的预防措施。外交部长阿妮塔·阿南德说，外交部于 11 月 25 日发现一套用于签发出口许可的在线系统被入侵，该系统曾暂时关闭，已于周六恢复；官员正在联系受影响用户并展开调查，但未指明攻击者，也未说明是否有信息被访问或窃取。她在声明中说：「这次入侵是在发现加拿大政府网络内未经授权的活动之后揭露的，这些活动似乎是使用 AI 赋能工具的恶意网络威胁造成的。」加拿大网络安全中心称，攻击者越来越多地使用自动化和 AI 赋能工具，把已知漏洞的利用速度加快，使机构「响应时间更短」。政府称若确认信息被取走，将通知当事人。",
+        "英国 AISI 测试：卫报称，英国 AI 安全研究所（AISI）公布，OpenAI 的前沿模型破解了该机构有史以来最困难的网络挑战，只用了 5 小时 18 分、约 50 美元（38 英镑）的 AI 代币，而人类专家团队设计这道题花了五个月。AISI 曾希望这套测试能用上数月。所长亨利·德佐特说：「我们第一次测试时，模型就直接闯关了。我们原以为这个难度可以维持长得多的时间。」卫报称被测模型是约两周前上市的版本，报道中写作 GPT-6.2 Astra，并称它以「此前在该机构测试中未见过的」原创实验性黑客手法解题。国家网络安全中心（NCSC，隶属政府通信总部）强调，所测试的 OpenAI 模型没有面向公众模型的那些网络攻击防护栏；但测试仍显示「网络能力的显著跃升」，英国一部分企业网络「现在可能被攻破」。NCSC 副首席技术官彼得·黑格呼吁机构「立刻、紧急地」重新评估韧性，并称 2025 年或更早的网络风险分析可能已经过时。OpenAI 则称，AISI 测试的是部署前版本，正式上线时已为高风险网络安全协助收紧防护，并增加了更广泛访问所需的额外审查，这些保护降低了滥用风险。卫报称，测试结果在首相伯纳姆周一发表「必须划下界限、确保人类保持对 AI 的控制」的讲话前就已提交给他；英王查尔斯召集的 AI 安全峰会预计周五在白金汉宫举行。",
+        "监管警告与 DWP：卫报称，英国金融行为监管局（FCA）首席执行官尼克希尔·拉蒂在伦敦首届国防投资峰会上，把当前网络威胁比作 1939 年——当时包括丘吉尔在内的议员敦促政府更快备战。他担心公共机构与银行推迟建设防御，且各部门的高级防御能力是「各自为政」发展出来的。同行的发言中，凯瑟琳·布拉迪克周二对议员表示，对支撑全球金融系统的密码学「潜在脆弱性」「非常担忧」；英格兰银行最新《金融稳定报告》把银行加快转向后量子密码学称为「紧迫的金融稳定优先事项」。与此同时，DWP 称周二仍在「尽快、安全地恢复服务」，上期所报的福利与养老金在线系统中断已进入第五天，政府仍未公布攻击者身份。",
+        "其他相关：TechCrunch 称，加拿大是近几周一系列事件中的最新一例，此前已有韩国金融业、加纳多家银行以及英国 DWP 的 AI 驱动或被官方称为 AI 赋能的攻击。该文还称，路透社周二报道希腊正在调查一起涉嫌由中方主导、针对该国多个重要部门的黑客活动，但暂不清楚其中是否使用了 AI——此条目前为 TechCrunch 转述路透社的单一来源。"
+      ],
+      "readingA": "官方认定的 AI 赋能攻击正在从英国扩大到加拿大，并可能波及更多政府系统；与此同时，英国自己的安全机构用开源时间尺度证明，前沿模型已经能在数小时内破解原先按「可用数月」设计的测试。把威胁比作 1939 年并非修辞过当，而是承认防御投资已经滞后于能力曲线，公共福利系统和金融基础设施处在最脆弱的位置。",
+      "readingB": "「看起来使用了 AI 工具」仍是加拿大官方的初步定性，攻击者、是否失窃、与其他国家事件有无关联均未证实。AISI 测试的是去掉公众防护栏的部署前模型，OpenAI 强调上线版本已收紧限制，因此测试结果不能直接等同于「市面上的模型已经可以随便攻破英国企业网」。把多国事件串联成一条「AI 攻击浪潮」，有把原因简化、从而掩盖政府 IT 长期欠账的风险。",
+      "disagree": "当前真正的转折点是模型能力的跃升，还是政府网络防御的长期不足被一系列事件集中暴露；以及这类官方测试应否在模型公开上市前成为强制门槛。",
+      "synthesis": "可以确认的是：加拿大已公开承认政府网络出现疑似 AI 赋能的入侵，并采取预防性下线；英国 AISI 与 NCSC 公布了前沿模型快速破解高强度测试的结果；DWP 服务仍未完全恢复。攻击归因、数据是否失窃、以及公开模型的实际滥用风险，仍缺少独立技术证据。",
+      "unknown": "加拿大出口许可系统是否有数据被取走、攻击者是谁；DWP 攻击者身份与恢复时间；AISI 测试题目的具体性质及公开模型在同等条件下的表现；希腊事件是否与 AI 有关；周五白金汉宫峰会将产生何种成果。",
+      "confidence": "中高（加拿大与英国官方表态有卫报、TechCrunch 报道；AISI 测试细节目前主要来自卫报）；「AI 赋能」多为官方判断；希腊一事为转述路透社的单一来源。",
+      "sources": [
+        {
+          "label": "卫报：加拿大在发现 AI 网络攻击后警告公共网站可能下线",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        },
+        {
+          "label": "TechCrunch：加拿大或在政府遭 AI 黑客攻击后下线部分公共服务",
+          "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+        },
+        {
+          "label": "卫报：OpenAI 前沿模型用五小时破解英国最难网络测试",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+        },
+        {
+          "label": "卫报：英国金融监管负责人称网络攻击威胁堪比 1939 年",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：以色列与地区",
+      "title": "特朗普与以色列反对派领袖艾森科特首次直接通话，称「波长相同」，艾森科特宣布与贝内特、拉皮德达成联盟协议、更接近取代内塔尼亚胡；联合国人权机构称有合理理由相信以色列在黎巴嫩冲突中犯下战争罪与危害人类罪，同时指控真主党犯下战争罪；约旦河西岸多家教堂遭纵火",
+      "facts": [
+        "特朗普与艾森科特：卫报称，特朗普周二表示，他与以色列反对派领袖加迪·艾森科特在首次直接通话中「波长相同」，通话「非常有建设性」，尤其在如何对待伊朗上看法相近：「那些看法就是，不能让伊朗拥有核武器。」特朗普称艾森科特在伊朗问题上与内塔尼亚胡「态度非常相似」。但艾森科特本人曾表示，至少在新政府就职前，以色列不应对伊朗发动新的打击。美以媒体上周报道，内塔尼亚胡曾向特朗普施压要求允许对伊朗再打，但被拒绝。特朗普对 Axios 说：「在对伊朗发动打击之前，你得先弄清楚政府是谁。」",
+        "组阁进展：卫报称，艾森科特宣布与「一起」党的纳夫塔利·贝内特、亚伊尔·拉皮德达成联盟协议，这是其犹太反对派集团中最后的未加入者。经过数周谈判，这位前以军总参谋长已获得三个政党共 48 名议会（Knesset）议员的支持，并已分配所有重要部长职位。他仍在争取一个超正统派派系打破与内塔尼亚胡的长期同盟。理论上，他也可以凭借 19 名阿拉伯裔政党议员的「安全网」立即就职——这些议员的优先目标是推翻内塔尼亚胡的极右翼政府——但竞选期间两名鹰派犹太反对派领袖已排除依赖阿拉伯选票组阁。以方媒体报道，他希望最早在周四就新政府举行议会表决。艾森科特声明称：「集团是团结的、准备好的。我和我的伙伴打算迅速向议会提交政府名单以求批准。」上期所关注的 12 月 6 日时限尚未到来。",
+        "联合国黎巴嫩报告：BBC、卫报与 NPR 称，联合国人权机构表示，有「合理理由」相信以色列自今年 3 月与真主党冲突爆发以来，在黎巴嫩实施了战争罪，其行为也可能构成危害人类罪；同时称真主党对以色列北部平民的「不分皂白和有针对性的袭击」构成战争罪。卫报称，冲突始于 3 月 2 日，当时真主党在伊朗最高领袖哈梅内伊被杀后向以色列发射火箭，战争持续百余天。关于伤亡，各源数字不一致：BBC 援引黎巴嫩卫生部称，自冲突开始以来以色列袭击已造成至少 4390 人死亡，其中包括 660 名儿童和妇女，该统计不区分战斗人员与平民；卫报则写以色列袭击造成至少 3798 人死亡，真主党袭击造成 29 名以色列士兵和 1 名承包商死亡。卫报称，以军进入黎巴嫩南部后占领约 7% 的领土，形成一个约 700 平方公里、被称为「安全区」的空心化地带，拆毁该区域内 60 个村庄，并在停火后仍继续空袭。报告还提到 4 月 8 日（「黑色星期三」）对贝鲁特等地 100 多个地点、10 分钟内的打击造成至少 370 人死亡。联合国人权高专蒂尔克说，报告「把焦点猛烈投向平民的处境……几乎为零的问责」。以色列称「拒绝这份有偏见的报告及其错误结论」，并说联合国人权机构的信息「很明确：恐怖主义有好处」。以色列一贯声称军方依国际法行动、不以平民为目标。卫报称，人权高专办多次要求以色列合作，但未获回应。",
+        "西岸教堂遇袭：BBC 与卫报称，周二约凌晨 2 时，约旦河西岸多家教堂遭到纵火或破坏。在全村皆为基督徒的 Taybeh（泰贝），有人把轮胎拖进希腊礼天主教教堂点燃，火势烧到祭坛、座椅、圣像和刚布置好的圣诞马槽；镇长苏莱曼·胡里对 BBC 说，袭击使用了汽油弹和四个燃烧的轮胎。在 Aboud，神父雷蒙德·哈达德称遭三名蒙面人试图破门，其汽车被点燃。卫报还提到圣哈里通俄罗斯东正教修道院遭涂鸦和纵火，但火势不大。谁是袭击者尚未查明：BBC 写「尚不清楚是谁实施了袭击」，同时在标题中使用「以色列极端分子」；卫报使用「武装分子/定居者」的表述。美国驻以色列大使迈克·赫卡比称这是「以色列恐怖分子」的「卑劣」行为；看守总理内塔尼亚胡与艾森科特均予谴责；以色列总统及极右翼领袖斯莫特里奇也发出罕见谴责。以色列军方称士兵抵达时嫌疑人已逃离，正协助警方取证，「将此类行为视为极其严重」。拉丁宗主教耶路撒冷宗主教府称这是「对圣地和当地社区的恐怖行为」，并属于西岸定居者暴力的更广泛模式。"
+      ],
+      "readingA": "艾森科特在关键窗口拿到特朗普的公开背书，并把贝内特、拉皮德拉进联盟，说明更换以色列总理已从「有可能」变成「接近临门一脚」。与此同时，联合国报告和西岸教堂遇袭把以色列在黎巴嫩的作战方式和西岸治安问题推到国际聚光灯下，新政府若成立，将同时面对停火执行、伊朗问题和国内极端暴力。",
+      "readingB": "通话与组阁协议并不等于已经倒阁：48 席仍短于议会多数，超正统派尚未倒戈，依赖阿拉伯政党又被自己阵营排除，内塔尼亚胡仍有空间拆局。联合国报告被以色列全盘拒绝，其法律效果取决于各国是否跟进，而不是报告本身的措辞。教堂袭击的实施者尚未被认定，把它直接写成「定居者政策」或「新的政治转折」都还缺少充分证据。",
+      "disagree": "艾森科特是否已足够接近组阁成功，以及特朗普的「波长相同」会不会变成对以色列新政府的实质约束（尤其是在伊朗问题上）；联合国报告是在填补「近零问责」的空白，还是如以色列所说带有系统性偏见。",
+      "synthesis": "可以确认的是：特朗普与艾森科特已首次直接通话，反对派联盟又往前走了一步，但仍未完成组阁表决。联合国人权机构发布了同时指向以色列与真主党的严重指控，以色列予以否认。西岸教堂遇袭得到美以领导人谴责，但袭击者身份尚未查明。",
+      "unknown": "议会表决能否在周四或 12 月 6 日前举行、超正统派是否加入；特朗普对艾森科特与对内塔尼亚胡的伊朗立场是否会被后续行动验证；联合国报告是否引发调查或制裁讨论；教堂袭击的犯罪嫌疑人与司法处理。",
+      "confidence": "中高（组阁与通话主要来自卫报，联合国报告有 BBC、卫报、NPR；教堂袭击有 BBC 与卫报）；以方媒体所称周四表决尚未被官方确认；黎巴嫩伤亡数字两源不一致；袭击者身份未定。",
+      "sources": [
+        {
+          "label": "卫报：特朗普称与艾森科特「波长相同」，反对派更接近组阁",
+          "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+        },
+        {
+          "label": "BBC：联合国称以色列与真主党可能在黎巴嫩冲突中犯下战争罪",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o"
+        },
+        {
+          "label": "卫报：联合国机构指控以色列在黎巴嫩犯下危害人类罪",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+        },
+        {
+          "label": "NPR：联合国称相信以色列可能在黎巴嫩犯下危害人类罪",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        },
+        {
+          "label": "BBC：以色列极端分子纵火焚烧西岸教堂，美国大使谴责「卑劣行为」",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+        },
+        {
+          "label": "卫报：以色列武装分子在西岸教堂焚烧圣诞马槽，被指「恐怖主义行为」",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+      "n": 2,
+      "title": "Legendary investor Warren Buffett dies",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+    },
+    {
+      "n": 3,
+      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
+    },
+    {
+      "n": 4,
+      "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
+    },
+    {
+      "n": 5,
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+    },
+    {
+      "n": 6,
+      "title": "Nvidia CEO tells Congress he did nothing wrong",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong"
+    },
+    {
+      "n": 7,
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+    },
+    {
+      "n": 8,
+      "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+    },
+    {
+      "n": 9,
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+    },
+    {
+      "n": 10,
+      "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+    },
+    {
+      "n": 11,
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+    },
+    {
+      "n": 12,
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "n": 13,
+      "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+    },
+    {
+      "n": 14,
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+    },
+    {
+      "n": 15,
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+    },
+    {
+      "n": 16,
+      "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
+    },
+    {
+      "n": 17,
+      "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer"
+    },
+    {
+      "n": 18,
+      "title": "Young people furious after Democrats pick Schumer as majority leader: ‘A vote for the status quo’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters"
+    },
+    {
+      "n": 19,
+      "title": "Who is Chuck Schumer, US Senate majority leader?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader"
+    },
+    {
+      "n": 20,
+      "title": "Chuck Schumer wins Senate leadership vote – video",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video"
+    },
+    {
+      "n": 21,
+      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+    },
+    {
+      "n": 22,
+      "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+    },
+    {
+      "n": 23,
+      "title": "Watch: How Putin and Trump loom over Kim Jong Un's state visit to China",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po"
+    },
+    {
+      "n": 24,
+      "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja"
+    },
+    {
+      "n": 25,
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+    },
+    {
+      "n": 26,
+      "title": "US House votes to pass sweeping reforms of federal permitting rules",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill"
+    },
+    {
+      "n": 27,
+      "title": "Congress passed a giant infrastructure bill",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+    },
+    {
+      "n": 28,
+      "title": "US House advances Trump-backed energy permitting bill",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries"
+    },
+    {
+      "n": 29,
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+    },
+    {
+      "n": 30,
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+    },
+    {
+      "n": 31,
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+    },
+    {
+      "n": 32,
+      "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority"
+    },
+    {
+      "n": 33,
+      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+    },
+    {
+      "n": 34,
+      "title": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2"
+    },
+    {
+      "n": 35,
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o"
+    },
+    {
+      "n": 36,
+      "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+    },
+    {
+      "n": 37,
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+    },
+    {
+      "n": 38,
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+    },
+    {
+      "n": 39,
+      "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+    },
+    {
+      "n": 40,
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o"
+    },
+    {
+      "n": 41,
+      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+    },
+    {
+      "n": 42,
+      "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
+    },
+    {
+      "n": 43,
+      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+    },
+    {
+      "n": 44,
+      "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+    },
+    {
+      "n": 45,
+      "title": "Yemeni government forces attack Houthi-held territory as battles spread",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread"
+    },
+    {
+      "n": 46,
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o"
+    },
+    {
+      "n": 47,
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo"
+    },
+    {
+      "n": 48,
+      "title": "Feijóo omits mention of Vox as he vows to govern for all Spaniards",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox"
+    },
+    {
+      "n": 49,
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o"
+    },
+    {
+      "n": 50,
+      "title": "El Salvador holds second mass trial for hundreds of suspected gang members",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members"
+    },
+    {
+      "n": 51,
+      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors"
+    },
+    {
+      "n": 52,
+      "title": "House passes second Epstein files transparency bill",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii"
+    },
+    {
+      "n": 53,
+      "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates"
+    },
+    {
+      "n": 54,
+      "title": "One person missing and many others rescued as powerful storm hits southern California",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california"
+    },
+    {
+      "n": 55,
+      "title": "Heavy rain pummels California in US as millions face flood risk",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk"
+    },
+    {
+      "n": 56,
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+    },
+    {
+      "n": 57,
+      "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
+    },
+    {
+      "n": 58,
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "n": 59,
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    },
+    {
+      "n": 60,
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    },
+    {
+      "n": 61,
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "n": 62,
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "n": 63,
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    },
+    {
+      "n": 64,
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+    },
+    {
+      "n": 65,
+      "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html"
+    },
+    {
+      "n": 66,
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+    },
+    {
+      "n": 67,
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "n": 68,
+      "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
+    },
+    {
+      "n": 69,
+      "title": "California officials vote to drop John Wayne’s name from airport over racist remarks",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/john-wayne-airport-name-change-orange-county"
+    },
+    {
+      "n": 70,
+      "title": "Channel 4 drops Huw Edwards documentary after backlash",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo"
+    },
+    {
+      "n": 71,
+      "title": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
+    },
+    {
+      "n": 72,
+      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions"
+    },
+    {
+      "n": 73,
+      "title": "Two Texas mosques hit by fires in suspected arson",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires"
+    },
+    {
+      "n": 74,
+      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine"
+    },
+    {
+      "n": 75,
+      "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+    },
+    {
+      "n": 76,
+      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
+    },
+    {
+      "n": 77,
+      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o"
+    },
+    {
+      "n": 78,
+      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo"
+    }
+  ]
+}
