@@ -1,0 +1,795 @@
+{
+  "date": "2026-12-03",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/2 约 08:05，即 UTC 12/2 00:05）至本期（12/3 约 08:10，UTC 12/3 00:10），约 24 小时，覆盖欧美周三（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 229 条标题。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：周三标题约 229 条（上期约 215 条），体育、零售与生活类仍占一定比例，但英伟达国会调查、AI 安全政策、爱泼斯坦法案、乌克兰与北约、美伊封锁、中美科技摩擦均有实质新内容。需注意：第 1 条中万斯致电董事会、白宫建议作证、删除短信、宴会厅捐款请求均为议员转述，闭门记录稿尚未公布；第 2 条 NSA 声明细节主要来自 CNBC，Perplexity 事件为公司自述；第 4 条死亡人数 BBC（全国至少 25 人）与卫报（基辅及周边 8 人）因统计时点不同而不一致；第 5 条封锁漏洞数据为二手转述；第 6 条天基武器测试细节来自路透社匿名信源。本窗口之后关注：美东 12/3 黄仁勋参院银行委员会公开听证、12/3 特朗普签署 BAAJA、特朗普是否签署爱泼斯坦法案 II、12/9 众院情报委员会闭门听证、12/10 凯斯勒作证邀请、12/14 沃伦/怀登信件答复期限、12/17 拉特尼克公开作证、12/11 政府拨款期限与对伊经费修正案、12/29 中国机器人出口管制生效、金正恩返程、艾森科特组阁表决与 12/6 期限、周五英王查尔斯 AI 安全峰会、DWP 服务恢复、西班牙 12/23 新国会与 PP–Vox 谈判、12 月 8–9 日美联储议息、12 月中旬迈阿密 G20 峰会、习近平本月晚些时候赴佛罗里达。",
+  "vsYesterday": "相对上一期（12/2）：续报：黄仁勋闭门质询细节（据议员称首次承认芯片转运、万斯致电董事会、宴会厅捐款请求等）、特特尔 12/2 作证被指与黄矛盾、布兰奇称英伟达非调查对象、沃伦/怀登会计质询、拉特尼克改为 12/17 公开作证、众院情报委员会邀黄 12/9 闭门听证；AI/网络安全线——桑德斯宣布 AI「国家紧急状态」、NSA 等发布加密升级建议、英国「第二账户」言论、Perplexity 遭 AI 攻击；BAAJA 预计周四签署、白宫表态不阻挠可再生能源。新话题：参院一致通过爱泼斯坦透明法案 II（上期仅众院通过、列入索引）；俄袭击致德国驻基辅使馆受损与北约外长会分歧；美伊封锁僵局；中国人形机器人出口管制与五角大楼称中国测试天基武器。金正恩访华第二天中朝茶叙、访问中央党校，返程时间本窗口未见报道，列入索引；艾森科特组阁本窗口仅见特朗普称与其「很好的谈话」（CNBC 转述，上期已报），无表决结果；巴菲特后续（追悼、财富去向）、舒默连任无实质新进展，列入索引；西班牙桑切斯否认参与针对反腐调查的阴谋、毛里塔尼亚沉船、美最高法院审理突击步枪禁令、VIX 六日减半、Jeff Dean 新公司 12 亿美元种子轮等列入索引。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：科技/AI与中美",
+      "title": "黄仁勋闭门质询细节流出：据议员称其首次承认有英伟达芯片被转运至中国，并称副总统万斯曾致电董事会支持其复职；总法律顾问特特尔次日作证被指与黄的说法相矛盾；司法部长布兰奇称英伟达并非刑事调查对象；黄仁勋将于美东周四出席参院银行委员会公开听证",
+      "facts": [
+        "承认转运：CNBC、BBC 援引出席议员称，黄仁勋在美东周二近 12 小时（The Verge 称 11 小时）的闭门质询中首次承认确有英伟达芯片被转运至中国。众院外委会民主党首席议员米克斯称：「黄先生宣誓承认，他现在同意部分英伟达芯片曾被转运至中国，这与他此前否认转运的说法不同。」但据 BBC，黄仍否认知晓有芯片经由 Megaspeed 转运；其书面陈述称「据我所知，Megaspeed 没有把芯片转运至中国」。",
+        "议员评价：众院外委会主席马斯特（共和党）称黄表现出「故意视而不见」（willful blindness），并称听到最多的回答是「我不记得」「我不知道」；众院中国特设委员会主席穆勒纳尔称黄在 Megaspeed 问题上「不可信」，但也称黄放弃了「芯片走私是假新闻」的长期说法，并开始缓和对防走私立法的反对。",
+        "新披露（据议员转述，BBC 汇总）：民主党议员卡纳称，黄承认副总统万斯曾亲自致电英伟达董事会成员支持其复任 CEO，卡纳称此举「前所未有」；米克斯称黄表示白宫曾就其作证提供建议，并称自己「定期」删除与总统之间的短信；黄还承认一名未具名白宫人员曾向他索要后来成为 2500 万美元的白宫宴会厅捐款，BBC 称该捐款与政府审查芯片出口管制大约同时，数月后 H200 对华禁售被解除；黄称其电脑和手机曾至少一次在爱丽丝·黄在场时「无人看管」，据议员称设备内有英伟达非公开敏感商业信息。",
+        "特特尔作证：英伟达总法律顾问蒂姆·特特尔美东周三闭门作证。马斯特称特特尔的证词「绝对」与黄前一天的说法存在矛盾，并称对 CEO 而言很多问题不应以「我不知道/不记得」作答；马斯特与穆勒纳尔称特特尔回答坦率、未援引第五修正案。据议员称，黄在周二将出口管制合规、客户尽调及与政府联络的职责指向特特尔。",
+        "司法部表态：司法部长托德·布兰奇对福克斯新闻称，司法部有多项非法销售芯片的调查，「不包括对英伟达的调查」，称英伟达是「良好的企业公民」且一直配合，但「我无法预测未来」；他未确认英伟达是否收到传票，称「公司经常收到传票」。BBC 称司法部曾就潜在走私向英伟达发出传票，但仅将其视为证人。国务卿鲁比奥称「会有相应的问责」。",
+        "更多调查：参议员沃伦、怀登致信黄仁勋，质疑英伟达在 2025 年 5 月联邦调查人员开始调查其与 Megaspeed 往来后，是否通过改变按客户账单地报告收入的方式来掩盖新加坡销售（CNBC 援引 SEC 文件：截至 2025 年 1 月财年，新加坡账单销售额 237 亿美元、占总收入 18%），要求 12 月 14 日前答复。众院情报委员会主席克劳福德邀请黄于 12 月 9 日出席闭门听证；此前黄应其要求私下会见了该委员会民主党首席议员海姆斯，遭克劳福德方面批评。",
+        "拉特尼克：参院银行委员会先称商务部长拉特尼克同意接受闭门宣誓访谈，随后商务部确认他将于 12 月 17 日公开作证；拉特尼克在 X 上写道：「你们想要公开听证？我没什么可隐瞒的。17 号见！」",
+        "市场与公开露面：BBC 称英伟达股价美东周三早盘下跌约 3.6%，回吐周二涨幅。黄仁勋当天突然现身华盛顿 GTC 大会，开玩笑称「我离开英伟达大概两周……抱歉」。他定于美东周四出席参院银行委员会公开、电视直播听证。"
+      ],
+      "readingA": "闭门质询的实质产出比预期多：转运「确实存在」的承认、万斯致电董事会、白宫建议作证、删除与总统短信、宴会厅捐款请求，这些都是此前未知、且直指「政商关系是否影响出口管制」的线索。特特尔被两党议员评为坦率，与黄的「不记得」形成对比，国会调查正从个人私德转向公司合规与白宫角色。",
+      "readingB": "目前所有「新披露」都来自议员转述，且出自对黄持批评立场的委员会，记录稿尚未公布；司法部长明确称英伟达不是刑事调查对象、一直配合。承认「行业内存在转运」与承认「英伟达明知而卖」是两回事，黄仍否认 Megaspeed 转运。政治攻防（民主党即将掌控两院、共和党情报委员会主席与民主党议员互相指责）可能放大了解读。",
+      "disagree": "分歧集中在：转运责任是在黄本人还是合规部门（特特尔）；白宫在黄复职与出口管制放宽中的角色是正常游说还是利益交换；司法部「不是调查对象」的表态是否独立于白宫与黄的密切关系。",
+      "synthesis": "可以确认的是：黄已闭门作证、特特尔已作证、布兰奇公开表示英伟达不是调查对象、沃伦/怀登发出会计质询信、拉特尼克将于 12/17 公开作证、黄将于美东周四公开出席参院银行委员会。关于万斯、白宫建议、短信删除、宴会厅捐款等说法目前仅为议员转述，需以记录稿和周四公开听证核实。",
+      "unknown": "闭门质询记录稿何时公布及内容；特特尔具体与黄哪些说法矛盾；万斯与白宫对卡纳、米克斯说法的回应；周四公开听证黄是否会重复上述承认；SEC 是否确实在调查英伟达会计（目前为《纽约时报》报道）；12/9 众院情报委员会闭门听证黄是否出席。",
+      "confidence": "中高：作证、布兰奇表态、沃伦/怀登信件、拉特尼克日期由 CNBC、BBC、卫报、The Verge 多源报道；涉及万斯、白宫、短信与捐款的内容为单方议员转述，置信度中；质询时长各源称 11 至近 12 小时。",
+      "sources": [
+        {
+          "label": "CNBC：议员马斯特称英伟达律师特特尔的证词与黄仁勋相矛盾",
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+        },
+        {
+          "label": "CNBC：布兰奇称英伟达未因非法芯片销售受调查",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+        },
+        {
+          "label": "CNBC：议员称黄仁勋承认英伟达芯片曾被转运至中国",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        },
+        {
+          "label": "BBC：黄仁勋公开听证前，我们已知与未知的情况",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+        },
+        {
+          "label": "BBC：共和党人称黄仁勋作证闪烁其词、「故意视而不见」",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+        },
+        {
+          "label": "CNBC：沃伦、怀登质疑英伟达是否改变会计方式掩盖可疑芯片销售",
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+        },
+        {
+          "label": "CNBC：拉特尼克称同意 12 月 17 日公开听证",
+          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+        },
+        {
+          "label": "CNBC：黄仁勋在 GTC 华盛顿大会上拿自己被罢免开玩笑",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+        },
+        {
+          "label": "The Verge：黄仁勋 11 小时国会之行",
+          "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress"
+        },
+        {
+          "label": "卫报：美国政治实时报道（布兰奇、克劳福德致信）",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报/新进展：科技/AI安全",
+      "title": "AI 安全进入政治与政策层面：桑德斯在参院宣布 AI 为「国家紧急状态」、呼吁暂停先进 AI 并禁止超级智能；NSA 联合 CISA 等在 Anthropic 密码学发现后敦促企业加快加密升级；英国 AI 大臣建议民众开第二个银行账户，唐宁街随即撇清；Perplexity 披露遭自主 AI 黑客攻击",
+      "facts": [
+        "桑德斯讲话：独立派参议员伯尼·桑德斯美东周三在参院发言，宣布 AI 为「国家紧急状态」，称「我们面对的是一种顶尖专家警告可能消灭全人类的产品，而国会却允许它在没有最基本保障的情况下被开发和部署」；他表示未来几周将与同僚推动「暂停先进 AI、禁止超级智能」的立法，并称「宁可安全也不要后悔」。他大量引用本吉奥、辛顿等人的警告。卫报称他即将出任参院卫生、教育、劳工和养老金委员会主席，并主张暂停新建 AI 数据中心。TechCrunch 称，他指出今年美国地方选票上有 47 项与 AI 数据中心相关的提案，只有一项支持数据中心建设的提案获通过。",
+        "行业背景：TechCrunch 与半岛电视台称，周一阿莫代伊宣布 Anthropic 下一代前沿模型训练推迟至少六周至 1 月，OpenAI 的奥特曼与布罗克曼发文称「宁可永不建造超级智能，也不以让人类丧失对自身未来控制的方式建造它」。卫报称特朗普政府迄今未响应此类呼吁。",
+        "NSA 警告：CNBC 称，美国国家安全局美东周三与网络安全和基础设施安全局（CISA）、国家网络总监办公室联合发布声明，敦促企业「立即」升级数字系统，称这一（AI 带来的）威胁与既有的量子计算担忧一起，「对保护敏感信息的密码系统构成重大威胁」；NSA 称相关发现目前不构成迫在眉睫的威胁，AI 实验室已与美国政府讨论影响。背景是 Anthropic 周一称内部 Claude 模型找到了攻破后量子密码所依赖的长期数学难题的方法；卫报称 Anthropic 附带声明「这些结果对当今安全系统没有实际、现实的影响」。",
+        "英国「第二账户」：英国 AI 大臣卡尼什卡·纳拉扬对 BBC 称，开设第二个银行账户可「增加一点韧性」，并称自己就有两个账户；BBC 称唐宁街随后与该言论保持距离，称这是大臣个人言论而非政府官方指引。卫报称此前首相伯纳姆已表示上周 DWP（就业与养老金部）网络攻击由 AI 促成；英格兰银行近期《金融稳定报告》称网络攻击对英国金融稳定的威胁更为突出。",
+        "Perplexity 事件：TechCrunch 称，Perplexity 美东周三发布事后报告，称 11 月第一周持续遭受 AI 驱动的网络攻击：攻击者先用数天收集凭证，再频繁尝试提权，意图劫持其 Amazon Bedrock 账户；攻击使用名为 Cairn 的开源攻击框架；Perplexity 找到了一台暴露在公网上的指挥控制服务器，攻击被成功挡住；另有两家未具名公司以类似方式被攻击，目标均为能访问前沿模型的账户。"
+      ],
+      "readingA": "这是 AI 风险议题从实验室博客走向立法与国家安全机构的标志：一位即将主持参院关键委员会的参议员提出「暂停」，NSA 等机构在 Anthropic 发现后 48 小时内发布升级指引，英国部长级官员开始给出个人金融层面的防护建议，私营公司也公开了 AI 自主攻击的细节。几条线索相互印证，说明 AI 对网络安全的实际冲击已不再只是假设。",
+      "readingB": "多数内容仍属警告与预防：NSA 和 Anthropic 都称密码学发现没有现实层面的直接威胁；唐宁街明确称「第二账户」不是官方建议；桑德斯的暂停立法在特朗普政府支持 AI 扩张的背景下前景不明，TechCrunch 也指出暂停在全球竞争下如何执行并不清楚。Perplexity 攻击被成功挡住，事后报告也有展示自身安全能力的成分。",
+      "disagree": "分歧在于：当前事件是「系统性崩溃的开端」（桑德斯语）还是可以靠传统安全实践（双因素认证、密钥、升级加密）管控的风险上升；以及应以暂停/禁令式立法应对，还是以加快防御升级应对。",
+      "synthesis": "可以确认的是：桑德斯已在参院发表讲话并承诺推动暂停与禁令立法；NSA 等三机构已发布加快加密升级的建议；英国 AI 大臣的言论已被唐宁街定性为个人观点；Perplexity 已公开 AI 攻击报告。尚无证据显示当前主流加密已被实际攻破。",
+      "unknown": "桑德斯法案的具体文本与是否有两党支持；NSA 建议的具体时间表与适用范围；Cairn 框架背后的攻击者身份；周五英王查尔斯召集的 AI 安全峰会是否会产出具体措施；DWP 服务恢复进度。",
+      "confidence": "高（桑德斯讲话有 TechCrunch、卫报、半岛电视台多源报道；NSA 声明、BBC/卫报「第二账户」报道一致）；NSA 声明细节目前主要来自 CNBC；Perplexity 事件为公司自述、TechCrunch 单源转述，置信度中。",
+      "sources": [
+        {
+          "label": "TechCrunch：桑德斯宣布 AI 为「国家紧急状态」",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+        },
+        {
+          "label": "卫报：桑德斯在参院发言宣布 AI「国家紧急状态」",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech"
+        },
+        {
+          "label": "半岛电视台：桑德斯称 AI 为国家紧急状态，敦促大胆行动",
+          "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+        },
+        {
+          "label": "CNBC：NSA 敦促在 AI 发现后加快加密升级",
+          "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+        },
+        {
+          "label": "卫报：Anthropic 宣布其 AI 破解加密，为何不必恐慌",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+        },
+        {
+          "label": "BBC：AI 大臣建议开第二个银行账户以防网络瘫痪",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o"
+        },
+        {
+          "label": "卫报：大臣称英国人应开两个银行账户以防 AI 网络攻击",
+          "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+        },
+        {
+          "label": "TechCrunch：Perplexity 发现自主 AI 黑客企图窃取令牌",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新故事：美国政治",
+      "title": "参院一致通过《爱泼斯坦文件透明法案 II》送交特朗普：法案允许国会议员、州检察长和幸存者起诉司法部扣留或涂黑文件；白宫未直接回答是否签署，司法部称其「存在严重缺陷」；同日法官批准爱泼斯坦遗产执行人最高 3500 万美元和解",
+      "facts": [
+        "表决：NPR、卫报、CNBC 称，参院美东周三一致通过《爱泼斯坦文件透明法案 II》，此前一天众院以 419 比 4 通过；法案由即将卸任的共和党众议员马西提出，民主党参议员默克利在参院推动快速表决。法案现送交特朗普。",
+        "内容：法案扩展 2025 年 11 月通过的原透明法案，赋予国会议员、州检察长、地方检察官和爱泼斯坦幸存者在司法部扣留或涂黑文件时起诉司法部的权利；扩大幸存者获取与其相关的未涂黑记录的权限；要求向州和地方检察官提供调查所需未涂黑记录（含对机密材料的安全访问）；并对故意隐瞒、销毁、伪造或扣留文件的司法部和 FBI 官员适用现有联邦刑事处罚（据卫报援引提案方新闻稿）。",
+        "文件规模：CNBC 称，原法案通过后司法部公布了约 300 万页文件，但以各种理由扣留了另外约 300 万页；马西称司法部在「非法扣留」逾 300 万份文件。卫报称众院表决前有 17 位州检察长联名支持。",
+        "各方回应：白宫发言人劳伦·比斯未直接回答特朗普是否签署，称「特朗普总统为爱泼斯坦受害者做的比以往任何人都多」，并点名民主党人杰弗里斯和普拉斯克特。司法部称该法案「存在严重缺陷」，要求司法部「违反法院命令、去除受害者姓名的涂黑」，并称所有国会议员一年来都能查阅未涂黑文件。",
+        "和解：卫报与半岛电视台称，美国地区法官阿伦·苏布拉马尼安批准了幸存者与爱泼斯坦前私人律师达伦·因代克、前会计理查德·卡恩之间最高 3500 万美元的和解，两人为遗产共同执行人，未承认任何不当行为；法官批准律所获得和解金额 30% 的律师费。原告律师称遗产所剩资金已比几年前「有限得多」。"
+      ],
+      "readingA": "两院近乎全票通过，说明爱泼斯坦文件问题在美国政坛已跨越党派，国会希望用诉讼权和刑责给原透明法案装上「执行机制」（马西语）。白宫回避是否签署，加上司法部公开反对，使特朗普面临政治压力：否决将与两院压倒性多数对立。",
+      "readingB": "司法部提出的担忧并非无据：法案可能与现有法院命令及受害者隐私保护冲突；白宫强调已公布数百万页文件，并将焦点转向民主党人与爱泼斯坦的往来。法案签署后，实际效果仍取决于法院诉讼进程，短期内未必带来新的大规模文件公开。",
+      "disagree": "分歧在于：剩余约 300 万页文件被扣留是保护受害者与司法程序的必要，还是对潜在同谋者的掩护；以及让外部主体起诉司法部是加强问责还是干预司法独立。",
+      "synthesis": "可以确认的是：法案已经两院通过、送交特朗普，白宫未表态是否签署，司法部公开反对；3500 万美元和解已获法官批准。签署与否及后续诉讼走向仍是未知数。",
+      "unknown": "特朗普是否签署或否决（及签署期限内的动作）；若签署，首批诉讼由谁提起；被扣留文件中涉及哪些人；和解金在幸存者之间如何分配。",
+      "confidence": "高：表决结果、法案内容、白宫与司法部回应由 NPR、卫报、CNBC 一致报道；和解由卫报与半岛电视台报道。",
+      "sources": [
+        {
+          "label": "NPR：第二部爱泼斯坦透明法案在参院一致通过后送交特朗普",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+        },
+        {
+          "label": "卫报：参院一致通过爱泼斯坦相关法案送交特朗普",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii"
+        },
+        {
+          "label": "CNBC：参院一致通过扩展版爱泼斯坦透明法案",
+          "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
+        },
+        {
+          "label": "卫报：美国法官批准爱泼斯坦幸存者最高 3500 万美元和解",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement"
+        },
+        {
+          "label": "半岛电视台：美国法院批准爱泼斯坦遗产向受害者支付 3500 万美元",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新故事：全球/欧洲安全",
+      "title": "俄罗斯无人机袭击乌克兰多地，德国驻基辅使馆和国家歌剧院受损、歌剧院乐手遇难；北约外长会上鲁比奥警告战争有「扩散」风险并称击落乌克兰上空导弹「不应有争议」，但吕特称成员国对此「没有共识」；美国防部副部长科尔比与英国防长斯特里廷争执升级",
+      "facts": [
+        "袭击：BBC 援引官员称，俄罗斯美东/当地周三的无人机袭击在乌克兰全国造成至少 25 人死亡，其中基辅至少 10 人死亡，全国逾 90 人受伤；哈尔科夫主要汽车站遇袭造成 6 死 34 伤，扎波罗热州 4 人死亡。卫报则称基辅及周边地区至少 8 人死亡、34 人受伤（不同时点统计）。泽连斯基称这是「蓄意、无耻、卑劣的俄罗斯恐怖」。",
+        "使馆与歌剧院：德国称驻基辅使馆外立面受损、无人受伤；卫报称乌克兰国家歌剧院 80 岁低音提琴手亚历山大·梅尔尼克遇难，剧院暂停演出。卫报称袭击发生在莫斯科再次呼吁西方外交官撤离基辅数小时后，前一天英国驻乌大使官邸也受损。德国外长瓦德富尔称普京「不想谈判，他想继续轰炸」。卫报还称，同一夜乌克兰对俄发动战争以来规模最大的空袭之一，包括袭击俄最大炸药厂之一。",
+        "北约分歧：鲁比奥在布鲁塞尔北约外长会前称战争有「扩散」到其他国家的风险，「比现有战争更糟的唯一事情是扩散到其他国家的战争」；对于波兰提出击落飞向北约领土的乌克兰上空俄导弹，他称「如果有导弹射向一个国家，该国有权击落」、「不知道为什么会有争议」。德国外长称应「保卫盟国每一寸领土，不多也不少」；BBC 称北约秘书长吕特会后表示成员国对此「没有共识」。",
+        "东翼边境：CNBC 称爱沙尼亚已以国家安全为由关闭与俄罗斯的公路口岸至少六个月；拉脱维亚称将加强边境管控但不暂停通行；挪威称暂无关闭边境计划。BBC 称俄外交部召见利比亚和阿尔巴尼亚大使，抗议 11 月 22 日班加西附近两艘俄船遇袭，并在未提供证据的情况下称北约人员协助了乌方。",
+        "美英争执：卫报称，美国防部副部长埃尔布里奇·科尔比称他「完全不同意」英国防长韦斯·斯特里廷「不该由我们告诉乌克兰如何打仗」的说法，称提供建议是盟友的「义务」；科尔比主张把支持集中在前线和中程打击，而非对俄纵深打击。德国防长皮斯托里乌斯称美方对乌纵深打击的批评「相当愚蠢」。"
+      ],
+      "readingA": "袭击击中德国使馆与基辅历史中心、前一天英国大使官邸受损，加上俄方要求西方外交官撤离，说明俄罗斯对欧洲在乌存在的施压在升级；欧洲东翼（波兰、爱沙尼亚）正采取更强硬措施，鲁比奥也承认战争外溢风险上升。",
+      "readingB": "跨大西洋分歧同样明显：美方（科尔比）要求乌克兰减少纵深打击、并在战略上「给建议」，德国反对北约在乌领空拦截导弹，北约内部对波兰提议没有共识。鲁比奥支持击落导弹的表态是否代表美国政策转向尚不清楚，而美方特使库什纳此前对普京的赞扬也让欧洲疑虑。",
+      "disagree": "分歧在于：应对外溢风险是靠扩大防空（包括在乌克兰领空拦截）还是靠限制乌方纵深打击以推动谈判；以及美国在其中扮演的是安全保障者还是调停施压者。",
+      "synthesis": "可以确认的是：德国使馆与国家歌剧院在袭击中受损、一名乐手遇难，全国死亡人数据 BBC 至少 25 人；北约外长会未就波兰提议达成共识；美英在乌克兰纵深打击问题上公开争执。伤亡数字仍在更新。",
+      "unknown": "最终伤亡人数；德国是否采取外交回应；北约是否会在后续会议上就拦截导弹形成方案；美俄谈判进展；俄方是否进一步针对外国使馆。",
+      "confidence": "高（袭击、使馆受损、北约会议表态由 BBC、卫报、CNBC 多源报道）；死亡人数两源因统计时点和范围不同而不一致（BBC 全国 25 人/基辅 10 人，卫报基辅及周边 8 人）。",
+      "sources": [
+        {
+          "label": "BBC：德国驻基辅使馆受损，俄袭击乌克兰多地致 25 人死亡",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
+        },
+        {
+          "label": "卫报：德国驻基辅使馆和乌克兰歌剧院在俄袭击中受损",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+        },
+        {
+          "label": "BBC：鲁比奥警告乌克兰战争有扩散至其他国家的风险",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+        },
+        {
+          "label": "CNBC：鲁比奥警告战争「扩散」，俄邻国收紧边境",
+          "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+        },
+        {
+          "label": "卫报：五角大楼副部长与英国防长就乌克兰争执升级",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/pentagon-uk-ukraine-russia-war-spat"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新故事：中东/能源",
+      "title": "美伊「不战不和」僵局：伊朗领导层誓言打破美国在霍尔木兹海峡的海上封锁，并为 1 月抗议周年可能的街头抗议戒备；据报 180 多批伊朗货物仍溜出封锁；参院民主党人寻求在 12/11 临时拨款中切断未经国会授权的对伊军事行动经费；特朗普称「不再需要协议」",
+      "facts": [
+        "伊朗表态：卫报称，伊朗议长加利巴夫表示，若美国不满足伊方谈判要求，伊朗将设法提高美国维持封锁的代价。卫报称伊朗领导层担心 1 月反政府抗议（卫报称数千人遇难）周年前后出现新抗议，加上通胀失控与「不战不和」僵局；德黑兰公开市场美元价格周日达 305,200 托曼，四天内上涨逾 14,000 托曼。奥斯陆伊朗人权组织称今年已有 745 人被处决（并非全部与抗议有关）。",
+        "美方表态：鲁比奥称对伊经济施压「正在产生毁灭性影响」。CNBC 称特朗普美东周二表示「我们认为不再需要协议」，美方「不以任何方式寻求协议」，称更换伊朗政府不是其目标，但发生的话也「可以」。卡塔尔外交部发言人据报称仍在努力恢复谈判。",
+        "封锁漏洞：CNBC 援引《华尔街日报》称，航运数据公司 Kpler 追踪到 180 多批伊朗出口货物（液化石油气、成品油和石化产品）溜出封锁，估值约 10 亿美元。CNBC 称美军 4 月首次实施封锁，6 月在与伊朗达成初步谅解后解除，几周后协议破裂又重新实施。",
+        "国会：民主党参议员达克沃斯、凯恩、默克利起草修正案，拟附加在临时拨款法案上（以避免 12 月 11 日后政府停摆），禁止五角大楼在未经国会授权情况下为对伊动武提供经费，并明确将执行海上封锁纳入「动武」定义，保留保护驻外人员与设施的例外。CNBC 援引路透社称，截至 10 月下旬伊朗战争成本已超过 470 亿美元，另需逾 290 亿美元补充弹药。"
+      ],
+      "readingA": "封锁正在实质性挤压伊朗经济（货币暴跌、通胀、抗议风险），德黑兰的强硬表态更像是国内压力下的姿态；美方判断时间在自己一边，因此不急于协议。",
+      "readingB": "封锁并不严密（约 10 亿美元货物溜出），战争成本持续攀升，国会民主党正试图收紧战争授权；伊朗学者纳斯尔警告压力越接近临界点，伊朗越可能主动打破均势。「不需要协议」的表态可能延长冲突并增加意外升级风险。",
+      "disagree": "分歧在于：极限施压会促使伊朗让步或政权动摇，还是会诱发伊朗冒险升级；以及国会是否应通过拨款权限制总统在封锁上的行动空间。",
+      "synthesis": "可以确认的是：美国对伊海上封锁仍在持续但存在漏洞，伊朗誓言提高封锁代价，特朗普公开排除近期协议，参院民主党人已起草限制经费修正案。修正案能否附加进 12/11 前的临时拨款仍未知。",
+      "unknown": "伊朗是否采取具体行动挑战封锁；1 月周年前后是否爆发抗议；民主党修正案能否获得足够票数；卡塔尔斡旋是否有进展；Kpler 数据的完整性。",
+      "confidence": "中高：伊朗与美方表态由卫报、CNBC 报道；封锁漏洞数据为 CNBC 转述《华尔街日报》/Kpler；战争成本为路透社援引五角大楼数据的二手转述。",
+      "sources": [
+        {
+          "label": "卫报：伊朗领导人誓言打破美国海上封锁，政府为抗议戒备",
+          "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+        },
+        {
+          "label": "CNBC：参院民主党人寻求限制对伊战争经费，石油溜过美国封锁",
+          "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新故事：科技与中美",
+      "title": "中美科技与安全摩擦多线并进：中国宣布自 12 月 29 日起对大型高性能人形机器人及相关技术实施出口许可管制；美国国务院等发布罕见对华商业风险提示，中方称是「正当权利」；五角大楼称中国近期测试了天基武器",
+      "facts": [
+        "人形机器人出口管制：CNBC 称，中国商务部和海关总署联合公告，自 12 月 29 日起对体重至少 80 公斤（含电池）或至少 65 公斤（不含电池）的腿式或轮式人形机器人实施出口许可管制，理由是军民两用国家安全考量；能在 55°C 以上或零下 30°C 以下环境运行、或速度超过规定的机器人，以及特定机器人关节、数据采集与模型训练系统、腿式与灵巧手机器人操作系统等相关软件与技术也在管制范围内。宇树 R1 重量不到 30 公斤；宇树股价周二早盘跌逾 8%，优必选跌逾 3%。分析师称这不是全面禁令，合规申请将继续获批。",
+        "美方风险提示：CNBC 称，美国国务院、国土安全部与美国贸易代表办公室联合发布对华商业风险提示，称六项新的国务院法令扩大了北京「惩罚遵守美国法律的公司、干预供应链多元化、限制技术和资本转移」的权力，敦促企业重新评估在华风险。外交部发言人毛宁称完善涉外法律是主权国家的「正当权利」，并称美方频繁出台限制性、歧视性规定。",
+        "天基武器：BBC 称，五角大楼表示中国近期测试了一种天基武器系统，但未提供细节；路透社援引匿名人士称，10 月下旬在近地轨道测试了可用导弹或弹丸击中卫星的动能武器。五角大楼称这表明中国「正在积极发展威胁美国国家安全利益的武器能力」。毛宁称中国一贯主张和平利用外空、反对外空武器化；特朗普称美方正在「调查」，并说「我们也在太空测试很多东西」。",
+        "外交背景：BBC 称，金正恩国事访华使中朝得以就对美信息进行协调，而习近平准备在本月晚些时候前往佛罗里达再次与特朗普会面。"
+      ],
+      "readingA": "人形机器人管制与此前稀土管制、限制违规人员出境一脉相承，显示北京正把自身优势产业纳入出口管制工具箱，与美方芯片管制形成对等；美方风险提示和五角大楼的公开指控则表明华盛顿在峰会前仍在多条战线上施压。",
+      "readingB": "两边都在为下一轮峰会积累筹码，措施本身仍留有余地：机器人管制为许可制而非禁令、门槛（80 公斤）排除了宇树 R1 等主流小型产品；美方提示是建议性质；天基武器测试细节未公开。特朗普本人的回应相对温和。",
+      "disagree": "分歧在于：这些动作代表中美科技脱钩加速，还是峰会前的常规博弈与筹码交换。",
+      "synthesis": "可以确认的是：中国机器人出口管制将于 12/29 生效；美方三部门已发布对华风险提示并遭中方驳斥；五角大楼称中国测试天基武器但未给细节。这些措施短期内对产业和外交的实际影响仍待观察。",
+      "unknown": "机器人许可审批的实际松紧；美方是否针对机器人管制作出回应；天基武器测试的具体性质；习近平赴佛罗里达的具体日期与议程。",
+      "confidence": "中高：机器人管制与美方提示为 CNBC 报道（官方公告转述）；天基武器为 BBC 报道五角大楼声明，测试细节来自路透社匿名信源，置信度中；习近平赴佛罗里达为 BBC 单源表述。",
+      "sources": [
+        {
+          "label": "CNBC：中国限制人形机器人及相关技术出口",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        },
+        {
+          "label": "CNBC：美国警告中国新规对企业构成「更高风险」",
+          "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+        },
+        {
+          "label": "BBC：五角大楼称中国测试了新型天基武器",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
+        },
+        {
+          "label": "BBC：中朝在金正恩首次国事访问中承诺加强关系",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：美国能源/科技基建",
+      "title": "BAAJA 许可改革法案预计美东周四签署：白宫能源主导委员会负责人称将「按法律条文执行」、不再阻挠可再生能源项目，能源部长赖特称法案也利好风电光伏；五角大楼在参院通过后已放行 41 个风电项目",
+      "facts": [
+        "签署：CNBC 称，特朗普预计于美东周四签署《两党美国可负担性与就业法案》（BAAJA）。法案主要目标是缩短环境审查时间、加快能源项目建设，两党均有相当多议员投赞成票。",
+        "可再生能源：特朗普国家能源主导委员会执行主任贾罗德·阿根称「我们将遵循法律中的文字——这就是法律通过的原因」；能源部长克里斯·赖特对 CNBC 称该法不仅利好油气也利好可再生能源，「会让建设可再生能源更容易」。阿根称政府对风电的两大问题是税收补贴和外国供应链，前者已由总统税法解决，五角大楼正与风电项目就外国来源问题签订「缓解协议」。",
+        "风电积压：CNBC 称，一名五角大楼官员上月在联邦法院文件中承认有 400 个风电项目卡在国防部审查中；据 Punchbowl News，参院 11 月 19 日通过 BAAJA 后五角大楼放行了 41 个。美国清洁能源协会 CEO 格鲁梅特称放行是争取民主党支持的「善意展示」，不在法律文本中；法案起草人之一、民主党参议员海因里希称这 41 个项目「只是开始」。"
+      ],
+      "readingA": "BAAJA 的两党交易正在兑现：白宫与能源部长公开表态不再阻挠可再生能源，五角大楼已放行部分风电项目，对数据中心与电网扩张也是利好。",
+      "readingB": "关键承诺（放行风电）不在法律文本中，且政府仍以「外国供应链」为由保留审查空间；400 个积压项目中仅 41 个获放行，实际执行仍取决于行政部门的意愿。",
+      "disagree": "分歧在于：法案能否真正约束政府对风电的行政阻挠，还是更多惠及油气与管道项目。",
+      "synthesis": "可以确认的是：法案已送交总统、预计周四签署，白宫与能源部长口头承诺不阻挠可再生能源；41 个风电项目已放行。执行力度要看签署后的具体行政动作。",
+      "unknown": "签署时是否附带签署声明或保留意见；剩余约 360 个风电项目的审查进度；「缓解协议」的具体条款。",
+      "confidence": "中高：主要来自 CNBC 单篇报道（含当事人直接引语）；41 个项目放行为 CNBC 转述 Punchbowl News。",
+      "sources": [
+        {
+          "label": "CNBC：特朗普政府示意国会通过许可改革后将不再阻挠可再生能源",
+          "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+    },
+    {
+      "n": 2,
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+    },
+    {
+      "n": 3,
+      "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates"
+    },
+    {
+      "n": 4,
+      "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+    },
+    {
+      "n": 5,
+      "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    },
+    {
+      "n": 6,
+      "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+    },
+    {
+      "n": 7,
+      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+    },
+    {
+      "n": 8,
+      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+    },
+    {
+      "n": 9,
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+    },
+    {
+      "n": 10,
+      "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress"
+    },
+    {
+      "n": 11,
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+      "n": 12,
+      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+    },
+    {
+      "n": 13,
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+    },
+    {
+      "n": 14,
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+    },
+    {
+      "n": 15,
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    },
+    {
+      "n": 16,
+      "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency"
+    },
+    {
+      "n": 17,
+      "title": "Bernie Sanders calls AI a national emergency, urges bold action",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+    },
+    {
+      "n": 18,
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+    },
+    {
+      "n": 19,
+      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+    },
+    {
+      "n": 20,
+      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+    },
+    {
+      "n": 21,
+      "title": "Open second bank account in case of cyber shutdown, AI minister advises",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o"
+    },
+    {
+      "n": 22,
+      "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+    },
+    {
+      "n": 23,
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "n": 24,
+      "title": "Smart glasses to be banned in Parliament over security concerns",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko"
+    },
+    {
+      "n": 25,
+      "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
+    },
+    {
+      "n": 26,
+      "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii"
+    },
+    {
+      "n": 27,
+      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    },
+    {
+      "n": 28,
+      "title": "US judge signs off on settlement of up to $35m for Epstein survivors",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/epstein-survivor-settlement"
+    },
+    {
+      "n": 29,
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
+    },
+    {
+      "n": 30,
+      "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+    },
+    {
+      "n": 31,
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+    },
+    {
+      "n": 32,
+      "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+    },
+    {
+      "n": 33,
+      "title": "Pentagon undersecretary escalates Ukraine spat with UK defense secretary",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/pentagon-uk-ukraine-russia-war-spat"
+    },
+    {
+      "n": 34,
+      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
+    },
+    {
+      "n": 35,
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo"
+    },
+    {
+      "n": 36,
+      "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+    },
+    {
+      "n": 37,
+      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+    },
+    {
+      "n": 38,
+      "title": "UK police arrest two on suspicion of aiding Iranian intelligence",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence"
+    },
+    {
+      "n": 39,
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    },
+    {
+      "n": 40,
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+    },
+    {
+      "n": 41,
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
+    },
+    {
+      "n": 42,
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+    },
+    {
+      "n": 43,
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+    },
+    {
+      "n": 44,
+      "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
+    },
+    {
+      "n": 45,
+      "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html"
+    },
+    {
+      "n": 46,
+      "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia"
+    },
+    {
+      "n": 47,
+      "title": "Trump administration clears Syria to receive military assistance",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
+    },
+    {
+      "n": 48,
+      "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks"
+    },
+    {
+      "n": 49,
+      "title": "King Charles speaks out against Israeli settler attacks on churches",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches"
+    },
+    {
+      "n": 50,
+      "title": "Israeli authorities demolish settler outposts after church attacks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/israeli-authorities-demolish-settler-outposts-after-church-attacks"
+    },
+    {
+      "n": 51,
+      "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears"
+    },
+    {
+      "n": 52,
+      "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226"
+    },
+    {
+      "n": 53,
+      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+    },
+    {
+      "n": 54,
+      "title": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations"
+    },
+    {
+      "n": 55,
+      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"
+    },
+    {
+      "n": 56,
+      "title": "Deadly unrest sweeps Indonesia’s Papua around independence day",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_violence-erupts-amid-indonesias-papua-independence-021226"
+    },
+    {
+      "n": 57,
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go"
+    },
+    {
+      "n": 58,
+      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o"
+    },
+    {
+      "n": 59,
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo"
+    },
+    {
+      "n": 60,
+      "title": "Pennsylvania measles cases continue to climb amid worst US outbreak in decades",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak"
+    },
+    {
+      "n": 61,
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
+    },
+    {
+      "n": 62,
+      "title": "The U.S. faces likely population loss for first time in nation's history",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population"
+    },
+    {
+      "n": 63,
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
+    },
+    {
+      "n": 64,
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+    },
+    {
+      "n": 65,
+      "title": "Where will Warren Buffett's billions go?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o"
+    },
+    {
+      "n": 66,
+      "title": "The 'VIX' just did something it hasn't done in 40 years",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+    },
+    {
+      "n": 67,
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+    },
+    {
+      "n": 68,
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+      "n": 69,
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo"
+    },
+    {
+      "n": 70,
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "n": 71,
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "n": 72,
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "n": 73,
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    },
+    {
+      "n": 74,
+      "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+    },
+    {
+      "n": 75,
+      "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
+    },
+    {
+      "n": 76,
+      "title": "Flock lays off hundreds after nationwide backlash to AI-powered surveillance cameras",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash"
+    },
+    {
+      "n": 77,
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/"
+    },
+    {
+      "n": 78,
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+    },
+    {
+      "n": 79,
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+      "n": 80,
+      "title": "California sues Kalshi, accusing it of running ‘illegal sports gambling’ operation",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/california-sues-kalshi-gambling"
+    },
+    {
+      "n": 81,
+      "title": "Prince Harry's bid for publicly funded security in UK rejected",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo"
+    },
+    {
+      "n": 82,
+      "title": "MLB lockout begins after failure to agree deal",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo"
+    },
+    {
+      "n": 83,
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko"
+    },
+    {
+      "n": 84,
+      "title": "EVs outsell petrol cars in EU over a full year for the first time",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time"
+    }
+  ]
+}
