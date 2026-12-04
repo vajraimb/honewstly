@@ -1,0 +1,913 @@
+{
+  "date": "2026-12-04",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/3 约 08:10，即 UTC 12/3 00:10）至本期（12/4 约 08:06，UTC 12/4 00:06），约 24 小时，覆盖欧美周四（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 232 条标题。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：周四标题约 232 条（上期约 229 条），英伟达听证与加密/AI 安全两条线占据大量篇幅，乌克兰、诺贝尔委员会、特斯拉—SpaceX、中国机器人规则、BAAJA 均有实质新内容。需注意：第 1 条沃伦「重罪」说法来自其接受 MS Now 采访的转述，卫星报道为 CNBC 依据第三方情报公司文件的独家；第 2 条具体密码学发现未公开，格密码受冲击为单一来源判断；第 3 条伤亡与预警细节 BBC 与卫报不一；第 5 条合并时间表来自匿名消息人士。本窗口之后关注：美东周五 11 月非农就业报告、12/8–9 美联储议息（特朗普称接到沃什电话）、12/9 众院情报委员会闭门听证、12/10 诺贝尔和平奖颁奖、12/11 政府拨款期限与对伊经费修正案、12/14 沃伦/怀登信件答复期限、12/17 拉特尼克公开作证（已授权传票）、是否就黄仁勋提出刑事移送、特斯拉—SpaceX 是否圣诞前宣布、12/29 中国机器人出口管制生效、特朗普是否签署爱泼斯坦法案 II、艾森科特组阁与 12/6 期限、习近平本月晚些时候赴佛罗里达。",
+  "vsYesterday": "相对上一期（12/3）：续报：黄仁勋参院银行委员会公开听证已举行（首次公开承认芯片被走私、承认婚外情并称辞职为自愿、沃伦称其撒谎、委员会授权对拉特尼克发传票、特朗普支持调查但力挺黄），CNBC 新披露 A800 与伊朗使用的中国卫星；AI/加密线——八大科技公司联合支持 NSA 后量子迁移建议，比特币大跌、黄金与网安股上涨；乌克兰线——基辅连续第三天遇袭、伪造英法通话记录风波；中国科技线——工信部人形机器人伦理标准征求意见（出口管制上期已报）；BAAJA 已于周四签署。新话题：挪威撤换诺贝尔和平奖委员会主席；特斯拉—SpaceX 合并谈判。本窗口未见爱泼斯坦法案 II 签署与否、美伊封锁、桑德斯/Perplexity、金正恩返程的新报道；艾森科特组阁仅见 BBC「最后通牒」与半岛「贝内特孤立」两条分析（无表决结果），巴菲特仅有追悼与财富去向报道，舒默无新进展，均列入索引或略过。其他列入索引：特朗普赦免/减刑 60 余人、塞内加尔移民船百余人遇难、埃塞俄比亚总理阿比拟转任总统、黎巴嫩政府与真主党冲突、委内瑞拉反对派冈萨雷斯结束流亡回国、Baseten/Cognition 等 AI 融资、美最高法院宗教豁免疫苗案裁决、11 月非农周五发布等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：科技/AI与中美",
+      "title": "黄仁勋首次公开出席参院银行委员会听证：首次公开承认「有装着我们芯片的计算机被走私」，两党议员轮番猛批；沃伦称其「向国会撒谎、属重罪」；特朗普表态支持调查但称若无发现应让其回归工作；CNBC 披露英伟达 A800 曾用于训练后被伊朗用于打击美军基地的中国卫星 AI",
+      "facts": [
+        "听证概况：美东周四（12/3），黄仁勋在参院银行、住房与城市事务委员会接受约 3 小时公开质询（BBC、NPR、The Verge 均称约三小时），这是他在丑闻后首次公开作证。CNBC 称两党议员的猛烈质询「几乎从未停歇」，主席蒂姆·斯科特（共和党）在其开场陈述未读完时即打断：「你的时间到了」，并称向中国出售先进芯片是「巨大的」错误。",
+        "关键承认：黄仁勋称：「遗憾的是，我确实相信有装着我们芯片的计算机正在被走私」，并将「泄漏」归咎于「非常复杂」的供应链（CNBC、NPR、BBC）。NPR 指出这是他首次公开承认走私，而英伟达长期否认。但 BBC 报道，被问及 Megaspeed 是否向中国公司转移芯片时，他回答「根据我们的调查，没有发现证据表明这些说法属实」。",
+        "Megaspeed 时间线：据 NPR、BBC，黄称 2024 年得知美国政府在调查 Megaspeed；2025 年一次实地探访中「我们感觉他们不想让我们查看某些箱子」，总法律顾问特特尔随后于 2025 年 6 月将其列入禁售名单。NPR 称其证词显示，他在 Megaspeed 被列入禁售名单后仍与 Alice Huang 保持关系；他称关系始于 2024 年下半年，CNBC 称持续至 2026 年「初」，NPR（美联社稿）称结束于 2025 年底或 2026 年初。",
+        "婚外情与辞职：黄承认与 Alice Huang 及一名英伟达高级员工有婚外情（CNBC、TechCrunch）。他称 11 月 12 日辞职是因违反行为准则，「董事会没有要求我离开」，11 天后复职是因「员工、伙伴和业界的呼声」。被肯尼迪参议员（共和党）质疑是否过于天真时，他否认曾让 Alice Huang「无监督地」接触其手机和电脑，但称「我应该更小心」。",
+        "安全许可表格：据 BBC、The Verge，黄称律师告诉他不必在安全许可表格中披露与 Alice Huang 的关系；但 The Verge 称在加列戈参议员追问下他改口称「我没有填写这些表格，不记得填写过」。",
+        "宴会厅捐款：被沃诺克参议员问及时，黄称捐款「不是为了特朗普总统的宴会厅，而是为了美国的宴会厅」（The Verge）。",
+        "议员反应：沃伦（民主党）会后称：「在我看来，黄仁勋明显向国会撒了谎。这是重罪」，但对是否推动刑事移送称应由全委会讨论、这一步「据我所知从未有过」（卫报）。范霍伦呼吁其辞职；舒默称其证词「进一步表明他不可信」（卫报）。共和党议员布里特称其问题源于「傲慢」（CNBC）。",
+        "后续：CNBC 称委员会在听证结束时投票授权主席在拉特尼克缺席 12/17 听证时对其发出传票，并示意可能传唤英伟达董事会成员。黄的律师利维称黄「两天、15 个小时」作证，「如实回答了每个问题」（CNBC）。",
+        "特朗普表态：TechCrunch、BBC 称特朗普在 Truth Social 发文抨击沃伦与布卢门撒尔，同时称对英伟达的调查应当「有力、严格、简洁」，但若无重要发现应让「芯片业的贝比·鲁斯」继续工作；他对《纽约时报》说「我想让全部真相水落石出」。BBC 称他还对《纽约时报》表示「很容易改变主意」，并拒绝说明若黄被起诉是否会赦免。",
+        "卫星报道：CNBC 依据情报公司 Tesari 提供的文件报道，长光卫星公司的 AI 模型 CGEarthEye 用 16 块英伟达 A800 训练，其吉林一号星座中的一颗卫星卖给伊朗革命卫队，据英国《金融时报》此前报道曾用于监视在沙特和约旦遭袭的美军基地。英伟达回应称 A800 已四代老旧，自 2023 年受出口管制后未再销售，此前交付符合规定。听证中被班克斯参议员问及，黄称「我不知道是怎么发生的……我们会调查」。"
+      ],
+      "readingA": "这是迄今对英伟达和黄仁勋最严厉的两党合围：首次公开承认走私、与禁售名单同期持续的私人关系、表格披露前后说法不一，叠加卫星报道，使「芯片外流可能伤及美军」从理论担忧变成具体案例；民主党 1 月接管国会后调查只会扩大。",
+      "readingB": "听证更多是政治表演而非新证据：黄仍坚持未发现 Megaspeed 转运的证据，司法部称英伟达非调查对象，A800 为当年可合法对华销售的老款芯片，卫星使用时点不明；特朗普仍公开力挺，员工与资本市场支持其回归。",
+      "disagree": "分歧在于：黄的说法是「撒谎」（沃伦）还是「记不清、缺乏警惕」；以及「承认走私」是否等于承认英伟达责任——黄强调问题来自客户和供应链，议员则认为公司对禁售名单与私人关系的冲突视而不见。各源对关系结束时间（2026 年初 vs 2025 年底或 2026 年初）表述不完全一致。",
+      "synthesis": "可以确认的是：黄首次公开承认芯片被走私，承认两段婚外情并称辞职为自愿；两党议员批评一致，委员会已授权对拉特尼克发传票、可能传唤董事会；特朗普支持调查但仍维护黄。「撒谎」指控是否转为刑事移送尚未决定。",
+      "unknown": "是否会提出刑事移送；董事会成员是否被传唤；12/9 众院情报委员会闭门听证与 12/17 拉特尼克作证是否如期；A800 何时、经何渠道到达长光卫星；Alice Huang 现状。",
+      "confidence": "中高：听证内容由 CNBC、NPR、BBC、卫报、The Verge、TechCrunch 多源一致报道；沃伦「重罪」说法来自其接受 MS Now 采访的转述；卫星报道为 CNBC 独家，依据第三方情报公司文件。",
+      "sources": [
+        {
+          "label": "CNBC：参院听证六大要点",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        },
+        {
+          "label": "CNBC：坐在黄仁勋身后——华盛顿最孤独的人",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html"
+        },
+        {
+          "label": "NPR：黄仁勋参院证词四大要点",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "label": "BBC：黄仁勋称 AI 芯片被走私入华",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+        },
+        {
+          "label": "The Verge：听证九大时刻",
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+        },
+        {
+          "label": "卫报：民主党称听证「只是开始」",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats"
+        },
+        {
+          "label": "卫报直播：沃伦称黄仁勋「向国会撒谎」",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+        },
+        {
+          "label": "TechCrunch：特朗普支持国会调查",
+          "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+        },
+        {
+          "label": "TechCrunch：「董事会没有要求我离开」",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        },
+        {
+          "label": "CNBC：英伟达芯片曾训练后被伊朗使用的中国卫星 AI",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：科技/AI安全与市场",
+      "title": "八大科技公司联合声明支持 NSA 建议、敦促尽快迁移到后量子密码；英国政府称「没有迫在眉睫的风险」；比特币单日跌约 12%、黄金涨近 3%、网络安全股走高",
+      "facts": [
+        "联合声明：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文发表联合声明，称「强烈支持」美国政府敦促各组织迁移至 NIST 后量子密码（PQC）标准、「尽快加速迁移」的指引（CNBC、卫报、BBC）。",
+        "NSA 立场：NSA 与 CISA、国家网络总监办公室联合声明称，AI 公司近期披露的发现「影响部分现用密码的安全」，但「并不构成直接且广泛的威胁」；未点名受影响的具体标准（CNBC、BBC）。BBC 指出各公司均未透露具体发现内容。",
+        "业界说法：Cloudflare CEO 普林斯在 X 上称「我们被通报了某件事……是件大事……我们没有末日临头，研究人员是负责任的，在任何潜在技术公开前我们还有时间，但这已不再是演习」（CNBC、卫报）。The Verge 称其担忧针对 RSA 与多数椭圆曲线体系；CNBC 援引 Zafran 安全研究负责人称，Anthropic 的发现揭示了破解格密码体系的潜在突破，后者原被寄望用于后量子时代——这一判断为单一来源。",
+        "英国反应：英国国家网络安全中心技术主管怀特豪斯称该发现已通过保密渠道通报英国，升级规模堪比千年虫（卫报）；唐宁街称英国拥有「全球最强的防御之一」，「没有迫在眉睫的风险」；首相伯纳姆称应「关注而非恐慌」（BBC）。",
+        "市场：CNBC 称比特币一度跌至 50,910 美元、为 2024 年 8 月以来最低，最新跌 12% 至约 52,124 美元，24 小时爆仓超 20 亿美元；另一篇 CNBC 报道称比特币跌 13%、黄金期货涨近 3% 至每盎司 3,785 美元。CrowdStrike、Palo Alto、IBM、IonQ 盘前涨 6%–10%，Cloudflare 盘前涨 10%；Anthropic 股价收涨 8%，收于其 111.50 美元上市首日开盘价之上（CNBC）。",
+        "降温声音：The Verge 援引密码学家卡拉斯称系统设计本就考虑「某天醒来发现被攻破」的情形，以千年虫为例；研究者巴恩斯称 AI 也可能证明某些问题「确实很难」，从而强化加密。"
+      ],
+      "readingA": "这是一次罕见的政府—产业协调预警：NSA 与八大公司同步发声、英国经保密渠道获通报，意味着 AI 驱动的密码学进展已被视为现实时间表问题，后量子迁移需从「多年计划」变为紧急工程，加密资产首当其冲。",
+      "readingB": "官方明确「无直接、广泛威胁」，具体发现未公开、也无公开证据显示现用加密已被攻破；市场的剧烈反应部分来自信息真空与已脆弱的情绪，网络安全公司本身也是受益方。",
+      "disagree": "分歧在于：威胁的紧迫程度（「不再是演习」vs「没有迫在眉睫的风险」）以及受影响对象（The Verge 称涉及 RSA/椭圆曲线，CNBC 单一来源称格密码受冲击）；比特币跌幅 CNBC 两篇报道分别为 12% 与 13%（时点不同）。",
+      "synthesis": "可以确认的是：政府与主要科技公司一致敦促加速后量子迁移，同时都称没有即时威胁；具体技术细节未公开。市场已把它当作真实风险定价——比特币大跌、黄金与网安股上涨。",
+      "unknown": "具体发现是什么、影响哪些算法；相关技术何时公开；监管机构是否给出强制时间表；加密货币社区的迁移方案。",
+      "confidence": "中高：联合声明与 NSA 声明由 CNBC、卫报、BBC 一致报道；技术影响范围仍属推测，部分为单一来源；市场数据来自 CNBC。",
+      "sources": [
+        {
+          "label": "卫报：OpenAI、Anthropic、微软呼吁紧急切换至先进加密",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+        },
+        {
+          "label": "CNBC：科技巨头在 NSA 警告后敦促后量子加密",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        },
+        {
+          "label": "BBC：科技公司因 AI 威胁紧急呼吁加强安全",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+        },
+        {
+          "label": "BBC：网络安全威胁有多大",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o"
+        },
+        {
+          "label": "The Verge：加密末日传言",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+        },
+        {
+          "label": "CNBC：比特币下跌 12%",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+        },
+        {
+          "label": "CNBC：黄金上涨近 3%",
+          "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+        },
+        {
+          "label": "CNBC：密码学发现是「大地震」",
+          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+        },
+        {
+          "label": "CNBC：Anthropic 股价涨 8%",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：全球/欧洲安全",
+      "title": "俄罗斯连续第三天白天轰炸基辅，奥博隆区购物中心遇袭至少 5 死，基辅周五哀悼；克里姆林宫背书一份英法均称伪造的「伯纳姆—马克龙通话记录」并召见两国大使；英国外交大臣称俄「恶意活动」在欧洲加剧",
+      "facts": [
+        "袭击：BBC 与卫报称，美东周四（基辅当地周四上午）俄军袭击基辅北部奥博隆区一处购物中心（卫报称为 Oasis 商场）及其他地点，造成 5 人死亡。伤亡数字不一：BBC 援引市长克里琴科称购物中心及市中心舍甫琴科区共 31 人受伤；卫报称 19 人送医，警方称商场 4 死 26 伤。",
+        "预警说法不一：BBC 称袭击发生在空袭警报解除数分钟后；卫报称袭击前没有空袭警报。",
+        "前一日：BBC 称周三全乌共 25 人遇难、其中基辅市中心 10 人；卫报称周三基辅 8 人、哈尔科夫 6 人遇难。国家歌剧院 80 岁低音提琴手梅尔尼克遇难，歌剧院暂停演出（卫报）。德国外交部召见俄大使，德防长皮斯托留斯称此事「危险、挑衅、完全不可接受」（BBC）。俄外交部发言人扎哈罗娃称可能是乌克兰防空失误所致；卫报称视频截图显示来袭无人机外形类似俄制「天竺葵-5」喷气无人机。",
+        "伪造通话记录：卫报、BBC 称，一份据称是英国首相伯纳姆与法国总统马克龙通话的日文「记录」由一名粉丝不足二十人的匿名博主发布，内容包括让乌克兰战争持续至 2029 年、夺取加里宁格勒与克里米亚等；英法均称其为伪造。克宫发言人佩斯科夫称「我们不怀疑这段对话的真实性」，称英法在「策划对俄核战争」；俄外交部召见英法大使，拉夫罗夫称其为「自白」。",
+        "分析：卫报援引分析人士斯坦诺瓦娅称「几乎毫无疑问是伪造的」，克宫意在为排斥欧洲参与和谈找理由。卫报称佩斯科夫表示只有在了解欧洲「真实意图」后才会与其直接对话，而美方特使库什纳和威特科夫此前称普京已同意把欧洲纳入和谈。",
+        "欧洲表态：英国外交大臣米利班德与德国外长瓦德富尔会面后称「我们看到俄罗斯在欧洲的恶意活动呈明显加剧趋势」，列举莱比锡机场未遂无人机袭击、立陶宛上空击落无人机、波兰边境空域侵扰等（卫报直播）。"
+      ],
+      "readingA": "俄罗斯在战场与信息战两线同时升级：喷气无人机让基辅白天袭击常态化、波及外国使馆；伪造通话被克宫高调背书，意在离间美欧、把欧洲挤出和谈并为对欧强硬行动预设理由。",
+      "readingB": "俄方否认袭击使馆的责任，称或为乌方防空失误；乌克兰对别尔哥罗德、卢甘斯克的无人机袭击也造成平民死亡（BBC 转述俄方地方官员）。通话记录争议更多是外交话语战，未见实际军事行动变化。",
+      "disagree": "分歧在于：使馆受损是否为有意攻击（俄方否认，德防长称「是否有意并不重要」）；伤亡与预警细节 BBC 与卫报说法不一，可能因统计时点与来源不同。",
+      "synthesis": "可以确认的是：基辅连续三天遭白天袭击、周五为哀悼日；英法称通话记录为伪造而克宫公开背书并召见大使；欧洲各国称俄在欧洲的恶意活动加剧。和谈中欧洲的角色争议加深。",
+      "unknown": "最终伤亡数字；英法是否对召见作出对等回应；欧洲参与和谈的安排；俄喷气无人机产能与防空应对。",
+      "confidence": "中高：袭击与召见事件由 BBC、卫报一致报道；伤亡与预警细节两源不一；通话记录被英法、分析人士及 BBC 认定为伪造。",
+      "sources": [
+        {
+          "label": "BBC：俄袭击基辅购物中心",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+        },
+        {
+          "label": "卫报：俄连续第三天轰炸基辅",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+        },
+        {
+          "label": "卫报：俄因可疑「通话记录」召见英法大使",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
+        },
+        {
+          "label": "BBC：俄为何炒作伪造的伯纳姆—马克龙通话",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+        },
+        {
+          "label": "卫报直播：英国外交大臣警告俄恶意活动加剧",
+          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新故事：全球/欧洲政治",
+      "title": "挪威执政工党史无前例地不再提名诺贝尔和平奖委员会主席弗吕德内斯连任；特朗普称这「最终证明」委员会受政治控制，引发对委员会独立性的担忧",
+      "facts": [
+        "决定：挪威执政工党议员决定不提名委员会主席约根·瓦特内·弗吕德内斯连任（任期 12 月 31 日届满），改提名神学家斯图拉·约翰·斯托尔塞特（卫报、BBC、CNBC）。CNBC、BBC 称这是诺贝尔奖 125 年历史上首位现任主席未获续任；卫报称以往惯例是希望连任的委员均可连任。",
+        "理由：卫报称工党未说明理由，称议员审议保密。工党议会党团副领袖艾瑞克森称「这与过去的决策程序并无不同」（CNBC）。弗吕德内斯此前因主管于特岛组织期间被指财务管理不善而受批评，2024 年普华永道审查还质疑该组织购买其 1,664 本著作存在利益冲突；他否认不当行为（CNBC、BBC）。",
+        "独立性担忧：BBC 称挪威诺贝尔委员会致信强调独立性并警告可能对挪威造成严重后果；卫报援引 NRK 称委员会曾警告工党避免政治化任命。委员会秘书哈普维肯称此举「令人不安」（CNBC）。执政联盟支持党绿党呼吁按资历而非党派任命委员。",
+        "特朗普：特朗普在 Truth Social 称此事「最终证明」诺贝尔委员会「高度政治化、受政治控制」，并称「消息人士」说这正是他未获奖的原因（卫报、BBC）。卫报称没有迹象表明其说法正确。",
+        "时间点：2026 年和平奖得主、前联合国人权事务高级专员纳维·皮莱将于下周四在奥斯陆领奖（BBC）。"
+      ],
+      "readingA": "执政党在颁奖前一周撤换主席，即便出于国内原因，也授人以柄，削弱了「委员会独立于政府」的长期说法，特朗普等外部批评者会借此施压。",
+      "readingB": "BBC 与 CNBC 认为此事主要是工党内部角力与弗吕德内斯个人争议（于特岛组织财务问题）所致，与国际政治无关；议会任命委员本是既有制度。",
+      "disagree": "分歧在于：撤换动机是国内政治/个人问责（工党、BBC 分析）还是外部压力下的政治化（特朗普的解读，各媒体称无证据支持）。",
+      "synthesis": "可以确认的是：工党未续任主席、改提斯托尔塞特，这是史无前例的；委员会和绿党表达独立性担忧；特朗普借题发挥但无证据表明与其未获奖有关。",
+      "unknown": "工党的真实理由；新主席能否被委员会选出；对 12 月颁奖礼与委员会运作的影响。",
+      "confidence": "高：CNBC、卫报、BBC 一致报道核心事实；动机部分为分析与推测。",
+      "sources": [
+        {
+          "label": "卫报：挪威执政党撤换诺贝尔和平奖委员会主席",
+          "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
+        },
+        {
+          "label": "BBC：挪威罕见撤换诺贝尔和平奖主席",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo"
+        },
+        {
+          "label": "CNBC：诺贝尔和平奖主席遭史无前例撤换",
+          "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新故事：科技/商业",
+      "title": "特斯拉—SpaceX 合并：CNBC 援引消息人士称双方在「激烈谈判」、力争圣诞节前宣布；特斯拉董事长丹霍姆在股东大会上称「尚未达成协议，也无法保证会达成」",
+      "facts": [
+        "谈判：CNBC 的大卫·费伯援引知情人士称，两家公司正就合并条款进行「激烈谈判」，目标在圣诞节前宣布协议（CNBC 更正称公司「目标是宣布合并」）。",
+        "董事长表态：在得州奥斯汀超级工厂举行的特斯拉年度股东大会上，董事长丹霍姆称：「虽然我们在取得进展，但尚未达成协议，也无法保证会达成」；她领导特斯拉的特别委员会，正与 SpaceX 对口委员会处理「一系列复杂问题」（TechCrunch、CNBC）。",
+        "规模与结构：CNBC 称 SpaceX 市值 1.9 万亿美元、特斯拉 1.7 万亿美元，若合并将是史上最大；马斯克持有 SpaceX 约 80%（CNBC 一篇称 80% 投票控制权）、特斯拉约 20% 股份，称自己作为「利益冲突方」不参与谈判。合并需特斯拉过半数流通股投票赞成。",
+        "障碍：CNBC、TechCrunch 称涉及国家安全与中国的监管障碍——特斯拉在中国有大型工厂，SpaceX 大量收入来自美国国防合同；TechCrunch 称合并可能迫使特斯拉出售中国业务，并提到 SpaceX 招股书曾警告可能大量发行股权。",
+        "股东大会其他结果：股东批准马斯克、丹霍姆和斯特劳贝尔连任董事，并以咨询性投票批准马斯克 2025 年薪酬方案（CNBC）。"
+      ],
+      "readingA": "消息面与董事会表态并不矛盾：谈判进入冲刺期，若年内宣布，将把马斯克的火箭、卫星、AI（xAI 已并入 SpaceX）与汽车、机器人整合为单一巨头。",
+      "readingB": "董事长公开说「无法保证」，加上中国业务、国防合同与换股比例等难题，圣诞节前宣布的时间表可能落空；即便宣布也需股东与监管批准。",
+      "disagree": "分歧在于时间与确定性：CNBC 消息人士称圣诞节前宣布，丹霍姆则强调无保证。",
+      "synthesis": "可以确认的是：双方特别委员会在谈判、尚无协议；董事长确认进展但不承诺结果；监管与中国业务是主要障碍。",
+      "unknown": "换股比例；是否需剥离特斯拉中国业务；宣布时间；监管审查路径。",
+      "confidence": "中：谈判进展来自 CNBC 匿名消息人士；董事长讲话由 CNBC、TechCrunch 一致报道。",
+      "sources": [
+        {
+          "label": "CNBC：特斯拉与 SpaceX 力争圣诞前宣布合并",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+        },
+        {
+          "label": "CNBC：丹霍姆称尚未达成合并协议",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+        },
+        {
+          "label": "TechCrunch：特斯拉与 SpaceX 尚未合并",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报/新进展：中国科技",
+      "title": "中国工信部就人形机器人伦理标准征求意见：拟要求陪伴机器人设「一键关闭情感模式」、不断提醒用户其非人类，防止情感依赖；官媒同日展示人形「机器人士兵」原型视频",
+      "facts": [
+        "征求意见：工信部周三发布人形机器人伦理标准征求意见稿，新华社称旨在「明确人机交互的硬边界」，称行业「长期缺乏统一、刚性的伦理标准」（卫报、BBC）。",
+        "主要内容：据 BBC，拟要求人形机器人持续提醒用户其并非人类，配备「一键」关闭情感模式功能，防止「过度情感陪伴」与情感依赖；工信部称「人机情感联结的扭曲……威胁个人尊严和身心健康」。同时要求基本安全与陪伴功能「不设付费门槛」。卫报称草案还涵盖数据隐私，包括报废机器人数据销毁与生物特征数据加密，征求意见至下周。",
+        "背景：BBC 称中国是全球最大人形机器人生产国，预计今年产量超 10 万台；卫报援引 Counterpoint 称中国占全球人形机器人市场 90% 以上。今年 7 月起中国已禁止未成年人使用 AI 伴侣并限制面向成人的产品（BBC、卫报）。",
+        "军用视频：卫报称周四《环球时报》援引央视军事频道发布身着迷彩的人形机器人士兵原型视频，称原型分配工兵、防化和侦察等角色；军事专家宋忠平称视频中机器人避障似仍需人工控制。",
+        "关联（上期已报）：中国此前宣布自 12 月 29 日起对大型高性能人形机器人实施出口许可管制。"
+      ],
+      "readingA": "中国在产业扶持的同时率先为「情感型」人形机器人立规，延续今年对 AI 伴侣的监管思路，可能成为全球首个此类标准，兼顾养老陪伴需求与心理风险。",
+      "readingB": "规则仍是征求意见稿、执行方式不明；同日的军用人形机器人宣传显示该技术的战略属性，与出口管制共同反映其被视为国家竞争力与安全资产。",
+      "disagree": "两源侧重点不同：BBC 强调防止「爱上机器人」与普惠陪伴，卫报同时强调军事化展示与产业政策；对军用原型的实际能力，专家称仍需人工控制。",
+      "synthesis": "可以确认的是：工信部已发布草案征求意见，核心是防止情感依赖、明确告知非人类身份、数据保护；最终条款与生效时间未定。",
+      "unknown": "最终版本与生效日期；如何执行「持续提醒」；军用原型的实际部署情况。",
+      "confidence": "中高：BBC、卫报均引用工信部与新华社；军用视频信息来自《环球时报》转述央视。",
+      "sources": [
+        {
+          "label": "卫报：中国拟为陪伴机器人设「情感关闭开关」",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+        },
+        {
+          "label": "BBC：中国拟出台新规防止人们爱上机器人",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：美国能源/科技基建",
+      "title": "特朗普签署 BAAJA 许可改革法：缩短 NEPA 等环境审查时限、限制诉讼与州/部落阻挠、扩大 FERC 输电审批权；业界称十年来最重要能源法案，民主党领袖与部落组织批评其削弱环保与部落主权",
+      "facts": [
+        "签署：特朗普美东周四签署《两党美国可负担性与就业法》（BAAJA）（CNBC、卫报）。卫报称众院本周以 46 名民主党、202 名共和党及 1 名独立议员支持通过，参院上月以 62–33 通过。",
+        "内容（CNBC）：限制联邦政府撤销许可的权力，允许开发商在许可被不合理拖延时起诉；为《国家环境政策法》（NEPA）和《国家历史保护法》审查设时限、缩小范围并大幅缩短起诉期限；限制州和部落依《清洁水法》条款阻挠项目；赋予联邦能源监管委员会（FERC）在区域未决时批准跨州输电项目的更大权力。",
+        "支持：特朗普称法案汇聚两党、工会、商界、可再生能源和油气生产商；美国石油学会主席萨默斯称这是「十多年来最重要的能源法案」（CNBC）。法案共同起草人、民主党参议员海因里希称将让数据中心「支付其应担的电力和电网成本」（卫报）。",
+        "反对：众院少数党领袖杰弗里斯等称法案「架空」NEPA、损害部落主权、取消司法审查，且未在法律上保证政府推进低碳项目；多个原住民部落组织、NRDC 与 17 名民主党州检察长此前表示反对（卫报）。",
+        "可再生能源：CNBC 称政府官员本周表示将「按法律条文执行」，能源部长赖特称法案也会让可再生能源更容易建设；反对者担心政府会快速推进油气项目同时继续阻挠可再生能源。"
+      ],
+      "readingA": "这是多年来最大规模的许可制度改革，对数据中心、电网与各类能源项目都是提速利好，两党与劳资双方共同支持说明其政治基础较广。",
+      "readingB": "法案以缩短审查和诉讼期为代价，削弱环境法与部落、州的否决能力；政府对可再生能源的承诺仅为口头表态，法律未作保证。",
+      "disagree": "分歧在于：法案能否真正约束政府对风电的行政阻挠，还是更多惠及油气与管道；以及环境与部落权益的损失是否值得。",
+      "synthesis": "可以确认的是：BAAJA 已成为法律，审查时限、诉讼窗口和州/部落阻挠能力均被收窄，FERC 输电审批权扩大；可再生能源能否受益取决于执行。",
+      "unknown": "实施细则与时间表；是否会面临诉讼；风电项目审批的实际变化。",
+      "confidence": "高：签署与法案内容由 CNBC、卫报一致报道；执行效果属预期。",
+      "sources": [
+        {
+          "label": "CNBC：特朗普签署许可改革法",
+          "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+        },
+        {
+          "label": "卫报：特朗普签署 Baaja 能源许可法",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+    },
+    {
+      "n": 2,
+      "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html"
+    },
+    {
+      "n": 3,
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+    },
+    {
+      "n": 4,
+      "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats"
+    },
+    {
+      "n": 5,
+      "title": "What Huang said. What senators asked: Visualization",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/what-huang-said-what-senators-asked-visualization.html"
+    },
+    {
+      "n": 6,
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+    },
+    {
+      "n": 7,
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "n": 8,
+      "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe"
+    },
+    {
+      "n": 9,
+      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+    },
+    {
+      "n": 10,
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+    },
+    {
+      "n": 11,
+      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+    },
+    {
+      "n": 12,
+      "title": "Congress to Jensen: Seriously?",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"
+    },
+    {
+      "n": 13,
+      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+    },
+    {
+      "n": 14,
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    },
+    {
+      "n": 15,
+      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+      "n": 16,
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+    },
+    {
+      "n": 17,
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    },
+    {
+      "n": 18,
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+    },
+    {
+      "n": 19,
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+    },
+    {
+      "n": 20,
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
+    },
+    {
+      "n": 21,
+      "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+    },
+    {
+      "n": 22,
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo"
+    },
+    {
+      "n": 23,
+      "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+    },
+    {
+      "n": 24,
+      "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+    },
+    {
+      "n": 25,
+      "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
+    },
+    {
+      "n": 26,
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo"
+    },
+    {
+      "n": 27,
+      "title": "Silicon Valley, is this your king?",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+    },
+    {
+      "n": 28,
+      "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang"
+    },
+    {
+      "n": 29,
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    },
+    {
+      "n": 30,
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+    },
+    {
+      "n": 31,
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    },
+    {
+      "n": 32,
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    },
+    {
+      "n": 33,
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+    },
+    {
+      "n": 34,
+      "title": "What is the threat to online security and how worried should we be?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o"
+    },
+    {
+      "n": 35,
+      "title": "Why are tech firms worried about our online security?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o"
+    },
+    {
+      "n": 36,
+      "title": "What are the concerns about encryption and what secrets are at stake?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography"
+    },
+    {
+      "n": 37,
+      "title": "AI, quantum computing and encryption security explained",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
+    },
+    {
+      "n": 38,
+      "title": "Tech companies give markets a scare about encryption. What investors need to know",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+    },
+    {
+      "n": 39,
+      "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
+    },
+    {
+      "n": 40,
+      "title": "Bitcoin drops 12% as quantum security worries grow",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    },
+    {
+      "n": 41,
+      "title": "Bitcoin plunges on encryption warnings",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
+    },
+    {
+      "n": 42,
+      "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+    },
+    {
+      "n": 43,
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+    },
+    {
+      "n": 44,
+      "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
+    },
+    {
+      "n": 45,
+      "title": "Anthropic rises 8%, closing above $111.50 debut price",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
+    },
+    {
+      "n": 46,
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo"
+    },
+    {
+      "n": 47,
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+    },
+    {
+      "n": 48,
+      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+    },
+    {
+      "n": 49,
+      "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226"
+    },
+    {
+      "n": 50,
+      "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
+    },
+    {
+      "n": 51,
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+    },
+    {
+      "n": 52,
+      "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+    },
+    {
+      "n": 53,
+      "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
+    },
+    {
+      "n": 54,
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo"
+    },
+    {
+      "n": 55,
+      "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move"
+    },
+    {
+      "n": 56,
+      "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html"
+    },
+    {
+      "n": 57,
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    },
+    {
+      "n": 58,
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+    },
+    {
+      "n": 59,
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    },
+    {
+      "n": 60,
+      "title": "China proposes new rules to stop people falling in love with robots",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o"
+    },
+    {
+      "n": 61,
+      "title": "China seeks to regulate relationships between humans and robots",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o"
+    },
+    {
+      "n": 62,
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+    },
+    {
+      "n": 63,
+      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas"
+    },
+    {
+      "n": 64,
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o"
+    },
+    {
+      "n": 65,
+      "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
+    },
+    {
+      "n": 66,
+      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html"
+    },
+    {
+      "n": 67,
+      "title": "Trump grants pardons and commutations to more than 60 people",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations"
+    },
+    {
+      "n": 68,
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+    },
+    {
+      "n": 69,
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+    },
+    {
+      "n": 70,
+      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+    },
+    {
+      "n": 71,
+      "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison"
+    },
+    {
+      "n": 72,
+      "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund"
+    },
+    {
+      "n": 73,
+      "title": "Detained immigrants on mass hunger strike at six ICE facilities across the US",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/detained-immigrants-mass-hunger-strike-ice-facilities"
+    },
+    {
+      "n": 74,
+      "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+    },
+    {
+      "n": 75,
+      "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated"
+    },
+    {
+      "n": 76,
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
+    },
+    {
+      "n": 77,
+      "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+    },
+    {
+      "n": 78,
+      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+    },
+    {
+      "n": 79,
+      "title": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance"
+    },
+    {
+      "n": 80,
+      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan"
+    },
+    {
+      "n": 81,
+      "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo"
+    },
+    {
+      "n": 82,
+      "title": "What we know about the Senegal migrant boat tragedy",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o"
+    },
+    {
+      "n": 83,
+      "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+    },
+    {
+      "n": 84,
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o"
+    },
+    {
+      "n": 85,
+      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+    },
+    {
+      "n": 86,
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
+    },
+    {
+      "n": 87,
+      "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected"
+    },
+    {
+      "n": 88,
+      "title": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un"
+    },
+    {
+      "n": 89,
+      "title": "Warren Buffett mourned as far more than a great investor",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
+    },
+    {
+      "n": 90,
+      "title": "What will happen to Warren Buffett’s $158 billion fortune?",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
+    },
+    {
+      "n": 91,
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+    },
+    {
+      "n": 92,
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    },
+    {
+      "n": 93,
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    },
+    {
+      "n": 94,
+      "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html"
+    },
+    {
+      "n": 95,
+      "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+    },
+    {
+      "n": 96,
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    },
+    {
+      "n": 97,
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+    },
+    {
+      "n": 98,
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+    },
+    {
+      "n": 99,
+      "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html"
+    },
+    {
+      "n": 100,
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+    },
+    {
+      "n": 101,
+      "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html"
+    },
+    {
+      "n": 102,
+      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+    },
+    {
+      "n": 103,
+      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"
+    }
+  ]
+}
