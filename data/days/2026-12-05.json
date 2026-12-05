@@ -1,0 +1,999 @@
+{
+  "date": "2026-12-05",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/4 约 08:06，即 UTC 12/4 00:06）至本期（12/5 约 08:05，UTC 12/5 00:05），约 24 小时，覆盖欧美周五（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 211 条标题，索引收录 120 条（略去生活、体育、娱乐类）。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：周五标题约 211 条（上期约 232 条）。英伟达、AI 抛售、非农与美联储、霍尔木兹、萨罗夫、台积电、博尔顿均有实质新内容。需注意：第 2 条 OpenAI 收入数据仅来自《华尔街日报》匿名消息人士；第 4 条击落说法来自匿名官员，油轮触雷来自伊朗革命卫队，均待核实；第 5 条事故原因只能依赖俄方官方说法。本窗口之后关注：12/9 美联储议息（市场预期加息 25 个基点）与下周 11 月 CPI、英伟达 10-Q 延期提交（预计下周三前）、12/10 黄仁勋众院情报委员会机密听证与诺贝尔和平奖颁奖、12/11 政府拨款期限与对伊经费修正案、12/17 拉特尼克听证、艾森科特周日组阁期限、霍尔木兹局势与美方回应。",
+  "vsYesterday": "续报：英伟达线——推迟提交 10-Q、董事会调查范围（含出口管制）与内控重大缺陷、特朗普称「没看到犯罪」、12/10 众院情报委员会机密听证、米克斯称 Q 级许可上月终止；加密线——比特币两年来首次跌破 5 万美元（并入第 2 条）；美伊线——F-16 在霍尔木兹附近坠落、伊朗布雷与油轮触雷、胡塞连续三晚袭击利雅得。新话题：OpenAI 收入不达标引发 AI 股抛售与经合组织警告；美国 11 月非农意外减少；萨罗夫核武中心爆炸；台积电亚利桑那追加 1,000 亿美元；博尔顿被判 6 个月。本窗口未见特斯拉—SpaceX 合并、挪威诺贝尔委员会、中国机器人出口管制、BAAJA 的实质新进展；乌克兰线仅有英法驳斥俄方「伪造通话」的续报，列入索引。其他列入索引：印尼巴布亚骚乱至少 64 人死亡（卫报、BBC）、艾森科特须在周日前组阁、特朗普称审阅爱泼斯坦法案时「宁愿不关注」、古巴谴责飞机在哈瓦那上空撒传单、拉加德将执掌世界经济论坛、委内瑞拉反对派冈萨雷斯回国、加拿大放弃 2030 减排目标、Anthropic 将快速纳入纳斯达克 100 指数、法院允许肯尼迪中心闭馆翻修等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：科技/AI与中美",
+      "title": "英伟达宣布推迟提交季度 10-Q 报告，披露董事会 11/8 起调查黄仁勋及前高管关系、出口管制违规可能，并承认财务报告内控存在「重大缺陷」；股价周五跌近 8%；特朗普称听证中「没看到任何犯罪」、不想失去「贝比·鲁斯」；黄将于 12/10 出席众院情报委员会闭门听证；米克斯称黄持有的能源部「Q 级」许可上月才终止",
+      "facts": [
+        "10-Q 推迟：英伟达周五（美东 12/4）在提交给美国证交会的文件中称，因董事会调查相关情况，无法在规定期限内提交截至 10/25 季度的 10-Q，计划在延期期内（CNBC 称预计下周三前）提交（CNBC、卫报）。CNBC 称这是英伟达自 2006 年 9 月以来首次未按时提交季报。",
+        "调查范围：据 CNBC 引述文件，董事会于 11 月 8 日启动对黄仁勋的调查，审查他与 Megaspeed 前高管的关系是否「导致违反美国法律或公司政策」；还在调查黄与员工的关系、前执行副总裁阿贾伊·普里与超微电脑一名前销售主管的关系（《华尔街日报》称两人今年 3 月结婚），以及「是否存在违反出口管制规定的情况」。",
+        "内控缺陷：英伟达称发现财务报告内部控制存在重大缺陷，高管「未能树立适当的高层基调」，且未按行为准则申报相关关系（CNBC、卫报）；并称正根据本周国会听证及在台湾的产品出货情况重新评估披露（CNBC）。财务长克雷斯本周二还称 10-Q「已基本完成」（CNBC、卫报）。DA Davidson 分析师卢里称若仅因证词需补充披露，延迟「不算重大」，投资者更担心以往期间的财务重述（卫报）。",
+        "股价：英伟达周五收跌约 7.8%（CNBC 称 7.81%，BBC 称「接近 8%」），盘后再跌约 1%–2%；CNBC 称其 11 月累计下跌 25%，为 2022 年以来最差月份。",
+        "特朗普表态：赴亚利桑那前，特朗普在白宫外称看了证词，「当然没看到任何犯罪」，希望国会结束听证让黄「回去工作」；「我个人不想失去贝比·鲁斯」，并称黄「当然」应继续任 CEO，但其去留「很大程度上取决于参议员们」（CNBC、卫报、BBC）。国家经济委员会主任哈塞特对 CNBC 说去留由英伟达董事会决定。",
+        "国会后续：众院情报委员会主席克劳福德（共和党）称黄已同意于 12 月 10 日出席该委员会的机密听证；众院外委会与「中共问题特设委员会」计划公布黄周二闭门证词的文字记录（CNBC）。众院外委会首席民主党人米克斯对 MS NOW 称，黄持有能源部「Q 级」（绝密）许可，直到上月才终止，并称明年 1 月民主党接管众院后将传唤拉特尼克、凯斯勒、鲁比奥作证（CNBC）。",
+        "BBC 分析（祖尔彻）称，此案打破了近十年来共和党迅速跟随特朗普立场的惯例：众院外委会主席马斯特（共和党）称黄有「故意视而不见」之嫌，肯尼迪参议员称「也许有人需要刑事律师」。"
+      ],
+      "readingA": "10-Q 推迟、董事会自 11 月初即启动的内部调查范围远超「私人关系」、并主动承认内控重大缺陷，说明问题已从政治丑闻进入公司治理与证券监管层面；叠加 Q 级许可、12/10 机密听证，国会调查只会扩大，特朗普的力挺反而增加了政治风险。",
+      "readingB": "延迟提交是有五天宽限的常规程序，分析师认为若只是补充证词相关披露并不重大；董事会调查本身是在履行治理责任，尚无任何司法认定；特朗普与白宫经济团队仍公开支持黄，AI 产业对英伟达的依赖仍在。",
+      "disagree": "分歧在于：这是「补充披露」的技术性延误，还是预示可能出现财务重述或出口违规认定的更深问题；以及特朗普的支持能否抵消两党国会议员的调查压力。",
+      "synthesis": "可确认的是：英伟达本周首次因治理问题推迟季报、自认内控缺陷、调查范围包括出口管制；国会层面至少还有 12/10 机密听证与 12/17 拉特尼克听证。最终影响取决于 10-Q 实际披露的风险内容，以及是否涉及重述。",
+      "unknown": "10-Q 是否会包含财务重述或新的风险事项；董事会调查的时间表与结论；黄的 Q 级许可为何终止、谁作出决定；闭门证词记录何时、以何种形式公布。",
+      "confidence": "中高：延迟提交与调查范围来自英伟达正式文件，CNBC、卫报、BBC 一致报道；Q 级许可终止时间来自米克斯接受 MS NOW 采访的说法，并与《纽约时报》报道一致，但未见官方确认。",
+      "sources": [
+        {
+          "label": "CNBC：英伟达称季度报告将延迟提交",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        },
+        {
+          "label": "卫报：英伟达因董事会调查推迟季报",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
+        },
+        {
+          "label": "CNBC：特朗普称黄的证词「没有犯罪」",
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+        },
+        {
+          "label": "CNBC：黄仁勋 12/10 出席众院情报委员会闭门听证",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+        },
+        {
+          "label": "CNBC：米克斯称黄的高级安全许可上月才终止",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html"
+        },
+        {
+          "label": "BBC：特朗普为黄仁勋辩护",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+        },
+        {
+          "label": "BBC 分析：特朗普力挺英伟达老板的政治风险",
+          "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：科技/AI与市场（含加密续报）",
+      "title": "《华尔街日报》称 OpenAI 第四季度收入落后内部目标近两成，AI 板块全线下挫：纳指跌约 2.4%，CoreWeave 跌超 12%，ARM 跌超 10%；布罗克曼内部备忘录称「收入」将成首要指标；经合组织警告 AI 抛售可能拖累全球增长；比特币两年来首次跌破 5 万美元",
+      "facts": [
+        "OpenAI 收入：据《华尔街日报》（CNBC、卫报转述），OpenAI 11 月底年化收入约 500 亿美元，与两个月前基本持平，比内部目标低近 20%，主要因最新模型 GPT-6.2 反响平平。OpenAI 发言人称企业收入年化规模第三季度翻倍，广告业务「快速扩张」；CNBC 消息人士称内部目标可能波动、整体趋势仍强。BBC 注明其未能证实《华尔街日报》报道。",
+        "融资与上市：CNBC 引述英国《金融时报》周二报道称，OpenAI 将最新融资目标下调至最多 200 亿美元、估值 1.25 万亿美元（原为 300 亿美元、至少 1.4 万亿美元）；OpenAI 已于 6 月秘密提交上市申请，预计 2027 年上市。",
+        "内部备忘录：CNBC 看到的 OpenAI 总裁布罗克曼周四备忘录称，公司应「迎接与经营纪律相关的压力」，「最重要的业务指标将是营收」，今后以「时间折现收入」而非周活跃用户为「北极星」，免费层不会取消，但将用广告推动收入。",
+        "市场：据 CNBC，周五纳指跌 2.37%（BBC：2.4%，标普 500 跌约 1.5%）；CoreWeave 跌 12.23%、Nebius 跌 11.49%、Iren 跌 11.17%，ARM 跌 10.15%、AMD 跌 8.01%、博通跌 7.82%、英特尔跌 7.22%。卫报称韩国综合指数跌 5.2%，日经指数跌 2.7%。",
+        "经合组织：经合组织周五发布经济展望，将 2026 年全球增长预期上调至 3.2%，2027、2028 年均为 3.3%，但警告抵御地缘冲击的「缓冲正在变薄」；AI 投资今年支撑了增长，但 AI 相关抛售也构成主要风险；美伊战争若升级可能再推高通胀（CNBC）。",
+        "比特币（加密线续报）：CNBC 称比特币周五两年来首次跌破 5 万美元，一度低至约 47,468 美元；BBC 称自周四上午以来跌超 14%。起因是周四 NSA 与八家科技公司呼吁加快迁移至后量子密码。Glassnode 称周四是比特币「史上最大投降日」，已实现亏损 40 亿美元；NSA 等机构称近期 AI 进展并不构成「即时且广泛的威胁」（CNBC）。"
+      ],
+      "readingA": "OpenAI 收入停滞、融资目标下调、管理层转向「收入优先」，叠加英伟达治理危机，说明市场开始用收入而非愿景为 AI 定价；高杠杆的新云厂商跌幅最大，经合组织把 AI 抛售列为全球增长风险，泡沫担忧有了具体数据支撑。",
+      "readingB": "核心数据来自匿名消息人士，OpenAI 称企业与广告业务仍在快速增长，内部目标本就容易波动；一天的抛售更多是英伟达事件、加密恐慌与美联储加息预期叠加的情绪反应；经合组织同时上调了增长预期，AI 投资仍是今年增长的支撑。",
+      "disagree": "分歧在于：这是 AI 商业化放缓的结构性信号，还是由单一媒体报道和多重利空叠加引发的短期情绪波动。",
+      "synthesis": "可确认的是市场反应真实且幅度很大，OpenAI 内部也明确转向收入导向；但收入未达标一说尚无官方数据核实。下周美联储议息、OpenAI 后续融资与英伟达 10-Q 将是检验情绪能否延续的关键节点。",
+      "unknown": "OpenAI 实际收入与目标的确切数字；GPT-6.2 对收入的具体影响；比特币下跌中被迫平仓与长期抛售各占多少；后量子迁移的实际时间表。",
+      "confidence": "中：市场数据多源一致；OpenAI 收入数据仅来自《华尔街日报》匿名消息人士（BBC 未能证实）；融资目标下调来自英国《金融时报》转述。注意：卫报称 Anthropic 当前市值「近 16 亿」，疑为「万亿」笔误，本条不采用。",
+      "sources": [
+        {
+          "label": "CNBC：《华尔街日报》报道 OpenAI 收入不及目标后，新云与芯片股大跌",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "label": "卫报：OpenAI 未达收入目标引发科技股抛售",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+        },
+        {
+          "label": "CNBC：OpenAI 告诉员工要迎接上市公司的压力",
+          "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+        },
+        {
+          "label": "BBC：英伟达大跌、美股下滑",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
+        },
+        {
+          "label": "CNBC：经合组织称经济「缓冲正在变薄」",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+        },
+        {
+          "label": "CNBC：比特币两年来首次跌破 5 万美元",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+        },
+        {
+          "label": "BBC：比特币因 AI 加密担忧跌至两年低点",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新话题：美国经济",
+      "title": "美国 11 月非农就业意外减少 6,000 人（预期增加约 8.6 万），9、10 月合计下修 7.8 万；失业率反降至 4.0%；距下周美联储议息不到一周，市场仍押注加息 25 个基点，美债收益率回落",
+      "facts": [
+        "数据：美国劳工统计局周五公布，11 月非农就业经季节调整后减少 6,000 人，道琼斯调查预期为增加 8.6 万（BBC 称彭博与路透调查预期为 9 万）；失业率由 10 月的 4.1% 降至 4.0%（CNBC、BBC、卫报）。卫报称这是 7 月以来首次出现就业减少。",
+        "修正：9、10 月合计下修 7.8 万；卫报称 9 月由 6 万下修至 3,000，10 月由 16.5 万下修至 14.4 万。CNBC 称三个月平均新增就业仅 4.7 万。",
+        "其他指标：平均时薪环比增 0.2%、同比增 3%（预期 0.3% 与 3%）；劳动力减少 17.8 万，劳动参与率降至 61.8%（CNBC）。BBC 称医疗与制造业增加就业，运输仓储与零售减少。",
+        "美联储：多家媒体称美联储下周（CNBC 称 12/9）的年内最后一次会议仍被普遍预期加息；CNBC 引述 CME FedWatch 称加息 25 个基点的概率超过 94%，加息 50 个基点约 6%，目前目标区间为 3.75%–4%。卫报称 10 月通胀为 3.8%，接近目标两倍。",
+        "市场：10 年期美债收益率跌约 6 个基点至 5.016%，2 年期跌超 5 个基点至 4.804%（CNBC）。",
+        "评论：Navy Federal 首席经济学家朗称这是一份「令人震惊的就业报告」（CNBC）；高盛资管的罗斯纳称通胀高于目标、增长稳健，美联储「别无选择只能继续收紧」（CNBC）；Quilter 的里斯称数据让局面更复杂，会让部分委员「停下来想一想」（BBC）。"
+      ],
+      "readingA": "就业减少、前两月大幅下修、劳动力萎缩，说明劳动市场比失业率显示的更疲弱；在 AI 抛售与能源冲击之下继续加息，可能把经济推向衰退。",
+      "readingB": "失业率反而下降，ADP 同月显示私营部门新增 7.6 万，单月数据波动大；通胀约 3.8% 远高于目标，美联储继续收紧仍有充分理由，市场定价也基本未变。",
+      "disagree": "分歧在于：应把重点放在就业放缓（支持暂停加息），还是放在顽固通胀（支持继续加息）；以及非农与失业率、ADP 数据之间的矛盾该如何解读。",
+      "synthesis": "这份数据让美联储下周的决定更复杂，但尚未改变市场的基本预期（加息 25 个基点）。下周的 CPI 与美联储声明、点阵图将显示决策者更看重哪一边。",
+      "unknown": "下周公布的 11 月 CPI；美联储是否在声明中对就业放缓作出新表述；就业下修是否会继续。",
+      "confidence": "高：官方数据，由 CNBC、卫报、BBC 一致报道。注意：卫报一处称经济学家估计 10 月通胀为 3.9%，另一处称 10 月通胀为 3.8%，本条采用 3.8%；预期值因调查机构不同而为 8.6 万或 9 万。",
+      "sources": [
+        {
+          "label": "CNBC：11 月就业报告",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "label": "卫报：美国 11 月意外减少 6,000 个工作岗位",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+        },
+        {
+          "label": "BBC：美国 11 月就业意外减少 6,000 人",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+        },
+        {
+          "label": "CNBC：美债收益率在就业意外减少后回落",
+          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：美伊战争/霍尔木兹",
+      "title": "一架美军 F-16 在霍尔木兹海峡附近坠落，飞行员获救；美国官员称疑遭地对空导弹击落，特朗普称「没人确切知道飞机发生了什么」；中央司令部称本周第二次击毁伊朗布雷无人艇；伊朗革命卫队海军称三艘油轮触雷起火；也门胡塞武装连续第三晚袭击利雅得",
+      "facts": [
+        "坠机：据 BBC，一架美军战机在伊朗沿海霍尔木兹海峡附近执行任务时坠落，飞行员获救。《华尔街日报》最先报道；一名美国官员对 CBS 称战机据信被地对空导弹击落。",
+        "特朗普：特朗普对福克斯新闻称：「他们 100% 救回了他……没人确切知道那架 F-16 发生了什么。但他状态很好。」（BBC）",
+        "布雷：美军中央司令部周五称，其部队击毁了一艘试图在海峡布雷的伊朗无人艇，这是本周第二次此类拦截；该艇由伊朗伊斯兰革命卫队从伊朗中部沿海发射（BBC）。",
+        "油轮触雷：半岛电视台直播报道称，伊朗革命卫队海军表示自周四晚以来，已有三艘油轮在霍尔木兹海峡触雷后发生爆炸起火，与之同行的另外两艘船放弃通行，返回海湾。",
+        "胡塞：半岛电视台称，也门胡塞武装连续第三晚袭击沙特首都利雅得，联军称防空系统拦截并摧毁了一枚弹道导弹。",
+        "背景：上一期（12/3）报道伊朗誓言提高美国封锁的代价；经合组织本周警告美伊战争升级可能再推高通胀（CNBC）。"
+      ],
+      "readingA": "若确为导弹击落，这是封锁以来伊朗对美军空中力量的一次直接打击；布雷、油轮触雷与胡塞袭击利雅得同时发生，显示伊朗及其盟友正在兑现「提高代价」，海峡航运与能源价格风险上升。",
+      "readingB": "坠机原因尚未确认，特朗普本人也称不清楚；油轮触雷说法来自伊朗革命卫队，可能带有宣传成分；美军在持续拦截布雷船，胡塞导弹也被拦截，局势仍在美方可控范围内。",
+      "disagree": "分歧在于：坠机是敌方击落还是事故；油轮触雷的规模是否属实；这些事件是否意味着冲突升级。",
+      "synthesis": "可确认的是：一架美军战机在海峡附近坠落、飞行员获救，美军在拦截伊朗布雷行动。击落说法和油轮触雷都尚待独立核实；短期内值得关注的是航运保险、油价以及美方是否报复。",
+      "unknown": "坠机的确切原因与地点；三艘油轮的身份、船旗与伤亡情况；美方是否会对击落作出军事回应；12/11 国会关于对伊军事经费的修正案能否推进。",
+      "confidence": "中低：BBC 报道为滚动突发新闻，击落说法来自 CBS 转述的匿名官员；油轮触雷仅来自半岛直播转述的伊朗革命卫队说法；本窗口内来源有限。",
+      "sources": [
+        {
+          "label": "BBC：美军战机在霍尔木兹海峡坠落，飞行员获救",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+        },
+        {
+          "label": "半岛电视台直播：胡塞连续第三晚袭击利雅得",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：俄罗斯/核设施",
+      "title": "俄罗斯萨罗夫核武研究中心所属工业场地发生爆炸起火，5 名员工死亡；中心称常规弹药生产车间的火药装药「自爆」，与裂变材料无关、无辐射泄漏；德国环境部称监测网未发现放射性释放",
+      "facts": [
+        "事件：事件发生在当地时间周四（12/3）晚，地点是全俄实验物理研究所（VNIIEF，隶属俄罗斯国家原子能公司）位于萨罗夫的一处生产场地（BBC、卫报）。萨罗夫位于下诺夫哥罗德州，是俄罗斯核武器研发中心，被视为苏联原子弹的诞生地，也是一座封闭城市。",
+        "伤亡：俄紧急情况部称 5 名员工死亡，伤者信息仍在核实（卫报）；半岛电视台称俄罗斯国家原子能公司表示另有人员受伤，但未公布人数。",
+        "官方解释：中心称调查委员会认定，一个常规弹药生产设施的「实验装配区」内火药装药自发起爆，该区域已被隔离，火已扑灭；事故发生在「非核生产设施」，裂变材料未受威胁，对人员和环境没有危险（BBC、卫报、半岛电视台）。",
+        "发布时间：半岛电视台引述《生意人报》称，中心直到莫斯科时间周五 9:01 才在 VKontakte 上首次通报「异常情况」，11:07 才承认有人员伤亡。",
+        "辐射：俄紧急情况部称辐射水平正常；德国环境部称德国监测网和距离更近的国际监测站均未显示「任何放射性释放」（卫报）。",
+        "专家：联合国裁军研究所研究员波德维格对半岛电视台称，VNIIEF 「确实会处理各种炸药，这并非完全不寻常」，「弹药」一词有点不寻常；他认为事故不会影响核武器计划，也不应被视为政治信号。",
+        "距离说法不一：BBC 称萨罗夫在莫斯科东南约 370 公里，卫报称约 480 公里（300 英里）。"
+      ],
+      "readingA": "俄核武中心发生致命爆炸，且官方先称「严重后果」、次日才承认死亡，信息发布迟缓、封闭城市无法独立核实，在战时这本身就值得国际社会警惕。",
+      "readingB": "官方解释与外部辐射监测一致：事故发生在非核弹药车间，欧洲监测网未见异常，专家也认为此类单位处理炸药并不罕见，没有证据显示这是核安全事件或遭到袭击。",
+      "disagree": "分歧在于：是否应采信俄方「非核事故」的说法，以及信息披露的延迟是否意味着有更多隐情。",
+      "synthesis": "根据目前可得的外部证据（辐射监测正常），这更像一次常规爆炸物事故，而非核安全事故；但萨罗夫是封闭城市，伤亡与原因只能依赖官方说法。",
+      "unknown": "受伤人数；「实验装配区」生产的具体内容；是否存在外部原因（官方未提及）；是否会有独立调查。",
+      "confidence": "中：BBC、卫报、半岛一致引用俄官方说法，德国监测数据提供了部分独立佐证；事故原因无法独立核实。",
+      "sources": [
+        {
+          "label": "BBC：俄罗斯核中心爆炸 5 人死亡",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+        },
+        {
+          "label": "卫报：俄罗斯核研究中心火灾 5 人死亡",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+        },
+        {
+          "label": "半岛电视台：萨罗夫是什么，为何是俄核武计划核心",
+          "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：科技/芯片制造",
+      "title": "台积电亚利桑那第五座工厂动工，追加 1,000 亿美元，在美总投资达 3,650 亿美元；特朗普出席并称这是「美国史上最大单笔工业投资」，称科技 CEO 是「最伟大的传奇」；苹果、AMD、博通、高通 CEO 到场，黄仁勋缺席",
+      "facts": [
+        "投资：台积电 CEO 魏哲家周五在凤凰城园区第五座工厂动工仪式上宣布追加 1,000 亿美元，在亚利桑那的总投资由 2,650 亿美元增至 3,650 亿美元（卫报、CNBC）。魏称园区预计创造 1.8 万个直接岗位，另带动当地约 2 万个间接岗位（CNBC）。",
+        "特朗普：特朗普称这是「美国史上最大的单笔工业投资」，并说「不如凑个整到 4,000 亿」；他把这些投资归功于关税威胁：「为了避免交关税，你们都说在这里建厂」（卫报）。他称在场科技领袖是「最伟大的传奇……也许是世界上最伟大的远见者」（卫报）。",
+        "产能：魏哲家开玩笑说「我想告诉客户：我没有更多晶圆可以分给你们了」，AMD 的苏姿丰随即称「不向你要更多晶圆我不能下台」；苏称 AMD 已在亚利桑那生产并交付「数百万」颗高端 EPYC 处理器（CNBC）。库克称该厂 2026 年将为苹果生产超过 1 亿颗芯片（CNBC、The Verge）。",
+        "制程：The Verge 称台积电正准备首次在美国生产 3 纳米芯片，第二座工厂量产已提前至 2027 年下半年；CNBC 称其最先进的 2 纳米芯片目前几乎都在台湾生产，去年动工的第三座工厂将改变这一点。",
+        "缺席：黄仁勋未出席，英伟达称其他高管到场，黄在圣克拉拉总部工作（CNBC）；MS NOW 此前报道两人曾考虑共同出席。"
+      ],
+      "readingA": "追加投资和多家 CEO 同台，说明关税与产业政策确实在把先进制造拉回美国，AI 芯片的产能瓶颈也让各大客户需要在美国本土扩产，这对供应链安全有实质意义。",
+      "readingB": "投资规模是多年承诺，执行速度与成本仍有不确定性；最先进的制程仍主要在台湾；在 AI 股大跌、OpenAI 收入存疑的同一天，「产能不够」的乐观叙事与市场的担忧形成反差。",
+      "disagree": "分歧在于：这是关税政策的成功和产业回流的里程碑，还是一场政治宣传，掩盖了美国在最先进制程上仍依赖台湾的现实。",
+      "synthesis": "可确认的是：台积电增加了在美国的投资承诺，3 纳米在美量产时间表提前；但最先进的 2 纳米仍主要在台湾，投资兑现的进度需要多年观察。",
+      "unknown": "追加的 1,000 亿美元具体分配和时间表；第五座工厂的制程与投产时间；关税政策是否会调整。",
+      "confidence": "中高：CNBC、卫报、The Verge、半岛等多源报道。注意：The Verge 称库克为「前苹果 CEO」，CNBC 与卫报称其为苹果 CEO，本条不判断其现任职务。",
+      "sources": [
+        {
+          "label": "CNBC：台积电在亚利桑那追加 1,000 亿美元",
+          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+        },
+        {
+          "label": "卫报：黄仁勋受审次日，特朗普力捧科技 CEO",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos"
+        },
+        {
+          "label": "The Verge：台积电亚利桑那第五座工厂动工",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+        },
+        {
+          "label": "半岛电视台：特朗普出席台积电动工仪式",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：美国政治/司法",
+      "title": "特朗普前国安顾问博尔顿因违规保留机密信息被判入狱 6 个月（检方求刑 5 年，辩方求缓刑）；法官称「不能有两套规则」；检方称疑与伊朗有关的黑客曾入侵其发送机密笔记的 AOL 邮箱；特朗普回应「很好」",
+      "facts": [
+        "判决：马里兰联邦地区法官钟（Theodore Chuang）判处 78 岁的博尔顿 6 个月监禁；他 6 月已认罪（保留国防信息一项罪名），并同意支付 225 万美元罚款（BBC、NPR、卫报）。检方要求判 5 年，辩方要求缓刑（NPR、卫报）。",
+        "案情：博尔顿把含绝密信息的日记式笔记通过非政府账户发给妻子和女儿（BBC）；卫报称他去年被控 18 项罪名，检方称一名疑与伊朗有关的黑客入侵了他用来发送机密材料的 AOL 邮箱；这些材料是为其回忆录收集的，但机密内容未出现在书中。",
+        "法官：法官称博尔顿「绝对应该更清楚」，并称「我们不能有两套规则，一套给华盛顿的高级官员，一套给其他人」；他同时称这是「在总体上光荣的服务中犯下的严重错误」（BBC）。卫报称法官认为其直接为总统工作、敌对外国势力获得了材料，以及存在牟利动机，使此案区别于其他案件。",
+        "博尔顿：他在法庭上称自己「严重犯错」：「我绝不会故意伤害我深爱的国家，但我错了」（卫报）；NPR 称他此前认为起诉带有政治色彩。",
+        "特朗普：特朗普对记者说「很好」，并在 Truth Social 称博尔顿是「十足的卑鄙小人」，「没有好好为国家服务，不这样做就该有这种下场」（NPR、卫报）。"
+      ],
+      "readingA": "法官的判决远低于检方要求，并强调「同一套规则」，说明这是基于事实的司法裁量；机密材料确实被疑似伊朗相关黑客获取，保密违规造成了真实风险，判处实刑有其依据。",
+      "readingB": "博尔顿是特朗普的知名批评者，特朗普曾公开要求「严惩」并在判决后幸灾乐祸；同一时期政府高层的 Signal 泄密事件和特朗普本人的文件案并未受到类似追究，选择性执法的疑虑难以消除。",
+      "disagree": "分歧在于：这是对保密违规的正常问责，还是司法部被用来惩罚总统的政治对手。",
+      "synthesis": "法官给出的刑期介于双方要求之间，并对理由作了公开说明，这在一定程度上削弱了「政治迫害」的说法；但起诉本身发生在特朗普公开施压的背景下，两种解读都有事实支撑。",
+      "unknown": "博尔顿是否上诉、何时入狱服刑；黑客入侵的具体后果；司法部对其他官员类似行为的处理。",
+      "confidence": "高：BBC、NPR、卫报、半岛、CNBC 多源报道，判决内容一致。",
+      "sources": [
+        {
+          "label": "BBC：博尔顿因处理机密材料不当入狱",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+        },
+        {
+          "label": "NPR：博尔顿被判 6 个月",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+        },
+        {
+          "label": "卫报：博尔顿被判入狱 6 个月",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+    },
+    {
+      "n": 2,
+      "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+    },
+    {
+      "n": 3,
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+    },
+    {
+      "n": 4,
+      "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos"
+    },
+    {
+      "n": 5,
+      "title": "Federal charges against anti-ICE protesters in Minnesota dismissed",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed"
+    },
+    {
+      "n": 6,
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say"
+    },
+    {
+      "n": 7,
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish"
+    },
+    {
+      "n": 8,
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+      "n": 9,
+      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas"
+    },
+    {
+      "n": 10,
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia"
+    },
+    {
+      "n": 11,
+      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
+    },
+    {
+      "n": 12,
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+    },
+    {
+      "n": 13,
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
+    },
+    {
+      "n": 14,
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+    },
+    {
+      "n": 15,
+      "title": "Four Texas sheriff’s deputies and 18-year-old wounded by gunfire during hostage standoff",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/texas-hostage-standoff-sheriffs-teen-shot"
+    },
+    {
+      "n": 16,
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+    },
+    {
+      "n": 17,
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "n": 18,
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+      "n": 19,
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    },
+    {
+      "n": 20,
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html"
+    },
+    {
+      "n": 21,
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison"
+    },
+    {
+      "n": 22,
+      "title": "Daughter of Uzbekistan’s president elected governing party leader",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader"
+    },
+    {
+      "n": 23,
+      "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned"
+    },
+    {
+      "n": 24,
+      "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files"
+    },
+    {
+      "n": 25,
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza"
+    },
+    {
+      "n": 26,
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+    },
+    {
+      "n": 27,
+      "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc"
+    },
+    {
+      "n": 28,
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
+    },
+    {
+      "n": 29,
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+    },
+    {
+      "n": 30,
+      "title": "Colombia arrests three linked to bombing attacks on media outlets",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets"
+    },
+    {
+      "n": 31,
+      "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin"
+    },
+    {
+      "n": 32,
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html"
+    },
+    {
+      "n": 33,
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban"
+    },
+    {
+      "n": 34,
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "n": 35,
+      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+    },
+    {
+      "n": 36,
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
+    },
+    {
+      "n": 37,
+      "title": "Federal court allows Kennedy Center's main building to close for renovations",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
+    },
+    {
+      "n": 38,
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o"
+    },
+    {
+      "n": 39,
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+    },
+    {
+      "n": 40,
+      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+    },
+    {
+      "n": 41,
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+    },
+    {
+      "n": 42,
+      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+    },
+    {
+      "n": 43,
+      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal"
+    },
+    {
+      "n": 44,
+      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader"
+    },
+    {
+      "n": 45,
+      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
+    },
+    {
+      "n": 46,
+      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war"
+    },
+    {
+      "n": 47,
+      "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo"
+    },
+    {
+      "n": 48,
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo"
+    },
+    {
+      "n": 49,
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html"
+    },
+    {
+      "n": 50,
+      "title": "Potential government shutdown could derail holiday travel",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
+    },
+    {
+      "n": 51,
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+    },
+    {
+      "n": 52,
+      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+    },
+    {
+      "n": 53,
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o"
+    },
+    {
+      "n": 54,
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html"
+    },
+    {
+      "n": 55,
+      "title": "Chinese Princeton student ordered to be released from ICE detention facility",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
+    },
+    {
+      "n": 56,
+      "title": "Kennedy Center closure and renovation can proceed after judge lifts part of order",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/kennedy-center-closure-renovation"
+    },
+    {
+      "n": 57,
+      "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence"
+    },
+    {
+      "n": 58,
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html"
+    },
+    {
+      "n": 59,
+      "title": "Trump defends Jensen Huang after brutal US Senate hearing – video",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video"
+    },
+    {
+      "n": 60,
+      "title": "US judge says Kennedy Center can close in bump for Trump",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump"
+    },
+    {
+      "n": 61,
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+      "n": 62,
+      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+    },
+    {
+      "n": 63,
+      "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme"
+    },
+    {
+      "n": 64,
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+    },
+    {
+      "n": 65,
+      "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo"
+    },
+    {
+      "n": 66,
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo"
+    },
+    {
+      "n": 67,
+      "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html"
+    },
+    {
+      "n": 68,
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+    },
+    {
+      "n": 69,
+      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+    },
+    {
+      "n": 70,
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
+    },
+    {
+      "n": 71,
+      "title": "How cryptography guards what matters most: Visualization",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html"
+    },
+    {
+      "n": 72,
+      "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html"
+    },
+    {
+      "n": 73,
+      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
+    },
+    {
+      "n": 74,
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo"
+    },
+    {
+      "n": 75,
+      "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+    },
+    {
+      "n": 76,
+      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko"
+    },
+    {
+      "n": 77,
+      "title": "Five killed in fire at Russian nuclear research centre",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+      "n": 78,
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o"
+    },
+    {
+      "n": 79,
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+      "n": 80,
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
+    },
+    {
+      "n": 81,
+      "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+    },
+    {
+      "n": 82,
+      "title": "Jensen Huang’s testimony does not compute",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+    },
+    {
+      "n": 83,
+      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
+    },
+    {
+      "n": 84,
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+    },
+    {
+      "n": 85,
+      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch"
+    },
+    {
+      "n": 86,
+      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+    },
+    {
+      "n": 87,
+      "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo"
+    },
+    {
+      "n": 88,
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo"
+    },
+    {
+      "n": 89,
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+    },
+    {
+      "n": 90,
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+    },
+    {
+      "n": 91,
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do"
+    },
+    {
+      "n": 92,
+      "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia"
+    },
+    {
+      "n": 93,
+      "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    },
+    {
+      "n": 94,
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+    },
+    {
+      "n": 95,
+      "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+    },
+    {
+      "n": 96,
+      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+    },
+    {
+      "n": 97,
+      "title": "Wall Street to launch all-night share trading",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o"
+    },
+    {
+      "n": 98,
+      "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation"
+    },
+    {
+      "n": 99,
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "n": 100,
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+    },
+    {
+      "n": 101,
+      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+    },
+    {
+      "n": 102,
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+    },
+    {
+      "n": 103,
+      "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo"
+    },
+    {
+      "n": 104,
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    },
+    {
+      "n": 105,
+      "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+    },
+    {
+      "n": 106,
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+    },
+    {
+      "n": 107,
+      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd"
+    },
+    {
+      "n": 108,
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo"
+    },
+    {
+      "n": 109,
+      "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
+    },
+    {
+      "n": 110,
+      "title": "Trump seems more than willing to hand control to the Huang gang",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power"
+    },
+    {
+      "n": 111,
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
+    },
+    {
+      "n": 112,
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
+    },
+    {
+      "n": 113,
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo"
+    },
+    {
+      "n": 114,
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+    },
+    {
+      "n": 115,
+      "title": "Number of billionaires hits record high, banking giant says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
+    },
+    {
+      "n": 116,
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+    },
+    {
+      "n": 117,
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
+    },
+    {
+      "n": 118,
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    },
+    {
+      "n": 119,
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "n": 120,
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    }
+  ]
+}
