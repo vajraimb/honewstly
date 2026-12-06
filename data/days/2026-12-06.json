@@ -1,0 +1,926 @@
+{
+  "date": "2026-12-06",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/5 约 08:05，即 UTC 12/5 00:05）至本期（12/6 约 08:10，UTC 12/6 00:10），约 24 小时，覆盖欧美周六（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 146 条标题，索引略去生活、体育、娱乐与消费类。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期接近薄日但不是薄日：周六标题约 146 条（上期约 211 条）。加密、英伟达、霍尔木兹均有实质新内容，另有巴基斯坦矿区袭击、白宫新闻秘书任命、胡德堡处决、MI6 演讲等新话题。需注意：第 1 条弱点的严重程度无独立技术核验；第 3 条油轮起火数量与定性仅来自伊朗革命卫队，F-16 友军误击说法来自匿名消息源；第 4 条伤亡数字各方差距大。本窗口之后关注：12/9 美联储议息与 11 月 CPI、英伟达 10-Q（预计下周三前）、12/10 黄仁勋众院情报委员会听证与诺贝尔和平奖颁奖、12/11 政府拨款期限、12/17 拉特尼克听证、艾森科特组阁期限（12/6）、霍尔木兹与多哈斡旋。",
+  "vsYesterday": "续报：加密线——OpenAI 与 Anthropic 认领 NSA 所指发现并提前迁移、比特币跌破 4.1 万美元；英伟达线——众院公布黄仁勋闭门证词记录；美伊线——伊朗称五艘油轮起火、UKMTO 报告四起事件、F-16 友军误击说法、古特雷斯提出交换框架、卡塔尔损失。新话题：巴基斯坦雷科迪克矿区袭击；沃尔兹任白宫新闻秘书；胡德堡枪手被处决；MI6 局长多哈演讲。本窗口未见美国非农/美联储、台积电、萨罗夫、特斯拉—SpaceX、挪威诺贝尔委员会的实质新进展；博尔顿仅有卫报人物稿。其他列入索引：真主党宣布发起「捍卫生存」的政治运动、中国高速隧道货车起火 26 死、以色列 12/6 组阁期限、曼吉奥内请求 25 年刑期、特朗普赦免比莉·哈乐黛等、英国伦敦游行要求 AI 监管、YouTube 停止向「全 AI」歌曲支付订阅分成、希腊税务网站遭网络攻击、英吉利海峡偷渡死亡事件、冈比亚大选投票结束等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：科技/AI与网络安全",
+      "title": "OpenAI 与 Anthropic 发表联合声明，承认自己就是美国国安局（NSA）12/2 警告中所指的「前沿 SI 公司」：测试未发布模型时各自发现部分互联网密码学存在数学层面弱点，称「不构成对公众的直接威胁」，并把自身后量子迁移提前到 2027 年上半年；比特币周六一度跌破 4.1 万美元，较一个月前腰斩",
+      "facts": [
+        "联合声明（周六）：OpenAI 与 Anthropic 称，近几个月测试未发布模型时，两家研究人员「各自发现了保护互联网的部分密码学的弱点」；弱点「存在于底层数学，一直都存在」，不影响 NIST 后量子标准，「对公众不构成直接威胁」（TechCrunch、The Verge、BBC、卫报）。The Verge 称两家承认自己就是 NSA 12 月 2 日公告中所说的「前沿 SI 公司」，并已第一时间向美国政府披露。",
+        "应对措施：两家称已限制研究结果的访问、加强最强模型周边的安全、不公开方法与确切发现时间线，并收紧商用模型的防护；把自身系统向后量子密码迁移「从几年后提前到 2027 年上半年，关键系统更早完成」（卫报、The Verge、BBC）。声明还引用图灵奖得主戈德瓦塞尔的话称，放慢正当研究并不能阻止对手作出类似发现（TechCrunch）。",
+        "此前背景：NSA 周三称前沿模型的发现对密码系统构成「重大威胁」，但同时称没有「直接而广泛的威胁」；随后多家科技公司联合表态支持加速后量子迁移（BBC 称 8 家；TechCrunch 列出的名单含 Meta 共 9 家，数字表述不一）。Cloudflare CEO 普林斯曾在 X 上称应假设「任何使用 RSA 或椭圆曲线密码的东西」都可能受影响，并在一条已删除的帖子中回应 RSA-2048 是否被破解时说「还有比这更糟的」（TechCrunch）。",
+        "市场：据 CNBC 引 Coin Metrics，比特币周六早些时候一度跌至 40,906.74 美元，为 2024 年 1 月以来最低，较 11 月 4 日下跌约 50%，随后回升至约 42,887 美元。渣打银行周五将 2027 年比特币预测从 20 万美元减半至 10 万美元；Strategy 股价一个月跌约 50%（CNBC）。",
+        "各方反应：英国首相府称英国防御「属世界最强之列」、「没有迫在眉睫的风险」；首相伯纳姆称应「担忧」AI 发展速度但不必「惊慌」（BBC）。社会学家图费克奇称这是基于「也许的也许的也许的平方」的「假恐慌」，但仍认为行业需要问责、标准、监测与责任制度（TechCrunch）。The Verge 指出，NSA 提醒恶意行为者可能已在「先收集、后解密」。"
+      ],
+      "readingA": "两家头部实验室主动认领发现、与政府协调披露、并把自身迁移提前到明年上半年，说明风险是真实的：现有公钥体系的数学弱点被 AI 加速找到，「先收集后解密」意味着今天的加密流量已有风险。市场对比特币等难以快速升级的去中心化系统的重新定价，是对治理迟缓的理性反应。",
+      "readingB": "声明反复强调「不是直接威胁」「不影响后量子标准」，NSA 也说没有广泛直接威胁；细节完全不公开，外界无法评估严重程度。比特币腰斩还叠加了 AI 抛售、加息预期等因素，把一切归因于「AI 破解加密」可能是过度反应，正如图费克奇所说的连环「也许」。",
+      "disagree": "分歧在于：弱点究竟有多实用（是理论削弱还是可行攻击），以及公众在无法得知方法的情况下应信任多少「不是直接威胁」的保证；对比特币而言，是基本面风险还是恐慌性抛售。",
+      "synthesis": "可确认的是：风险来源已由两家实验室公开认领，官方与企业口径一致指向「加速迁移、无需恐慌」，但都没有披露可供独立核验的技术细节。对普通用户，实际可做的仍是保持设备更新；对需要长期保密的数据和难以升级的系统（如比特币网络），迁移时间表才是关键。",
+      "unknown": "具体是哪些算法、削弱到何种程度；其他国家的实验室是否已有类似发现；比特币社区能否及多快就后量子升级达成共识；监管层是否会对前沿模型的密码学能力设限。",
+      "confidence": "中：联合声明内容经 TechCrunch、The Verge、BBC、卫报一致转述；比特币价格来自 CNBC 引 Coin Metrics；弱点的严重程度无任何独立技术核验。",
+      "sources": [
+        {
+          "label": "TechCrunch：OpenAI 与 Anthropic 称新发现的密码学弱点「不是直接威胁」",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "label": "The Verge：OpenAI 与 Anthropic 发现互联网密码学「弱点」",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "label": "BBC：OpenAI 与 Anthropic 称其发现促成美国加密警告",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+        },
+        {
+          "label": "卫报：Anthropic 与 OpenAI 加快部署 AI 防护",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+        },
+        {
+          "label": "CNBC：比特币跌破 4.1 万美元，一个月腰斩",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：科技/AI与中美",
+      "title": "众院公布黄仁勋闭门证词记录：他说「我不记得」138 次、「我不知道」122 次；两委员会主席指其「故意视而不见」并敦促年底前通过出口管制立法；黄称从未认为 Alice Huang 是情报人员、也未获政府防御性简报；投资者对 10-Q 延迟愈发不安",
+      "facts": [
+        "证词记录：众院外委会与「中共问题特设委员会」周五晚公布黄仁勋周二近 12 小时闭门问询的记录（BBC、CNBC 称 253 页，卫报称近 300 页）。委员会统计他说「我不记得」138 次、「我不知道」122 次（卫报、TechCrunch、CNBC）。",
+        "主要内容：黄称不记得去年 10 月议员就 Megaspeed 「规避」出口管制提出的关切是否告知过他，也说不清英伟达何时、为何把 Megaspeed 列入「禁售」名单，称「没人问过我」（CNBC）；被问到所持安全许可级别时答「不确定」「不记得」（TechCrunch）。他承认部分英伟达芯片被走私到中国，但归咎于客户（BBC）。",
+        "关于 Alice Huang：黄承认婚外情，并承认当时可能持有政府安全许可；但称「我从未认为她是中国情报资产或间谍，美国政府没有人给过我防御性简报」（TechCrunch）。他称未收到白宫关于证词的任何指示，但其律师莱维随后说收到过白宫法律顾问办公室的一封「指导」邮件（TechCrunch）。",
+        "国会表态：主席马斯特与穆勒纳尔称黄「对自己在国家安全中的角色故意视而不见」，「没人能质疑他的才华，但他需要理解中国间谍活动的真实威胁」，并敦促国会年底前通过出口管制立法（卫报、BBC）。黄将于下周出席众院情报委员会听证。",
+        "其他：CNBC 称其审阅的文件显示，英伟达 AI 芯片曾被用于训练一颗伊朗所有的中国卫星的 AI，该卫星曾瞄准中东美军基地（仅 CNBC 报道）。特朗普周五称黄「犯了错误，已经道歉」，希望他「回去工作」（卫报）。CNBC 采访的投资人称 10-Q 未按时提交是「最令人担忧的部分」，有人推测公司担心财报与证词不一致；CNBC 另称开源 AI 社区担心黄失势会波及开放权重模型。"
+      ],
+      "readingA": "数百次「不记得」与他作为 CEO 对重大客户、出口合规与自身许可的了解程度明显不符，连同 10-Q 延迟和内控缺陷，加深了「管理层对合规风险视而不见」的印象；两党都已表态，明年民主党接管国会后调查只会升级。",
+      "readingB": "闭门问询中律师建议的谨慎措辞很常见，「不记得」不等于说谎；黄确有明确回答（未获防御性简报、未受白宫指示），公司已把 Megaspeed 列入禁售；卫星训练等指控目前仅单一来源。将个人丑闻上升为国安定论，可能伤害美国最重要的 AI 企业与开源生态。",
+      "disagree": "分歧在于黄的回答是法律上的审慎还是逃避，以及英伟达的问题属于个人治理失误还是系统性出口合规漏洞。",
+      "synthesis": "确定的是：两党委员会公开记录并给出了强烈评价，立法压力在年底前上升；真正的检验在于即将提交的 10-Q 披露、12/10 情报委员会听证，以及董事会调查结论。",
+      "unknown": "10-Q 会否包含重述或新的出口合规风险；卫星训练指控能否被其他来源证实；白宫「指导」邮件的内容；出口管制立法能否在年底前通过。",
+      "confidence": "中高：统计数字与引语来自委员会公开材料，多家媒体一致；页数表述有出入；卫星相关说法仅 CNBC 单一来源。",
+      "sources": [
+        {
+          "label": "CNBC：证词记录显示黄仁勋不记得 Megaspeed 关键细节",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+        },
+        {
+          "label": "卫报：众院公布黄仁勋证词记录",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+        },
+        {
+          "label": "BBC：黄仁勋闭门证词中超过 250 次说不记得或不知道",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
+        },
+        {
+          "label": "TechCrunch：Jensen Huang does not recall",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "label": "CNBC：10-Q 延迟加剧投资者焦虑",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+        },
+        {
+          "label": "CNBC：开源 AI 开发者为黄仁勋遭遇担忧",
+          "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：中东/伊朗战争",
+      "title": "伊朗革命卫队称霍尔木兹海峡东部五艘「违规」油轮爆炸起火，英国海事贸易行动办公室（UKMTO）报告阿联酋富查伊拉、迪巴外海周五至周六四起事件；F-16 坠落更多报道指向「友军误击」；古特雷斯在多哈论坛称以承认伊朗本土浓缩权换取重开海峡可解冲突，阿拉格齐称对美「完全缺乏信任」",
+      "facts": [
+        "油轮事件：伊朗官方通讯社 IRNA 播发的革命卫队海军声明称，五艘关闭追踪系统、进行「非法原油运输」和过驳的「违规油轮」周六在海峡东部「遭遇爆炸并起火」，并再次警告船东（半岛电视台）。声明发出前，UKMTO 报告周五至周六四起事件：一艘油轮周六 04:56 GMT 在富查伊拉以东 18 海里被不明弹体击中起火，火已扑灭、船员安全；另有富查伊拉外 10 海里（3 名船员送医）、迪巴以东 15 海里、富查伊拉以东 9 海里（数名船员受伤）的事件（半岛电视台）。",
+        "F-16：上期报道称匿名官员说是地对空导弹击中；本期卫报直接称是「友军误击」，半岛电视台称援引五角大楼消息源的报道「显示」为友军误击，但官方尚未确定原因。半岛电视台引国会研究处数据称，战争以来约 82 架美军飞机「据报损失或受损」（含本次），五角大楼发言人帕内尔称其中「大部分信息」不准确但未具体说明。",
+        "多哈论坛：即将卸任的联合国秘书长古特雷斯称，若伊朗重开海峡、美国接受伊朗可在国内浓缩铀，冲突可以解决（卫报）；美方一直坚持伊朗须停止浓缩。伊朗外长阿拉格齐称协议「触手可及」但与美国「完全缺乏信任」，被问及伊朗袭击海湾能源设施时称「有些火箭可能失控了」（卫报）；他对半岛电视台称伊朗军队随时准备回应。卡塔尔外交部发言人安萨里称海湾国家「正处于冲突中心」（半岛电视台）。",
+        "卡塔尔损失：卡塔尔能源大臣卡比对 CNBC 称霍尔木兹中断造成「数以十亿计」美元损失，「真希望能把 2026 年从记忆中抹去」；北方气田南、西扩建因设备无法经海峡运入而延误，3 月被袭的两条 LNG 生产线预计 2029 年中至年底恢复；目前仅「非常节制地」经海峡出货。"
+      ],
+      "readingA": "油轮接连起火、美军飞机损失累计、海湾国家公开诉苦，说明海峡局势仍在恶化；伊朗以「执法」名义打击油轮，等于对航运实行事实上的管控，外交「触手可及」的说法缺乏实质支撑。",
+      "readingB": "古特雷斯给出了明确的交换框架（重开海峡换浓缩权），卡塔尔与巴基斯坦仍在斡旋，阿拉格齐也称谈判是唯一出路；F-16 若属误击，就不是伊朗防空能力升级的证据，局势未必像上期报道那样升级。",
+      "disagree": "分歧在于：伊朗袭击油轮是谈判前施压还是长期封锁策略；美国能否接受任何形式的本土浓缩；F-16 事件的定性对升级判断的影响。",
+      "synthesis": "海上袭击与外交信号同时增多：海峡航运风险继续上升，而潜在交易框架（浓缩权换通航）首次由联合国秘书长公开提出。在美方立场变化之前，突破的可能性有限。",
+      "unknown": "五艘油轮的身份、船旗与伤亡（伊方说法未获独立核实）；F-16 坠落官方结论；美国对古特雷斯方案的回应；美方是否会对油轮袭击作出军事回应。",
+      "confidence": "中：UKMTO 事件报告较可靠；油轮起火数量与「违规」定性仅来自伊朗革命卫队；友军误击说法来自匿名消息源，官方未定论。",
+      "sources": [
+        {
+          "label": "半岛电视台：伊朗称五艘油轮在霍尔木兹海峡起火",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+        },
+        {
+          "label": "卫报：古特雷斯称若美接受伊朗核权利，伊朗或重开海峡",
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+        },
+        {
+          "label": "半岛电视台：F-16 坠落后，伊朗战争中多少美机受影响",
+          "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war"
+        },
+        {
+          "label": "CNBC：卡塔尔能源大臣称霍尔木兹中断损失数十亿美元",
+          "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：南亚/安全",
+      "title": "巴基斯坦俾路支省雷科迪克铜金矿项目遭武装分子袭击并劫持人质：外交部称 8 人遇难（1 名澳大利亚人、2 名南非人、5 名巴基斯坦人），7 名袭击者被击毙；俾路支解放阵线认领，巴方指责印度支持，印度称「毫无根据」；巴里克暂停矿区全部运营",
+      "facts": [
+        "伤亡：巴基斯坦外交部称，一名澳大利亚人、两名南非人和五名巴基斯坦人（含一名安全部队人员）遇难（BBC、卫报）；BBC 称另有 14 人受伤，营救中超过 1,000 名员工被疏散。政府称 7 名袭击者在营救行动中被击毙、行动已结束（卫报）。较早时省首席部长布格蒂称 5 人死亡、950 人获救、约两打人仍被扣押（NPR）——数字随事态更新。",
+        "认领与指责：俾路支解放阵线（BLF）声称负责，称劫持 46 人质（BBC）。巴方称袭击者属「Fitna al-Hindustan」，指其为印度代理人；印度否认并称指控「毫无根据」（BBC、NPR）。",
+        "企业：与巴基斯坦政府共同持有项目的巴里克矿业称 4 名员工和 4 名承包商遇难，已暂停雷科迪克全部运营（BBC）。澳外长黄英贤称巴方已确认其他受影响的澳大利亚人安全（BBC、卫报）。",
+        "人质视频：武装分子周六发布的视频中，矿区安全主管、澳大利亚人哈德森称 56 名员工死亡、46 人被扣押（卫报）；该说法在胁迫下发布，与官方数字差距很大，未获证实。"
+      ],
+      "readingA": "这是对巴基斯坦最重要的外资矿业项目之一的直接打击，外籍人员遇难将抬高俾路支省投资风险；分离主义武装能突破大型矿区防护，说明安全形势仍未受控。",
+      "readingB": "巴方营救迅速、疏散上千人并击毙全部袭击者，官方伤亡远低于武装分子宣传；把事件放大可能正中宣传目的。巴印互相指责也提醒外界，归因应以证据为准。",
+      "disagree": "分歧在于伤亡规模（官方 8 人对人质视频 56 人）、袭击背后是否有外国支持，以及项目能否较快复工。",
+      "synthesis": "可确认至少 8 人遇难、项目停产、BLF 认领；伤亡全貌与印度涉入说法均需独立核实。项目复工时间将成为衡量俾路支安全与外资信心的指标。",
+      "unknown": "最终死亡与失踪人数；是否仍有人质下落不明；巴方指责印度的证据；巴里克复工时间表。",
+      "confidence": "中：官方伤亡数字由巴外交部、巴里克、澳方一致印证；BLF 与人质视频数字不可核实；归因各执一词。",
+      "sources": [
+        {
+          "label": "BBC：巴基斯坦矿区遭袭，三名外国人在内 8 人遇难",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+        },
+        {
+          "label": "卫报：一名澳大利亚人质在巴基斯坦矿区袭击中遇难",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+        },
+        {
+          "label": "NPR：巴官员称俾路支矿区营地遭袭 5 死，多人被扣押",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：美国政治",
+      "title": "特朗普任命驻联合国大使迈克·沃尔兹为白宫新闻秘书，1 月 1 日上任；沃尔兹曾因「Signal 群聊门」卸任国家安全顾问；该职位自 8 月莱维特离任后基本空缺",
+      "facts": [
+        "任命：特朗普周五晚在 Truth Social 宣布，驻联合国大使沃尔兹将出任白宫新闻秘书，1 月 1 日上任（CNBC、NPR）。沃尔兹在 X 上称「荣幸继续服务」，并称年底前在联合国还有工作，包括选举新任秘书长（NPR）。",
+        "背景：沃尔兹 52 岁，前绿色贝雷帽、三届佛州众议员、福克斯评论员；2025 年任国家安全顾问四个月后，因误将《大西洋月刊》主编拉入讨论空袭也门的 Signal 群聊而于 2025 年 5 月改任驻联合国大使（CNBC、半岛电视台、NPR）。任大使期间主导削减联合国机构的改革，10 月与古巴外长在联合国当场争吵（CNBC、半岛电视台）。",
+        "职位空缺：莱维特 8 月离任；保守派评论员扎卡里亚 10 月上任五天后离职；特朗普 11 月曾向 UFC 总裁达纳·怀特提出邀请，后据报称是玩笑（CNBC）。NPR 称此举意在中期选举惨败后重整政府信息传达；以沃尔兹的资历出任新闻秘书并不寻常。"
+      ],
+      "readingA": "由前国安顾问、资深大使出任新闻秘书，带来外交与安全领域的专业度和电视表达能力，有助于在伊朗战争、英伟达事件等议题密集期稳定白宫对外口径。",
+      "readingB": "沃尔兹曾因群聊泄密事件被调离，让其担任最需谨慎措辞的公开职位令人担忧；连续人选失败显示白宫在中期选举后的沟通问题是结构性的，换人未必能解决。",
+      "disagree": "分歧在于沃尔兹的经历是资产还是包袱，以及白宫的沟通困境源于人选还是政策本身。",
+      "synthesis": "确定的是：职位空缺数月后有了资历最深的人选，1 月起由他发声；其效果取决于他在战争与丑闻议题上的表现，以及驻联合国大使职位由谁接任。",
+      "unknown": "驻联合国大使继任人选；新闻秘书是否同时保留外交职能；是否需要辞去大使前完成秘书长选举工作。",
+      "confidence": "高：任命与上任日期来自特朗普公开帖文，多家媒体一致报道。",
+      "sources": [
+        {
+          "label": "CNBC：特朗普任命沃尔兹为白宫新闻秘书",
+          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+        },
+        {
+          "label": "NPR：关于新白宫新闻秘书沃尔兹你需要知道的",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+        },
+        {
+          "label": "半岛电视台：沃尔兹是谁",
+          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：美国/司法与军队",
+      "title": "美军周六在胡德堡以行刑队处决 2009 年枪杀 13 人的前军医尼达尔·哈桑，为数十年来首次军方处决；特朗普称是「正义之举」，此前直播行刑的计划因批评取消",
+      "facts": [
+        "处决：陆军称，56 岁的哈桑于当地时间周六 13:17（19:17 GMT）被宣布死亡；行刑队共 14 名自愿士兵（4 人实弹、9 人空包弹、1 名指挥官，含一名女性）（BBC）。他因 2009 年袭击下胸部以下瘫痪，被安置在行刑椅上，宣读罪状后戴上头套（BBC、卫报）。55 名受害者及家属和两名记者见证（BBC、卫报）。",
+        "历史：BBC 称这是 1961 年以来美军首次处决；卫报称是 1965 年以来首次处决军事法庭判处死刑的军人、1945 年以来首次军方行刑队枪决——两家年份表述不同。处决前律师上诉要求暂缓，本周几乎打到最高法院未果（BBC）。",
+        "表态：特朗普称这是「正义之举」；代理陆军部长特尔称士兵「专业而有纪律」（BBC）。政府年初曾表示将直播行刑，后因广泛批评由特朗普取消（BBC）；卫报称国防部长赫格塞思一直力推此次行刑，并发表评论文章批评其为「残酷的奇观」。基地附近有反死刑抗议者（BBC）。"
+      ],
+      "readingA": "哈桑的罪行有确凿定罪、经过多年司法程序，受害者家属等待已久；执行死刑是军事司法体系兑现判决，正如特朗普所说是「正义之举」。",
+      "readingB": "以行刑队方式、并一度计划直播，带有强烈的政治表演意味；军方恢复处决标志着死刑政策的重大转向，批评者认为这会把军队卷入政治化的惩罚叙事。",
+      "disagree": "分歧不在罪行本身，而在于处决方式与时机是否被用作政治信号，以及军方处决先例的长远影响。",
+      "synthesis": "这是一项有完整司法依据、但方式高度引人注目的处决；它会成为军方死刑重启的先例，其后续影响取决于是否还有其他军事死刑案被推进。",
+      "unknown": "军方是否还有其他待执行的死刑案及时间表；此次执行方式是否会引发新的法律挑战。",
+      "confidence": "高：陆军官方声明、多名媒体见证者与 BBC、卫报、CNBC 报道一致；仅「上次军方处决」年份两家表述不同。",
+      "sources": [
+        {
+          "label": "BBC：美军以行刑队处决胡德堡枪手",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+        },
+        {
+          "label": "卫报：美国处决胡德堡枪手",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+        },
+        {
+          "label": "CNBC：前陆军少校哈桑在胡德堡被行刑队处决",
+          "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：欧洲安全/AI",
+      "title": "英国军情六处（MI6）局长梅特雷韦利在多哈论坛罕见公开演讲：指俄罗斯在欧洲实施破坏、暗杀与网络攻击，称英国不寻求「战略性击败」俄罗斯；警告 AI 存在「潜在灾难性风险」，呼吁与美国科技公司及中国共同约束；拉夫罗夫坚称英法通话记录属实",
+      "facts": [
+        "俄罗斯：梅特雷韦利在事先未公布的演讲中指责俄罗斯在欧洲实施破坏、暗杀和网络攻击以阻吓对乌支持，但强调英国既不寻求也不计划「战略性击败俄罗斯」（BBC、卫报）。她称俄军战场伤亡达 160 万、死亡超 60 万，每月死伤最多 5 万，今年仅夺取乌克兰 0.3% 领土；称俄方「大规模秘密干预」未能左右摩尔多瓦、亚美尼亚、塞尔维亚选举（BBC）。",
+        "AI：她警告 AI 存在「潜在灾难性风险」，战争正延伸至太空和地下，「前线越来越逼近本土」；呼吁西方政府与美国科技公司及中国合作约束 AI 的指数式发展，并称这将是英国明年担任 G20 主席国时提案的核心；还呼吁在发布潜在有害模型前投入更多安全测试（卫报、BBC）。",
+        "「假通话」：她称本周俄媒散布的伯纳姆—马克龙通话是「彻头彻尾的假」故事（俄方称两国密谋夺取加里宁格勒）。俄外长拉夫罗夫周六反驳：「你指望他们说什么？」并称通话「非常准确地呈现了他们的真实政策」（卫报）。"
+      ],
+      "readingA": "英国情报首长选择在海湾公开点名俄罗斯的混合战争并披露伤亡估计，是一次有意的威慑与动员；同时把 AI 风险提升到国家安全层面，与本周密码学事件呼应。",
+      "readingB": "情报机构的伤亡数字和指控无法独立核实，也是信息战的一部分；俄方否认「混合战争」，并坚持通话记录为真。强调「不寻求击败俄罗斯」也显示伦敦希望降低升级风险。",
+      "disagree": "分歧在于俄罗斯行为的定性与证据，以及「假通话」事件的真伪；在 AI 问题上，与中国合作约束 AI 的提议是否现实。",
+      "synthesis": "演讲传递了两条清晰信号：对俄强硬但不求全面对抗，以及把 AI 安全列为英国 G20 议程重点。具体数字和指控需以更多公开证据衡量。",
+      "unknown": "伤亡估计的依据；英国 G20 AI 提案的具体内容；「假通话」是否会有进一步技术鉴定或外交后果。",
+      "confidence": "中高：演讲内容由 BBC、卫报现场报道一致；所涉数据为情报机构单方面说法。",
+      "sources": [
+        {
+          "label": "BBC：MI6 局长指责俄罗斯破坏、暗杀与网络攻击",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo"
+        },
+        {
+          "label": "卫报：MI6 局长警告 AI 的「灾难性风险」",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo"
+    },
+    {
+      "n": 2,
+      "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest"
+    },
+    {
+      "n": 3,
+      "title": "British businessman released after 18 years’ imprisonment in Dubai",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
+    },
+    {
+      "n": 4,
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+    },
+    {
+      "n": 5,
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+    },
+    {
+      "n": 6,
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    },
+    {
+      "n": 7,
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms"
+    },
+    {
+      "n": 8,
+      "title": "How Google Maps is failing Palestinians",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians"
+    },
+    {
+      "n": 9,
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march"
+    },
+    {
+      "n": 10,
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war"
+    },
+    {
+      "n": 11,
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11"
+    },
+    {
+      "n": 12,
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+    },
+    {
+      "n": 13,
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+    },
+    {
+      "n": 14,
+      "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary"
+    },
+    {
+      "n": 15,
+      "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law"
+    },
+    {
+      "n": 16,
+      "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air"
+    },
+    {
+      "n": 17,
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+    },
+    {
+      "n": 18,
+      "title": "One Australian hostage killed by militants in Pakistan mine attack",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+    },
+    {
+      "n": 19,
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+    },
+    {
+      "n": 20,
+      "title": "Iran’s national identity in the face of the US-Israeli War",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war"
+    },
+    {
+      "n": 21,
+      "title": "US executes Fort Hood shooter by military firing squad",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+    },
+    {
+      "n": 22,
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+    },
+    {
+      "n": 23,
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o"
+    },
+    {
+      "n": 24,
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood"
+    },
+    {
+      "n": 25,
+      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms"
+    },
+    {
+      "n": 26,
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament"
+    },
+    {
+      "n": 27,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "n": 28,
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko"
+    },
+    {
+      "n": 29,
+      "title": "Is Iran’s influence weakening in Iraq?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq"
+    },
+    {
+      "n": 30,
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement"
+    },
+    {
+      "n": 31,
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "n": 32,
+      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+    },
+    {
+      "n": 33,
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2"
+    },
+    {
+      "n": 34,
+      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence"
+    },
+    {
+      "n": 35,
+      "title": "Doha Forum 2026: Can global trust be rebuilt?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt"
+    },
+    {
+      "n": 36,
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth"
+    },
+    {
+      "n": 37,
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
+    },
+    {
+      "n": 38,
+      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+    },
+    {
+      "n": 39,
+      "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine"
+    },
+    {
+      "n": 40,
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+    },
+    {
+      "n": 41,
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+    },
+    {
+      "n": 42,
+      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat"
+    },
+    {
+      "n": 43,
+      "title": "Massive fire engulfs two warehouses in St Louis",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis"
+    },
+    {
+      "n": 44,
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+    },
+    {
+      "n": 45,
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb"
+    },
+    {
+      "n": 46,
+      "title": "Two men die in Channel crossing after girl's death",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo"
+    },
+    {
+      "n": 47,
+      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak"
+    },
+    {
+      "n": 48,
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o"
+    },
+    {
+      "n": 49,
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "n": 50,
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
+    },
+    {
+      "n": 51,
+      "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
+    },
+    {
+      "n": 52,
+      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups"
+    },
+    {
+      "n": 53,
+      "title": "New York City chef dies after being beaten by youths in subway station",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack"
+    },
+    {
+      "n": 54,
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+    },
+    {
+      "n": 55,
+      "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+    },
+    {
+      "n": 56,
+      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding"
+    },
+    {
+      "n": 57,
+      "title": "Trump renames California forest after film star John Wayne",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo"
+    },
+    {
+      "n": 58,
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+    },
+    {
+      "n": 59,
+      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas"
+    },
+    {
+      "n": 60,
+      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel"
+    },
+    {
+      "n": 61,
+      "title": "Jensen Huang does not recall",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "n": 62,
+      "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots"
+    },
+    {
+      "n": 63,
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+    },
+    {
+      "n": 64,
+      "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house"
+    },
+    {
+      "n": 65,
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+    },
+    {
+      "n": 66,
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o"
+    },
+    {
+      "n": 67,
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+    },
+    {
+      "n": 68,
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+    },
+    {
+      "n": 69,
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+    },
+    {
+      "n": 70,
+      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast"
+    },
+    {
+      "n": 71,
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "n": 72,
+      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece"
+    },
+    {
+      "n": 73,
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+    },
+    {
+      "n": 74,
+      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+    },
+    {
+      "n": 75,
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+    },
+    {
+      "n": 76,
+      "title": "After the Burnham bounce, is this week the government's first wobble?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o"
+    },
+    {
+      "n": 77,
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+    },
+    {
+      "n": 78,
+      "title": "Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/john-bolton-trump-adviser-prison"
+    },
+    {
+      "n": 79,
+      "title": "Careful what you say about ICE – they’re monitoring mean tweets | Arwa Mahdawi",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ice-monitoring-social-media"
+    },
+    {
+      "n": 80,
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+    },
+    {
+      "n": 81,
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo"
+    },
+    {
+      "n": 82,
+      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
+    },
+    {
+      "n": 83,
+      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets"
+    },
+    {
+      "n": 84,
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+    },
+    {
+      "n": 85,
+      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need"
+    },
+    {
+      "n": 86,
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+    },
+    {
+      "n": 87,
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+    },
+    {
+      "n": 88,
+      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says"
+    },
+    {
+      "n": 89,
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    },
+    {
+      "n": 90,
+      "title": "Trump signs order renaming California forest and peak after John Wayne – video",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/05/trump-signs-order-renaming-california-forest-and-peak-after-john-wayne-video"
+    },
+    {
+      "n": 91,
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+    },
+    {
+      "n": 92,
+      "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience"
+    },
+    {
+      "n": 93,
+      "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences"
+    },
+    {
+      "n": 94,
+      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa"
+    },
+    {
+      "n": 95,
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po"
+    },
+    {
+      "n": 96,
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo"
+    },
+    {
+      "n": 97,
+      "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+    },
+    {
+      "n": 98,
+      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster"
+    },
+    {
+      "n": 99,
+      "title": "Meet the face behind a viral AI chatbot",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o"
+    },
+    {
+      "n": 100,
+      "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot"
+    },
+    {
+      "n": 101,
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+    },
+    {
+      "n": 102,
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+    },
+    {
+      "n": 103,
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+    },
+    {
+      "n": 104,
+      "title": "At least two Australians among miners taken hostage in Pakistan",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+    },
+    {
+      "n": 105,
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+    },
+    {
+      "n": 106,
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
+    },
+    {
+      "n": 107,
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+    },
+    {
+      "n": 108,
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+    },
+    {
+      "n": 109,
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo"
+    },
+    {
+      "n": 110,
+      "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+    },
+    {
+      "n": 111,
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "n": 112,
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "n": 113,
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    }
+  ]
+}
