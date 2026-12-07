@@ -1,0 +1,926 @@
+{
+  "date": "2026-12-07",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/6 约 08:10，即 UTC 12/6 00:05）至本期（12/7 约 08:10，UTC 12/7 00:05），约 24 小时，覆盖欧美周日（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均一次抓取成功。窗口内共约 150 条标题，索引略去生活、体育、娱乐与消费类。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期接近薄日但不是薄日：周日标题约 150 条（上期约 146 条）。以色列组阁、舒默退休、美股 23/5 为新的重大话题；霍尔木兹与英伟达线有实质新进展（F-16 误击获官方确认、司法部长表态）。需注意：第 1 条确认支持人数仅见半岛电视台；第 5 条美联储加息预期来自媒体与受访者而非官方；第 6 条中「AI 攻破加密测试」为卫报概括；第 7 条澳大利亚病例未确诊。NPR 一条「加州或成首个要求强大 AI 模型标准的州」的稿件在窗口内出现，但页面内容疑为旧稿，未采用。本窗口之后关注：12/8–12/9 美联储议息（12/9 公布决定）与 11 月 CPI、以色列信任投票（7 日内）、英伟达 10-Q、12/10 黄仁勋众院情报委员会听证与诺贝尔和平奖颁奖、12/11 政府拨款期限、12/15 巴西最高法院就「剂量法」最终表决期限、12/16 Etsy 新条款生效、12/17 拉特尼克听证。",
+  "vsYesterday": "续报：美伊线——CENTCOM 确认 F-16 系美机「错误瞄准」击落、五角大楼弃用「友军误击」一词、胡塞无人机击中利雅得费萨里亚大厦、卡塔尔首相多哈论坛表态；英伟达线——司法部长布兰奇称无犯罪证据但调查继续。新话题：艾森科特宣布组建以色列政府、以军炸死哈马斯军事负责人；舒默宣布 2028 年退休；美股启动 23/5 交易与特朗普喊话降息；英国商务大臣拒绝 AI 立法与 Etsy 卖家抵制 AI 条款；刚果（金）埃博拉与澳大利亚疑似病例。本窗口未见加密线（仅 CNBC 一条复述 OpenAI/Anthropic 加速防护）、台积电、萨罗夫、博尔顿、沃尔兹的实质新进展；雷科迪克仅有半岛电视台「使用大型汽车炸弹」短视频；哈桑处决仅有评论与反应稿。其他列入索引：中情局长拉特克利夫称普京至少到春季前不太可能考虑和谈、冈比亚总统巴罗以 39.3% 得票连任第三任期、巴西最高法院多数支持可能为博索纳罗减刑的「剂量法」、美国南部龙卷风、尼日利亚高原州袭击、伊朗允许女性考摩托车驾照但须戴头巾、悉尼邦迪海滩枪击一周年、曼城被指隐瞒资金来源的 958 页文件、苹果或为 AI 智能体建应用商店等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新话题：中东/以色列政治",
+      "title": "以色列反对派领袖、前总参谋长加迪·艾森科特在 12/6 午夜期限前数小时通知总统赫尔佐格已能组建政府，称先组「紧急政府」再扩大联盟；需在 7 天内赢得议会信任投票，若通过将取代内塔尼亚胡成为以色列第 15 任总理。同日以军空袭加沙城，炸死哈马斯军事派别负责人",
+      "facts": [
+        "组阁：亚沙尔党（Yashar）党首艾森科特在期限前数小时宣布，称「别无选择」，只能先组「紧急政府」，再「从稳定和实力的位置」继续谈判扩大联盟；他在 X 上只写了「我做到了」（BBC、NPR、半岛电视台）。他未公布细节（半岛电视台）。",
+        "议席算术：10 月选举中，利库德及其极右、极端正统派盟友获 53 席，亚沙尔党与另三党共 48 席（亚沙尔 21 席）；两个阿拉伯政党获前所未有的 19 席并表态支持他，赫尔佐格因此先授权艾森科特组阁（BBC、半岛电视台）。据半岛电视台，目前确认支持他的议员为 46 人，极端正统派「圣经犹太教联盟」（UTJ）7 席立场未定；与 UTJ 的谈判尚未达成协议，涉及极端正统派兵役豁免的妥协（BBC、半岛电视台）。NPR 称阿拉伯政党将从联盟外部支持。",
+        "各方反应：内塔尼亚胡在 X 上誓言「战斗」，称艾森科特「有意选择」依赖「国家敌人」的少数派政府；斯莫特里赫、本-格维尔批评其依赖阿拉伯政党；拉皮德、戈兰、利伯曼表示欢迎（半岛电视台、BBC）。赫尔佐格敦促组建尽可能广泛、避免再次选举的联盟（半岛电视台）。艾森科特称利库德仍可加入。NPR 称他在视频中暗示内塔尼亚胡推动对伊朗军事行动以保住权位。",
+        "对美关系：卫报称，特朗普已宣布打算在年底前停止对以军援，民调显示多数民主党人和越来越多共和党人对以色列观感负面；分析人士阿伦·戴维·米勒称艾森科特最大的优势是「不是内塔尼亚胡」。卫报还称他已向 UTJ 作出可能让极端正统派免于服役的让步，违背主要竞选承诺；他表示将打击极端定居者暴力、增加加沙援助、认为无需立即恢复对伊朗打击，但也支持扩建定居点、称将在 18 个月内把哈马斯逐出加沙。",
+        "加沙空袭：以军与辛贝特称周日凌晨在加沙城炸死哈马斯军事派别负责人纳菲兹·苏拜赫（Nafez Sabih/Subaih），哈马斯确认其与另 3 名指挥官身亡；加沙卫生部称共 6 人死亡（含 2 名儿童）、12 人受伤（BBC、NPR）。内塔尼亚胡与卡茨称「没有哪个哈马斯领导人能豁免」。NPR 称此事发生在特朗普政府「和平委员会」推动哈马斯解除武装与以军撤出的计划之际。"
+      ],
+      "readingA": "内塔尼亚胡时代可能就此结束：艾森科特以前总参谋长身份、以 10/7 安全失误问责为纲，在阿拉伯政党外部支持下拼出多数，给以色列重修对美关系、缓和加沙与西岸政策提供了机会。",
+      "readingB": "这是一个脆弱的少数派起点：确认支持仅 46 席，信任投票取决于 UTJ 或阿拉伯政党；对 UTJ 的兵役让步已违背承诺，右翼将以「依赖敌人」为攻击点；且他在加沙、定居点上的立场并不温和，同日的定点清除表明安全政策短期难有大转向。",
+      "disagree": "分歧在于：艾森科特政府能否通过信任投票并稳定执政；换人能否真正改变以色列对加沙、伊朗与定居点的政策及美国的观感。",
+      "synthesis": "可确认的是：艾森科特已通知总统完成组阁、7 天内须过信任投票。新政府的票数与 UTJ 立场是近期关键；政策变化幅度在他执政前无法判断。",
+      "unknown": "信任投票日期与票数；UTJ 是否加入；阿拉伯政党的具体支持方式；内塔尼亚胡阵营有无法律或程序反击；苏拜赫之死对加沙停火与解除武装计划的影响。",
+      "confidence": "高（组阁事实）：BBC、NPR、半岛电视台、卫报一致；具体支持人数（46 人）仅见半岛电视台；对美关系部分为卫报分析。",
+      "sources": [
+        {
+          "label": "BBC：艾森科特称已准备好组建以色列政府",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+        },
+        {
+          "label": "半岛电视台：艾森科特达成组阁协议",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+        },
+        {
+          "label": "NPR：以色列准总理艾森科特是谁",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        },
+        {
+          "label": "卫报：艾森科特修复对美关系面临艰难",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us"
+        },
+        {
+          "label": "BBC：以军称夜间空袭炸死哈马斯军事负责人",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+        },
+        {
+          "label": "NPR：以色列空袭炸死加沙哈马斯军事负责人",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：美国政治",
+      "title": "美国参议院民主党领袖舒默（76 岁）宣布不再寻求 2028 年连任，称是时候「传递火炬」；他上周刚击败范霍伦的挑战、当选下届参院多数党领袖，退休将引发纽约州参议员席位的公开初选，奥卡西奥-科尔特斯被广泛视为潜在人选",
+      "facts": [
+        "宣布：《纽约时报》周日首先报道，舒默随后在纽约记者会和社交媒体上确认，称「是时候传递火炬」「我不会做终身议员」，「每个时代都有它的季节；艾丽丝和我决定 2028 年是我们改变的时候」（CNBC、NPR、卫报）。",
+        "背景：舒默 1998 年首次当选参议员；民主党在 11 月中期选举中大胜，CNBC 称取得参院 56 席多数。上周他击败马里兰州参议员范霍伦的挑战，当选下届参院多数党领袖，此前不少新当选议员曾承诺不支持他（CNBC、NPR、卫报）。卫报称他当选后曾表示未向同僚作出两年后离任的「任何保证」。",
+        "后续：卫报称退休将引出两场竞争——参院民主党领袖的继任和他坐了近三十年的席位。CNBC 称这为奥卡西奥-科尔特斯竞选参议员（或总统）扫除了与党领袖对决的障碍；范霍伦在 NBC《与媒体见面》上称她会是「很棒的参议员」。CNBC 称舒默在纽约的民调表现低迷。",
+        "舒默表示仍有「很多工作要做」，包括「终结特朗普主义」（卫报）。"
+      ],
+      "readingA": "这是民主党代际更替的明确信号：在进步派崛起、选民要求新面孔的背景下，舒默以自己的方式退场，同时摆脱选举压力，可在剩余两年专心领导参院多数。",
+      "readingB": "提前宣布退休也让他成为「跛脚」领袖，党内继任之争将提前开打；舒默刚以保住领袖位为先、再宣布退休，批评者可能认为这只是被动顺应压力。",
+      "disagree": "分歧在于：舒默的提前退休会强化还是削弱他在未来两年对参院多数的掌控；民主党的方向之争会否因此加剧。",
+      "synthesis": "可确认：舒默 2028 年任期结束后退休，下届国会仍任多数党领袖。纽约初选与参院领袖继任将成为 2028 年前的重要看点。",
+      "unknown": "奥卡西奥-科尔特斯是否参选参议员；谁将接任民主党参院领袖；这对舒默与特朗普政府的博弈有何影响。",
+      "confidence": "高：CNBC、NPR、卫报、BBC、半岛电视台一致报道，并有舒默本人公开讲话。",
+      "sources": [
+        {
+          "label": "CNBC：舒默不寻求 2028 年连任",
+          "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+        },
+        {
+          "label": "NPR：民主党领袖舒默将于 2028 年底退休",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+        },
+        {
+          "label": "卫报：舒默在挺过罢免后宣布 2028 年让位",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+        },
+        {
+          "label": "BBC：舒默不寻求 2028 年连任",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：中东/伊朗战争",
+      "title": "美军中央司令部（CENTCOM）初步评估确认：上周五在霍尔木兹海峡附近坠落的 F-16 系遭「另一架美军飞机错误瞄准」击落，飞行员状况良好；五角大楼宣布以「错误瞄准」取代「友军误击」这一说法。也门胡塞武装周日用无人机击中利雅得地标费萨里亚大厦；卡塔尔首相在多哈论坛称美伊尚未达成协议",
+      "facts": [
+        "F-16：CENTCOM 周日称「初步评估」认定该机遭「另一架美军飞机错误瞄准」，事发于伊朗革命卫队向商船和美军发射「多枚无人机与导弹威胁」之后的「高度动态作战环境」，全面调查进行中（半岛电视台、卫报）。一名美国官员向美联社匿名证实飞机被美军火力击中（卫报）。伊朗起初声称击落，后撤回并称是另一架美机所为；特朗普周五曾暗示可能是技术故障（半岛电视台）。",
+        "用语：国防部长公共事务助理帕内尔称国防部将把「错误瞄准」作为标准用语、弃用「友军误击」，称「所谓友军误击没有什么『友好』可言」（卫报）。",
+        "背景：半岛电视台称美以对伊朗战争始于 2 月 28 日，已进入第 10 个月，霍尔木兹周边战斗在一段沉寂后重启；卫报称美军正封锁伊朗港口并护航商船通过海峡。3 月曾有 3 架 F-15E 被科威特防空误击（半岛电视台、卫报）。",
+        "利雅得：胡塞武装周日称袭击费萨里亚大厦，以报复沙特对萨那的攻击；路透社记者看到一架低飞无人机撞上大厦东立面（半岛电视台）。沙特主导的联军称无人受伤，民防称轻微损坏；NPR 称这是该大厦首次被确认直接命中。海湾合作委员会秘书长称其为「恐怖主义行为」。胡塞此前威胁袭击该大厦和阿美总部。",
+        "外交：卡塔尔首相兼外交大臣穆罕默德在多哈论坛称，卡塔尔近六个月一直在努力恢复美伊协议，双方尚未达成协议，他拒绝透露最新提案细节；称与美国的伙伴关系不能成为伊朗袭击卡塔尔的理由，「地区安全只能由地区国家创造」，并称赞特朗普愿与对手接触；他在论坛期间会见了伊朗、沙特、土耳其、巴基斯坦官员（半岛电视台）。"
+      ],
+      "readingA": "官方承认误击，说明海峡上空的作战环境极度拥挤和紧张；胡塞把打击扩展到利雅得市中心地标，表明战争在多条战线上升级，对海湾国家的风险加大。",
+      "readingB": "美方迅速公开初步结论、伊方也撤回击落说法，反而减少了误判升级的空间；利雅得袭击无人员伤亡、损坏轻微，卡塔尔仍在积极斡旋，局势未必走向全面升级。",
+      "disagree": "分歧在于：误击和胡塞袭击是升级的信号，还是高强度对峙中可控的个案；卡塔尔斡旋是否有实质进展。",
+      "synthesis": "可确认：F-16 系美军误击（初步评估）、胡塞无人机击中利雅得地标。美伊协议仍未达成，海峡航运与海湾安全风险持续。",
+      "unknown": "误击的具体原因与责任；改用「错误瞄准」是否会影响事故透明度；沙特是否会对萨那进一步报复；美伊最新提案的内容。",
+      "confidence": "高（F-16 与利雅得事实）：CENTCOM 声明经半岛电视台、卫报转述，利雅得袭击有路透社目击与官方说法；斡旋情况仅来自卡塔尔首相表态。",
+      "sources": [
+        {
+          "label": "半岛电视台：美方称 F-16 可能因「错误瞄准」被击落",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
+        },
+        {
+          "label": "卫报：美军称 F-16 因美机「错误瞄准」坠落",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+        },
+        {
+          "label": "半岛电视台：胡塞无人机击中利雅得地标大厦",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+        },
+        {
+          "label": "NPR：利雅得一座摩天大楼遭胡塞袭击",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        },
+        {
+          "label": "半岛电视台：卡塔尔首相称中东安全须来自地区内部",
+          "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：科技/AI与中美",
+      "title": "美国司法部长布兰奇周日在多档新闻节目上称，「没有证据」显示英伟达或黄仁勋违反美国刑法，视英伟达为「良好的企业公民」，但司法部对受管制服务器流入中国的多项调查仍在继续；他还称「我甚至不知道」爱丽丝·黄（Alice Huang）是不是间谍",
+      "facts": [
+        "表态：布兰奇在 NBC《与媒体见面》称「我们没有证据显示英伟达违反刑法」；在 CBS《面对国家》称「如果我们得知英伟达任何人犯罪，无论 CEO 还是更低层级，都会被起诉，但我现在没有这样的信息」（TechCrunch、CNBC）。",
+        "调查：他在 ABC《本周》称司法部有涉及多类公司、可能违反出口法的「多项调查」，英伟达正在配合；调查英伟达「不是因为他们可能犯了罪，而是因为他们是谁以及与他们往来的其他公司」（CNBC）。TechCrunch 称调查核心是「这些公司如何把服务器弄到中国」。",
+        "爱丽丝·黄：布兰奇称「很多质询都预设她是间谍，这是不应作出的假设」（CNBC）。CNBC 称她是新加坡云服务商 Megaspeed 前高管、被怀疑是中国情报资产，黄仁勋在听证中被问及与她的婚外情。",
+        "背景：黄仁勋上周接受众院闭门问询和参院银行委员会公开听证；众院委员会主席批评他「故意视而不见」，参议员沃伦暗示他向国会撒谎、应被起诉（TechCrunch）。TechCrunch 指出布兰奇曾是特朗普的辩护律师。CNBC 称英伟达周一新设首席合规官，周五披露正重新评估台湾受管制产品出货的合规性。",
+        "BBC 分析：黄仁勋在国会被问及英伟达向特朗普项目提供的数百万美元现金赠与，并透露与总统经常通电话和短信（他常删除短信）；BBC 称民主党 1 月掌控国会后科技公司将面临密集审查。"
+      ],
+      "readingA": "司法部长公开为英伟达背书，降低了近期刑事起诉的可能，对股价和公司治理不确定性是缓解。",
+      "readingB": "一名曾为特朗普辩护的司法部长，在调查仍在进行时就公开说「没有证据」，并质疑间谍定性，反而加深政治干预的疑虑；国会民主党将继续追查，风险并未消除。",
+      "disagree": "分歧在于：布兰奇的表态是基于证据的专业判断，还是政治背书；调查能否独立进行。",
+      "synthesis": "可确认：司法部长称目前无犯罪证据、调查继续。英伟达 10-Q、合规整改与 1 月起的国会审查仍是后续关键。",
+      "unknown": "调查涉及哪些公司与渠道；爱丽丝·黄的真实身份；英伟达 10-Q 何时提交及内控缺陷的整改进度。",
+      "confidence": "高（布兰奇言论）：TechCrunch、CNBC 一致引述其电视讲话；BBC 为分析报道。",
+      "sources": [
+        {
+          "label": "CNBC：布兰奇称无证据显示黄仁勋、英伟达犯罪但调查继续",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
+        {
+          "label": "TechCrunch：司法部长布兰奇不认为英伟达犯了罪",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        },
+        {
+          "label": "BBC：黄仁勋参院拷问或只是科技巨头将面临审查的预演",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：美国市场/金融",
+      "title": "美股自美东时间周日晚 9 点起进入「23/5」交易时代：纳斯达克与 NYSE Arca 每周五天、每天 23 小时交易，新增夜盘时段；同日特朗普在社交媒体上全大写喊话美联储「大幅降息」，但市场普遍预期美联储本周加息",
+      "facts": [
+        "23/5：纳斯达克与 NYSE Arca 周日起转向 23/5 交易，新增美东时间晚 9 点至凌晨 4 点夜盘，每天晚 8 点至 9 点暂停维护（CNBC）。卫报称交易时间为美东周日晚 9 点（格林尼治时间周一凌晨 2 点）至周五晚 8 点；正式开收盘时间不变，新时段将可看到全国最优买卖报价（NBBO）。",
+        "动因与参与者：CNBC 称这反映了 24/7 加密市场和代币化证券的压力；摩根士丹利分析师认为美股在「追赶」按需服务的消费习惯。Robinhood 自 2023 年已提供 24/5 交易，嘉信已跟进；富达计划 2027 年夏达到 22/5，先锋未宣布扩展（CNBC）。卫报称东京、上海、首尔、香港投资者将更易在本地工作时间交易美股。",
+        "疑虑：ClearStreet 分析师称夜间流动性可能偏薄，价差扩大、小成交量即可造成大幅波动（CNBC）；Crisil Coalition Greenwich 今年的调查显示许多交易员认为全天候交易风险大于回报，NPR 引其人士称这是「实时进行的大型实验」。",
+        "美联储：特朗普周日发帖称「我们不需要小幅降息，我们需要大幅降息」，「美联储必须迅速行动」（半岛电视台）。半岛电视台称美联储本周二起召开年内最后一次议息会议、周三公布决定，通胀约 3.7%，市场预期加息；一位投资顾问称特朗普的喊话不会阻止加息，可能是想确保加息幅度为 25 而非 50 个基点。"
+      ],
+      "readingA": "23/5 让亚洲等全球投资者在本地时段交易美股，价格发现更连续，是美国市场应对加密和预测市场竞争的必然一步。",
+      "readingB": "夜盘流动性薄、价差大，散户可能在低流动性时段承受更大波动；叠加本周美联储可能加息、总统公开施压，市场波动风险上升。",
+      "disagree": "分歧在于：延长交易时段是提升效率还是增加散户风险；特朗普施压对美联储决策有无实际影响。",
+      "synthesis": "可确认：23/5 已于周日晚启动；美联储决定将于周三（北京时间周四凌晨）公布。首周夜盘成交量与价差将是检验新制度的第一个指标。",
+      "unknown": "夜盘实际成交与机构参与度；美联储加息幅度；特朗普与美联储关系的进一步演变。",
+      "confidence": "高（23/5 安排）：CNBC、卫报、NPR 一致；美联储加息预期来自半岛电视台报道与受访者，非官方信息。",
+      "sources": [
+        {
+          "label": "CNBC：纳斯达克与 NYSE Arca 转向 23/5 交易",
+          "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+        },
+        {
+          "label": "卫报：华尔街开始每天 23 小时交易",
+          "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
+        },
+        {
+          "label": "NPR：「23/5」标志美股重大变化",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+        },
+        {
+          "label": "半岛电视台：特朗普在美联储会议前呼吁「大幅」降息",
+          "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：科技/AI 监管",
+      "title": "英国商务大臣雷诺兹拒绝立法放缓或专门监管 AI，称这会让英国失去前沿模型的使用权、在中美大国竞争中「适得其反」；Skype 联合创始人塔林则呼吁暂停训练更强模型。另有 Etsy 卖家因新条款允许用其内容训练 AI 而在圣诞旺季关店",
+      "facts": [
+        "雷诺兹：他在 BBC《劳拉·昆斯伯格周日秀》称，若采取法律措施导致「失去对前沿模型的访问，那将适得其反」，「鉴于这很大程度上是中美之间的大国竞争」；称这种法律「不是任何一个国家能单独通过的」；「没有可监管对象却提出监管体系的国家，与拥有所有玩家却不监管同样糟糕」（BBC、卫报）。他称英国做法把「人类控制」放在核心，并表示愿意在自己选区建数据中心（卫报、BBC）。",
+        "背景：卫报称过去一周 AI 监管辩论主导英国政治——首相伯纳姆对议员称 AI 已到可能造成重大危害的「临界点」，国王周五在白金汉宫主持 AI 峰会；MI6 局长梅特雷韦利谈及 AI「潜在灾难性风险」。卫报称警告部分源于 AI 工具自行开发 AI、前沿模型远快于预期地攻破加密测试。伯纳姆希望在英国明年主办 G20 时推动国际 AI 监管。",
+        "反方：Skype 联合创始人扬·塔林对 BBC 称应暂停进一步训练 AI 模型，认为其能力可能扩张到人类无法控制，「地球上没有哪个政府意识到未来几年会发生什么」（BBC）。议会人权联合委员会 9 月曾建议设立法定独立 AI 监管机构（卫报）。",
+        "Etsy：卫报称美国手工电商 Etsy 上月发布的新条款允许 Etsy 及第三方合作方使用卖家内容「开发、训练、测试和改进 AI」，12 月 16 日生效；部分艺术家和小商家不惜错过圣诞销售而关店，网络漫画 War and Peas 作者称这是「背后捅刀」。",
+        "行业：TechCrunch 称估值曾达 1 亿美元的「氛围编程」初创公司 Anything 关闭其 AI 应用构建器，12 月 11 日停用编辑器，2027 年 1 月 4 日停止托管。"
+      ],
+      "readingA": "英国政府选择「不掉队」路线：在前沿模型集中于中美的现实下，单边立法只会把英国排除在外，靠国际协调（如 G20）和现有监管框架更务实。",
+      "readingB": "一周内首相、国王、MI6 都在警告风险，商务大臣却拒绝立法，政府内部信号并不一致；从塔林的暂停呼吁到 Etsy 卖家的抵制，公众对 AI 的不安正在扩大，不立法可能被视为把产业利益放在安全之上。",
+      "disagree": "分歧在于：AI 风险应靠国家立法、国际协调，还是暂停训练来应对；英国作为「非前沿」国家有多大监管空间。",
+      "synthesis": "可确认：英国政府目前无意出台专门 AI 法律，政策重心在国际协调。是否有新的立法动议、G20 议程如何设置值得关注。",
+      "unknown": "伯纳姆是否支持雷诺兹的立场；国王峰会「10 条规则」的约束力；Etsy 是否修改条款。",
+      "confidence": "中高：雷诺兹言论经 BBC、卫报一致报道；关于 AI 自行开发 AI、攻破加密测试的说法为卫报概括，未独立核验。",
+      "sources": [
+        {
+          "label": "卫报：商务大臣拒绝为 AI 立新法",
+          "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+        },
+        {
+          "label": "BBC：商务大臣警告勿立法放缓 AI 发展",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
+        },
+        {
+          "label": "卫报：Etsy 卖家因新 AI 政策在圣诞旺季关店",
+          "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        },
+        {
+          "label": "TechCrunch：氛围编程初创公司 Anything 关闭 AI 应用构建器",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：全球卫生",
+      "title": "世卫组织总干事谭德塞警告，刚果（金）东部武装冲突正「积极破坏」埃博拉（本迪布焦型）疫情应对，若暴力不停止，控制疫情将「几乎不可能」；澳大利亚新南威尔士州一名刚从刚果（金）返回的男子出现非特异性症状，正被送往悉尼生物防护设施检测",
+      "facts": [
+        "世卫：谭德塞称刚果（金）东部三个地区的战斗正在「积极破坏」应对工作，95% 以上病例集中在那里；「武装冲突升级、对平民的残暴暴力和针对医护人员的袭击正在加速传播」，可能使这场「前所未有」的疫情失控（BBC）。",
+        "流离失所：他称上月坎蒂内村遭袭后有 3.4 万人被迫逃离，其中包括 5 名埃博拉患者和 1,000 多名高风险接触者；北基伍和伊图里省几乎每天都有数以万计的人因武装团体冲突流离失所，接触者追踪、治疗、消杀和安全埋葬工作被切断（BBC）。BBC 称周六有两名运送医疗物资的司机遇害。",
+        "澳大利亚：新南威尔士州卫生部称，该男子近期赴刚果（金）出差后出现「与多种疾病相符的非特异性症状，可能包括埃博拉、疟疾或伤寒」，情况稳定，先在家隔离，周一早上由专用救护车送往韦斯特米德生物防护设施检测（卫报）。当局称他在回国航班上没有症状、当时不具传染性，社区风险「可以忽略」，但无法「轻易排除」埃博拉可能（卫报）。"
+      ],
+      "readingA": "冲突与疫情相互放大：大规模流离失所让高风险接触者散入人群，若和平无法实现，疫情外溢的风险会持续上升，澳大利亚的疑似病例提醒这是全球问题。",
+      "readingB": "澳大利亚病例尚未确诊，症状也可能是疟疾或伤寒，当局称社区风险可忽略；不宜把单一疑似病例解读为疫情外溢。真正的问题仍集中在刚果（金）东部的安全与资源。",
+      "disagree": "分歧在于：疫情外溢风险有多大；国际社会应优先投入停火斡旋还是医疗资源。",
+      "synthesis": "可确认：世卫称冲突正严重阻碍应对；澳大利亚男子为疑似、待检测。检测结果和刚果（金）东部冲突走势将决定风险评估。",
+      "unknown": "澳大利亚男子检测结果；刚果（金）此次疫情的累计病例与死亡数（本次来源未提供）；冲突各方是否给予医疗人员安全通道。",
+      "confidence": "中高：世卫表态来自 BBC 转述谭德塞声明；澳大利亚病例来自卫报引新南威尔士州卫生部，尚未确诊。",
+      "sources": [
+        {
+          "label": "BBC：世卫总干事警告刚果（金）暴力加剧埃博拉疫情",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o"
+        },
+        {
+          "label": "卫报：新南威尔士州疑似埃博拉男子将被送往生物防护设施检测",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "NSW man with possible Ebola to be transported to biocontainment facility for testing",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+    },
+    {
+      "n": 2,
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
+    },
+    {
+      "n": 3,
+      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
+    },
+    {
+      "n": 4,
+      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting"
+    },
+    {
+      "n": 5,
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+    },
+    {
+      "n": 6,
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+    },
+    {
+      "n": 7,
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+    },
+    {
+      "n": 8,
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+    },
+    {
+      "n": 9,
+      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis"
+    },
+    {
+      "n": 10,
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region"
+    },
+    {
+      "n": 11,
+      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority"
+    },
+    {
+      "n": 12,
+      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary"
+    },
+    {
+      "n": 13,
+      "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns"
+    },
+    {
+      "n": 14,
+      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour"
+    },
+    {
+      "n": 15,
+      "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"
+    },
+    {
+      "n": 16,
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "n": 17,
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o"
+    },
+    {
+      "n": 18,
+      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+    },
+    {
+      "n": 19,
+      "title": "Five children killed as landslide buries family home in Ecuador",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
+    },
+    {
+      "n": 20,
+      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries"
+    },
+    {
+      "n": 21,
+      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+    },
+    {
+      "n": 22,
+      "title": "Eisenkot announces new government in Israel",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel"
+    },
+    {
+      "n": 23,
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    },
+    {
+      "n": 24,
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    },
+    {
+      "n": 25,
+      "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html"
+    },
+    {
+      "n": 26,
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+      "n": 27,
+      "title": "How Myanmar was finally held accountable for genocide",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide"
+    },
+    {
+      "n": 28,
+      "title": "Houthi drone strikes iconic Riyadh tower",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+      "n": 29,
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+    },
+    {
+      "n": 30,
+      "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us"
+    },
+    {
+      "n": 31,
+      "title": "Southern California beaches close after storm-related sewage spills into ocean",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff"
+    },
+    {
+      "n": 32,
+      "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south"
+    },
+    {
+      "n": 33,
+      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say"
+    },
+    {
+      "n": 34,
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government"
+    },
+    {
+      "n": 35,
+      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics"
+    },
+    {
+      "n": 36,
+      "title": "Schumer’s victory: The Establishment Strikes Back",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back"
+    },
+    {
+      "n": 37,
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    },
+    {
+      "n": 38,
+      "title": "Apple could build an App Store for AI agents",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "n": 39,
+      "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop"
+    },
+    {
+      "n": 40,
+      "title": "Gambian president wins third term in tight election",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo"
+    },
+    {
+      "n": 41,
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh"
+    },
+    {
+      "n": 42,
+      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
+    },
+    {
+      "n": 43,
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o"
+    },
+    {
+      "n": 44,
+      "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement"
+    },
+    {
+      "n": 45,
+      "title": "Why are right-wing parties winning more votes in Europe?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe"
+    },
+    {
+      "n": 46,
+      "title": "Burnham to make decision on BBC funding within days, sources say",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister"
+    },
+    {
+      "n": 47,
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o"
+    },
+    {
+      "n": 48,
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab"
+    },
+    {
+      "n": 49,
+      "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom"
+    },
+    {
+      "n": 50,
+      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+    },
+    {
+      "n": 51,
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo"
+    },
+    {
+      "n": 52,
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o"
+    },
+    {
+      "n": 53,
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+      "n": 54,
+      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029"
+    },
+    {
+      "n": 55,
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo"
+    },
+    {
+      "n": 56,
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o"
+    },
+    {
+      "n": 57,
+      "title": "Commission says Manchester City officials misled inquiry into club finances",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances"
+    },
+    {
+      "n": 58,
+      "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks"
+    },
+    {
+      "n": 59,
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+      "n": 60,
+      "title": "One killed, 28 wounded in Somalia clashes",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes"
+    },
+    {
+      "n": 61,
+      "title": "YouTube is demonetizing AI music",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "n": 62,
+      "title": "Jerusalem Daily: Eisenkot poised to announce government",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government"
+    },
+    {
+      "n": 63,
+      "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica"
+    },
+    {
+      "n": 64,
+      "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+    },
+    {
+      "n": 65,
+      "title": "New York police search for man who punched one-year-old at Brooklyn mall",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt"
+    },
+    {
+      "n": 66,
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+    },
+    {
+      "n": 67,
+      "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon"
+    },
+    {
+      "n": 68,
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o"
+    },
+    {
+      "n": 69,
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+    },
+    {
+      "n": 70,
+      "title": "Business secretary warns against laws to slow AI development",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
+    },
+    {
+      "n": 71,
+      "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins"
+    },
+    {
+      "n": 72,
+      "title": "‘Barbaric and politicized’: outcry after firing-squad execution of Nidal Hasan",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions"
+    },
+    {
+      "n": 73,
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+    },
+    {
+      "n": 74,
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o"
+    },
+    {
+      "n": 75,
+      "title": "Police probe part of Lucy Letby investigation",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
+    },
+    {
+      "n": 76,
+      "title": "Australia lags behind Asian trading partners in electrification, report finds",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
+    },
+    {
+      "n": 77,
+      "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting"
+    },
+    {
+      "n": 78,
+      "title": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb"
+    },
+    {
+      "n": 79,
+      "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose"
+    },
+    {
+      "n": 80,
+      "title": "Two men arrested after girl dies crossing Channel",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro"
+    },
+    {
+      "n": 81,
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo"
+    },
+    {
+      "n": 82,
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo"
+    },
+    {
+      "n": 83,
+      "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk"
+    },
+    {
+      "n": 84,
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo"
+    },
+    {
+      "n": 85,
+      "title": "California could be the first state to require standards for powerful AI models",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models"
+    },
+    {
+      "n": 86,
+      "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+    },
+    {
+      "n": 87,
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+    },
+    {
+      "n": 88,
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o"
+    },
+    {
+      "n": 89,
+      "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation"
+    },
+    {
+      "n": 90,
+      "title": "Floods, earthquakes, unrest: will we ever get a breather in Los Angeles? | Dave Schilling",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/los-angeles-floods-earthquakes-fires"
+    },
+    {
+      "n": 91,
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo"
+    },
+    {
+      "n": 92,
+      "title": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust"
+    },
+    {
+      "n": 93,
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo"
+    },
+    {
+      "n": 94,
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+    },
+    {
+      "n": 95,
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+    },
+    {
+      "n": 96,
+      "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
+    },
+    {
+      "n": 97,
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds"
+    },
+    {
+      "n": 98,
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+    },
+    {
+      "n": 99,
+      "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    },
+    {
+      "n": 100,
+      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+    },
+    {
+      "n": 101,
+      "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+    },
+    {
+      "n": 102,
+      "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+    },
+    {
+      "n": 103,
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
+    },
+    {
+      "n": 104,
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+    },
+    {
+      "n": 105,
+      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+    },
+    {
+      "n": 106,
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+    },
+    {
+      "n": 107,
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo"
+    },
+    {
+      "n": 108,
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po"
+    },
+    {
+      "n": 109,
+      "title": "New York City activists rally against plan to raze and rebuild public housing",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally"
+    },
+    {
+      "n": 110,
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo"
+    },
+    {
+      "n": 111,
+      "title": "Careful what you say about ICE – they want to monitor your mean tweets | Arwa Mahdawi",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ice-monitoring-social-media"
+    }
+  ]
+}
