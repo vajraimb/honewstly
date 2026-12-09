@@ -1,0 +1,1310 @@
+{
+  "date": "2026-12-09",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/8 约 08:05，即 UTC 12/8 00:05）至本期（12/9 约 08:06，UTC 12/9 00:06），约 24 小时，覆盖欧美周二（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均抓取成功（CNBC 首次返回 403，加浏览器标识后成功）。窗口内去重后共 214 条标题，其中 4 条已在此前简报索引中出现；索引略去体育、娱乐、生活与消费类 30 条，余 180 条。正文均为直接抓取的原文（NPR 的 AfD 报道抓取超时，未引用）。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：窗口内去重标题 214 条。德国 AfD 在萨克森-安哈尔特州首次执政、美国司法部起诉 Megaspeed 相关人员、微软呼吁 AI 安全立法、参院未阻止美沙核技术协议、肯尼亚法院裁定美肯卫生协议违宪为新的重大话题；停摆/乌克兰、以色列组阁线有实质新进展。需注意：第 1 条克诺布洛赫年龄卫报称 94 岁、BBC 称 95 岁；第 2 条 Megaspeed 被英伟达列入禁售名单的时间，CNBC 称司法部和商务部 11 月说是 2025 年 6 月，而蒂特作证称 2025 年 10 月；第 6、7 条各仅有一家来源（卫报、BBC）。本窗口之后关注：12/9 美联储议息决定与 11 月 CPI、12/9 内塔尼亚胡在议会外的抗议、12/10 黄仁勋众院情报委员会听证与诺贝尔和平奖颁奖、12/11 政府拨款期限、以色列信任投票（12/14 前）、美沙核协议国会审查（12 月中旬）、12/17 商务部长卢特尼克参院银行委员会听证。",
+  "vsYesterday": "新话题：德国选择党（AfD）候选人西格蒙德当选萨克森-安哈尔特州州长，二战以来极右翼首次执掌德国一个州政府（上期仅列入索引「可能首次执政」）；参议院未能推进阻止美沙核技术共享协议的决议；肯尼亚高等法院裁定 25 亿美元美肯卫生协议违宪。续报：英伟达/Megaspeed 线——司法部公布替代起诉书，指控三名男子合谋转移含英伟达 GPU 的服务器至中国，指其中一名中国籍高管代表 Megaspeed 行事，超微电脑承认是涉案的「美国制造商」；停摆/乌克兰线——泽连斯基敦促美国留在欧洲，路透社看到赫格塞思备忘录草案要求暂停所有支持乌克兰的活动，众院准备推进延长至 3 月 19 日的临时拨款，民主党称与白宫就伊朗战争修正案「非常接近」；以色列线——艾森科特与极端正统派 UTJ 拟定联合执政协议草案，内塔尼亚胡呼吁周三抗议；AI 安全线——微软呼吁国会 2027 年 7 月前立法，Anthropic 禁止 Claude 用于破解加密的研究。列入索引：奥卡西奥-科尔特斯宣布 2028 年竞选参议院接替舒默；《纽约时报》起诉马斯克的 SpaceXSI 侵犯版权；OpenAI 声称推翻光滑四维庞加莱猜想（尚未经独立验证）；五角大楼确认伊朗战争期间 14 名美国海军水兵自杀；白宫通讯联络主任 Steven Cheung 将离职；法国政府因预算条款面临不信任投票；中俄在北京会谈中承诺加强安全合作；世卫组织警告刚果（金）埃博拉疫情将恶化等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新话题：欧洲政治/德国",
+      "title": "德国东部萨克森-安哈尔特州议会周二选出德国选择党（AfD）候选人乌尔里希·西格蒙德（Ulrich Siegmund）为州长，BBC 称他在第二轮获得 44 票、其中包括党外 5 名议员的支持，为二战以来极右翼首次执掌德国一个州政府；总理默茨称之为德国的「深刻转折点」，AfD 称战后主流政党拒绝与其合作的「防火墙」已经倒下",
+      "facts": [
+        "投票结果：州议会共 83 席，AfD 在 9 月州选举中赢得 39 席（得票近 44%），距绝对多数差 3 席。西格蒙德第一轮差一票，第二轮以 44 票当选并宣誓就职；基民盟（CDU）候选人塔玛拉·齐尚第一轮 26 票、第二轮 25 票，左翼党伊娃·冯·安格恩第一轮 10 票、第二轮 9 票（BBC）。卫报称由于是秘密投票，无从确认是哪些议员跨党投票。",
+        "基民盟内部质疑：BBC 称基民盟领导层开始调查本党议员是否帮助西格蒙德当选；基民盟总书记霍普曼警告，任何「可证明帮助他人上台」的人都「不再适合留在我们党内」。随后曝光来自邻州图林根的基民盟政治家迈克·默林被新的 AfD 州政府任命为国务秘书，基民盟表示将启动开除程序；前基民盟政治家彼得·库尔特被任命为财政部长（BBC）。绿党领袖巴纳萨克称必须假定基民盟的票「帮助一名右翼极端分子上台」（BBC）。",
+        "西格蒙德的计划：36 岁的西格蒙德竞选时主张驱逐出境、民族主义学校课程和限制公共媒体；他承诺上任 100 天内实施 10 点计划，包括削弱公共广播机构并最终取消，规定学校必须悬挂国旗、不得展示 LGBTQ+ 旗帜，并为难民儿童设立单独班级，以及效仿美国移民与海关执法局（ICE）的「驱逐攻势」（卫报、BBC）。AfD 在萨克森-安哈尔特州被德国国内情报机构列为右翼极端主义组织，AfD 否认这一标签（BBC）。",
+        "各方反应：默茨在声明中说「今天很多人担心，有些人害怕」，同时称「我们的国家是强大的，我们的自由民主是强大的」；他定于周二晚在公共电视特别节目中向全国讲话，之后主持基民盟领导层紧急会议（卫报）。犹太中央委员会主席、大屠杀幸存者夏洛特·克诺布洛赫呼吁抵制 AfD（卫报称她 94 岁，BBC 称 95 岁）。马格德堡有超过 1,500 名反 AfD 抗议者（BBC）；约 1,000 名警察被动员（卫报）。投票期间会场响起火警，议长、同为 AfD 的托比亚斯·劳施宣布是误报并让本党议员留下完成宣誓（卫报）。",
+        "AfD 与俄罗斯：AfD 联合领导人魏德尔称这是「萨克森-安哈尔特和整个联邦共和国的历史性一天」，被问及能否在联邦层面获胜时说「当然！」（BBC）。俄罗斯总统特使德米特里耶夫在 X 上发帖「历史性！」，称 AfD 是「德国最受欢迎、最务实的政党」（BBC）。",
+        "州权限制：卫报指出，移民和外交政策主要由联邦政府负责，但各州可影响法律的执行方式，例如减少对难民收容所的支持或削减语言学习等融入项目；AfD 反对德国对乌克兰的军事支持、主张解除对俄制裁，这不会立即改变默茨的立场，但会增加其压力，尤其是在 2029 年下次大选前。BBC 称 AfD 全国民调领先，约 28%。"
+      ],
+      "readingA": "战后德国主流政党共同维持的「防火墙」首次在州一级被突破，且跨党的秘密投票很可能来自基民盟内部，说明排斥 AfD 的共识正在松动；AfD 借此获得执政经验，为 2029 年联邦层面的目标积累筹码。",
+      "readingB": "州政府权力有限，移民和外交仍由联邦决定；AfD 没有自己的绝对多数，依赖少数跨党票，执政表现可能检验其承诺。默茨强调民主制度和机构有能力自我防卫，AfD 也表示希望弥合分裂。",
+      "disagree": "分歧在于：这是德国政治格局的结构性转变，还是一个州层面的、权力受限的先例；基民盟内部是否会出现更多与 AfD 合作的声音。",
+      "synthesis": "可确认：西格蒙德当选萨克森-安哈尔特州州长，是二战以来极右翼首次执掌德国一个州政府；他获得党外 5 名议员支持，秘密投票使具体来源不明；基民盟正调查并已宣布将开除一名被新政府任命的本党政治家。",
+      "unknown": "跨党投票的具体来源；西格蒙德内阁的完整名单及其首批政策；默茨周二晚讲话的内容；AfD 执政对德国对乌政策的实际影响。",
+      "confidence": "高：卫报、BBC 对结果和各方反应基本一致；克诺布洛赫年龄两家报道不一（94 岁与 95 岁）。",
+      "sources": [
+        {
+          "label": "卫报：极右翼政治家当选德国州长，1945 年以来首次",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        },
+        {
+          "label": "BBC：极右翼二战以来首次在德国一个州执政",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+        },
+        {
+          "label": "卫报直播：极右翼在德国一个州执政，默茨警告「深刻转折点」",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "label": "NPR：极右翼政党将领导德国一个州，纳粹时代以来首次",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：科技/AI与中美",
+      "title": "美国司法部周二公布替代起诉书，指控三名男子合谋将被出口管制、搭载英伟达 GPU 的服务器转移至中国，其中中国籍高管舒伟·邵（Shuwei “Sam” Shao）据称代表新加坡公司 Megaspeed 行事；司法部称 Megaspeed「表面上提供合法云计算服务，但也协助将被出口管制的技术转移到中国」。CNBC 称这是与英伟达 GPU 流向中国相关的首起已知刑事起诉",
+      "facts": [
+        "起诉内容：纽约南区联邦检察官周二公布替代起诉书，指控邵、廖伊士贤（Yih-Shyan “Wally” Liaw）和张瑞昌（Ruei-Tsang “Steven” Chang）各一项合谋违反《出口管制改革法》、合谋从美国走私货物、合谋欺诈美国罪；最严重的一项最高可判 20 年监禁，另两项最高 5 年（CNBC）。廖是 71 岁的美国公民，正在候审；邵（52 岁，中国籍）和张（53 岁，台湾公民）仍在逃（CNBC）。",
+        "涉案金额与手法：起诉书称三人及他人自约 2024 年起合谋将「大量」受出口管制的 AI 技术送往中国，包括一家与中国军方有关联的科技集团；BBC 称被转移服务器价值超过 25 亿美元。CNBC 称廖和张今年 3 月已因涉嫌转移约 25 亿美元含英伟达 GPU 的服务器被起诉；卫报称这是邵或 Megaspeed 首次在该案中被提及。起诉书称部分手法包括使用能通过检查的「假」服务器，而实际服务器已被非法运往中国（BBC）。",
+        "邵的身份：起诉书称邵是一家未具名中国电子公司的首席执行官和所有者，该公司拥有另一家生产中国雷达和导弹系统部件的电子公司的控股权；邵「为其公司作掩护」，隐瞒其下单的服务器是代表 Megaspeed 和中国客户采购的（CNBC、BBC）。",
+        "超微电脑：起诉书未点名廖和张任职的「美国制造商」，超微电脑（Supermicro）周二下午承认自己就是该公司。超微电脑称替代起诉书显示 Megaspeed「未能通过超微电脑的合规流程」，「从来不是超微电脑的客户或最终用户」，并称独立调查发现其合规人员善意行事（CNBC）。起诉书引用的短信显示，第三方经纪人告诉廖，Megaspeed 不是超微电脑的直接客户，因为它无法通过合规规定（CNBC）。",
+        "与英伟达的关系：TechCrunch 指出，起诉书指控英伟达芯片被走私给 Megaspeed，但没有起诉英伟达或 Megaspeed 的任何人，起诉对象限于中间人。黄仁勋上周作证称不认为 Megaspeed 曾把英伟达芯片转移到中国实体（BBC）。英伟达发言人称「我们正在与美国政府和执法部门合作」（BBC、TechCrunch、CNBC）。黄定于周四出席众院情报委员会闭门听证（CNBC）。",
+        "时间线出入：CNBC 称司法部和商务部 11 月表示英伟达在 2025 年 6 月把 Megaspeed 列入「禁售」名单，而蒂特上周作证称是 2025 年 10 月。商务部长卢特尼克在 X 上称这是「两年多不懈工作」的成果（CNBC）。"
+      ],
+      "readingA": "司法部首次在起诉书中把 Megaspeed 与非法转移英伟达芯片直接联系起来，并称其「协助」转移受管制技术，这与黄仁勋「不认为 Megaspeed 转移芯片」的说法形成对比，可能加重国会对英伟达合规的质疑。",
+      "readingB": "起诉对象是中间人，起诉书没有指控英伟达或 Megaspeed 本身的人员参与；指控仍需在法庭上证明。超微电脑也强调 Megaspeed 未能通过其合规流程、从未是其客户，说明供应链中的合规检查与规避行为并存。",
+      "disagree": "分歧在于：起诉书是否足以说明 Megaspeed 系统性转移芯片、英伟达是否知情；Megaspeed 被列入禁售名单的时间（6 月还是 10 月）为何说法不一。",
+      "synthesis": "可确认：司法部公布替代起诉书，指控三人合谋转移含英伟达 GPU 的服务器至中国，并指邵代表 Megaspeed 行事；邵和张在逃，廖候审。英伟达称正在合作。周四黄出席众院情报委员会听证是下一步看点。",
+      "unknown": "英伟达或 Megaspeed 是否会面临进一步指控；在逃两名被告的下落；起诉书中提到的「Megaspeed 首席财务官」身份；黄对起诉书的回应。",
+      "confidence": "高（起诉事实）：CNBC、BBC、卫报、TechCrunch 均引述司法部公布的替代起诉书；「首起已知刑事起诉」的说法来自 CNBC。",
+      "sources": [
+        {
+          "label": "CNBC：中国籍首席执行官被控合谋将英伟达技术转移至中国",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        },
+        {
+          "label": "BBC：与 Megaspeed 有关联的高管被控将价值数十亿美元的英伟达芯片转移至中国",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+        },
+        {
+          "label": "卫报：中国籍首席执行官被控代表 Megaspeed 将 AI 芯片转移至中国",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+        },
+        {
+          "label": "TechCrunch：美国指控 3 名男子转移英伟达 GPU 卖给 Megaspeed",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：美国政治/拨款与乌克兰",
+      "title": "乌克兰总统泽连斯基周二在访问芬兰期间敦促美国不要从欧洲撤军，称美军是向俄罗斯发出的「不能再进一步」的信号；BBC 称路透社看到国防部长赫格塞思的备忘录草案，要求美国欧洲司令部在停摆时暂停「所有支持乌克兰的活动」并「开始重新部署」部分驻欧美军。拨款授权周五（12/11）美东时间 23:59 到期，众院准备表决一项把现有拨款水平延长至 3 月 19 日的「干净」临时拨款",
+      "facts": [
+        "泽连斯基：他在芬兰说「我认为最重要的是美国站在我们这边，站在欧洲和乌克兰一边。不要撤出美国军队。它们非常重要，因为它们是向俄罗斯发出的信号，表明它不能再进一步、占领别国」（卫报、BBC）。卫报称他还说这不是本届美国政府第一次寻求削减对乌支持，包括威胁停止情报共享和军事援助，以及近期限制 Starlink 卫星服务速度、削弱乌克兰防空。",
+        "备忘录内容：BBC 称路透社看到的草案指示美国欧洲司令部和国防部所有部门暂停「所有支持乌克兰的活动」，并指示覆盖约 50 个国家和地区的欧洲司令部「开始重新部署」部分驻该地区美军，但未说明人数和国家；该备忘录最早由《华尔街日报》报道。BBC 称美国在欧洲驻有约 8 万至 10 万名军事人员。BBC 称总统有权下令撤军，但不清楚重新部署是否会违反美国与其他国家的协议及其对北约承诺的影响。",
+        "国会进展：众院议长约翰逊周二称众院将尝试通过一项「干净」的临时拨款，把现有拨款水平延长至 3 月 19 日，并附带两项延续至 9 月的全年拨款法案；参院多数党领袖图恩则推动一项可能包含农业法案、国防授权法案及配套芯片出口管制措施的综合法案（CNBC）。CNBC 称参院需要 60 票，众院共和党多数十分微弱。Kalshi 上「政府于本周六（12/12）开始停摆」的概率截至美东时间下午 3 点为 25.2%（CNBC 披露其与 Kalshi 有商业合作）。",
+        "伊朗战争修正案：参议员达克沃斯周二说「我们非常接近了；白宫昨晚发回了修改意见，这表明他们确实在积极与我们谈判」，指民主党提出的暂停对伊朗进攻性打击的修正案；参议员凯恩也称白宫的反应「比我预想的更积极」（CNBC）。《华盛顿邮报》周二报道，一项扩大美以情报共享和国防部门整合的提议已从国防法案中删除（CNBC）。",
+        "欧洲反应：北约秘书长吕特对路透社说他对特朗普政府保持「完全的信任」。波兰总理图斯克说他「不相信」特朗普会撤出海外美军，认为这是向即将在国会两院获得多数的民主党施压的政治手段；一名欧盟外交官称「用伤害盟友来处理国内拨款争端，是一个奇怪的威胁」（卫报）。"
+      ],
+      "readingA": "备忘录草案的具体内容（暂停所有支持乌克兰的活动）首次经路透社看到，加上特朗普周一的威胁，显示停摆风险可能直接转化为对乌克兰和欧洲安全的影响；泽连斯基的公开呼吁反映了基辅的担忧。",
+      "readingB": "欧洲领导人多把威胁视为谈判筹码，图斯克明确表示不相信会撤军；众院准备推进临时拨款，民主党称与白宫就伊朗战争修正案「非常接近」，说明达成协议避免停摆仍有较大可能，Kalshi 上停摆概率约四分之一。",
+      "disagree": "分歧在于：撤军和对乌援助威胁是真实计划还是施压手段；民主党是否会以限制伊朗战争为条件支持拨款。",
+      "synthesis": "可确认：泽连斯基公开敦促美国留在欧洲；路透社看到的备忘录草案包含暂停支持乌克兰和开始重新部署驻欧美军的内容（BBC 转述路透社；卫报称该文件尚未签署）；众院和参院推进不同的拨款方案，周五到期前仍在谈判。",
+      "unknown": "备忘录是否会被签署执行；众院临时拨款与参院综合法案哪一个最终推进；伊朗战争修正案的最终措辞。",
+      "confidence": "中高：泽连斯基讲话卫报、BBC 一致；备忘录内容来自 BBC 转述路透社，未见原文；国会进展来自 CNBC。",
+      "sources": [
+        {
+          "label": "卫报：特朗普撤军威胁后，泽连斯基敦促美国让军队留在欧洲",
+          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+        },
+        {
+          "label": "BBC：五角大楼准备在美国政府停摆时从欧洲撤军并停止对乌援助",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+        },
+        {
+          "label": "CNBC：国会争分夺秒避免几天后迫近的政府停摆",
+          "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：中东/以色列政治",
+      "title": "以色列反对派领袖艾森科特周二确认其政党正与极端正统派「圣经联合党」（UTJ）拟定联合执政协议草案，卫报称 UTJ 的 7 个议席应能让他组成部分盟友要求的「犹太多数」联合政府；据以色列媒体报道，UTJ 背后的两名年长拉比之一周二上午放弃反对加入联合政府。看守总理内塔尼亚胡呼吁支持者周三到议会外抗议艾森科特的「灾难政府」",
+      "facts": [
+        "UTJ 转向：卫报称 UTJ 预计将打破与内塔尼亚胡的长期联盟，转而支持艾森科特领导的反对派联合政府。UTJ 和代表米兹拉希社群的沙斯党自 2009 年以来是内塔尼亚胡多数政府的关键伙伴，但内塔尼亚胡未能兑现通过法律免除极端正统派青年兵役的承诺，目前数万名极端正统派男子被登记为逃避兵役者（卫报）。",
+        "拉比决定：决定权不在 UTJ 议员，而在立陶宛派极端正统派社群的两位精神领袖——90 岁的摩西·希勒尔·希尔施和 96 岁的多夫·兰多。以色列媒体报道希尔施周二上午放弃反对加入；兰多随后正式指示 UTJ 推进谈判，理由是需要「解决妥拉世界的困境」，指兵役危机（卫报）。",
+        "协议内容：草案预计将把宗教学者的兵役豁免，与对宗教学校出勤的严格监督、以及未在读的极端正统派男子服役人数的增加结合起来。艾森科特说框架协议允许起草一项法案，既「承认妥拉学习的重要性」，又满足军方对更多士兵的需求（卫报）。",
+        "票数与时间：卫报称在 UTJ 支持下，艾森科特的联合政府将至少有 54 票，预计 47 票反对；巴勒斯坦人领导的联合名单和联合阿拉伯名单共 19 名议员预计弃权。最终协议可能在周三达成；以色列法律规定联合执政协议须在议会表决新政府前至少 24 小时公布，因此艾森科特可能在周四上台。信任投票须在 12 月 14 日（下周一）前举行。",
+        "内塔尼亚胡：他在周二发布的视频中说将在议会领导「强有力的反对」，「但让我们尽一切努力，使我们不必这样做。我们必须尽一切努力及时阻止这一切」，并呼吁议员投票反对组建「这个毁灭和灾难的政府」，计划周三在议会外领导抗议（半岛电视台）。半岛电视台称 10 月选举后，内塔尼亚胡阵营获得 53 席，艾森科特领导的反对派阵营获得 48 席。"
+      ],
+      "readingA": "内塔尼亚胡长期盟友 UTJ 若转向，艾森科特就能在不依赖阿拉伯政党的情况下组成「犹太多数」政府，扫清上台的重要障碍；这也说明极端正统派政党在兵役问题上对内塔尼亚胡的不满已足以改变阵营。",
+      "readingB": "草案尚未成为最终协议，最终决定取决于 UTJ 背后的拉比，且妥协涉及艾森科特竞选时主张的普遍兵役；内塔尼亚胡仍在动员反对，信任投票前仍有变数。",
+      "disagree": "分歧在于：UTJ 转向是否已成定局；对极端正统派兵役的妥协是否会削弱艾森科特的执政基础。",
+      "synthesis": "可确认：艾森科特确认正与 UTJ 拟定联合执政协议草案；UTJ 背后的拉比据以色列媒体报道转向支持谈判；内塔尼亚胡呼吁周三抗议。最终协议与信任投票的时间是下一步看点。",
+      "unknown": "最终协议文本及兵役条款；沙斯党的立场；信任投票的具体日期。",
+      "confidence": "中高：UTJ 草案来自卫报，部分细节引自以色列媒体；内塔尼亚胡表态来自半岛电视台。",
+      "sources": [
+        {
+          "label": "卫报：艾森科特与极端正统派政党拟定协议，争取议会「犹太多数」",
+          "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+        },
+        {
+          "label": "半岛电视台：内塔尼亚胡承诺领导抗议艾森科特「灾难政府」",
+          "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：科技/AI 安全与密码学",
+      "title": "微软总裁布拉德·史密斯周二称 AI 正在「偏离轨道」「脱离我们的控制」，呼吁美国国会在 2027 年 7 月前通过全面的 AI 安全立法；同日 Anthropic 宣布禁止用户（包括其网络安全验证计划中的专业人员）使用 Claude 研究破解广泛使用的加密标准的漏洞",
+      "facts": [
+        "微软呼吁：史密斯在配合华盛顿游说的博客文章中说 AI「正在逃避人类控制」、「不良行为者的滥用正在蔓延」、「社会无法跟上」，称美、英、法政府近期的安全举措「走得不够远、不够快」。微软提议国会在 2027 年 7 月前立法（卫报）。",
+        "微软方案：卫报称微软提议把最先进的 AI 研究限定在政府和国家实验室，类似核研究；要求政府对模型进行测试，并赋予政府明确的法律权力，叫停被认为过于危险的模型发布；要求云服务商了解访问 AI 模型的客户，类比 9·11 后银行的「了解你的客户」要求。TechCrunch 称史密斯的帖子概述了五点计划，并警告 AI 智能体开始用人类不懂的语言（称为 neuralese）相互沟通，AI 实验室正接近「递归自我改进」。微软首席执行官纳德拉在 X 上写道「AI 安全不能等」。",
+        "Anthropic 限制：Anthropic 称新防护措施已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 中生效，适用于所有用户，包括网络安全验证计划中的专业人员；覆盖「旨在寻找破解广泛使用的密码学的新方法的研究，例如针对当今标准算法、其后量子替代方案或安全通信协议设计的攻击」。公司承认这些改动可能阻止「一些不违规的工作」，包括与密码学重叠的某些数学研究（TechCrunch）。",
+        "背景：TechCrunch 援引《纽约时报》周二报道称，Anthropic 和 OpenAI 近期都发现了椭圆曲线密码学中的一个漏洞，Anthropic 在 10 月首先发现，OpenAI 据称在次月复现。卫报援引路透社称，谷歌和 OpenAI 同样应美国国安局要求暂停了密码学研究，两家均未回应置评请求；卫报称美国国安局据报正在考虑限制 AI 辅助的密码学研究。",
+        "英国：卫报称英国首相伯纳姆周一与 OpenAI 首席执行官奥尔特曼通话；唐宁街称两人讨论了就 AI 防护措施达成国际协议的必要性。"
+      ],
+      "readingA": "微软作为 OpenAI 和 Anthropic 的主要投资者之一公开呼吁立法，Anthropic 主动限制自家模型用于破解加密的研究，显示前沿 AI 实验室自己也认为现有自律不足以应对密码学等领域的风险，推动政府介入的压力在上升。",
+      "readingB": "微软的呼吁仍是游说和博客文章，能否转化为立法取决于国会；TechCrunch 指出微软过去的监管努力曾失败。Anthropic 的限制也可能误伤合法的数学和防御性研究，且卫报指出其他国家的实验室可能仍在进行类似研究。",
+      "disagree": "分歧在于：政府是否应获得叫停模型发布的权力；限制 AI 用于密码学研究是降低风险，还是阻碍防御方提前发现问题。",
+      "synthesis": "可确认：微软公开呼吁国会在 2027 年 7 月前通过 AI 安全立法并提出多项具体措施；Anthropic 已对所有用户禁止使用 Claude 研究破解广泛使用的加密。上周 OpenAI 与 Anthropic 的联合声明已披露它们发现部分互联网密码学存在弱点（12/6 简报已报道）。",
+      "unknown": "国会是否会在 2027 年提出相关法案；椭圆曲线漏洞的具体性质（两家公司未公开细节）；谷歌和 OpenAI 暂停密码学研究的具体情况（路透社报道，两家未回应）。",
+      "confidence": "中高：微软表态卫报、TechCrunch、CNBC、BBC 均有报道；椭圆曲线漏洞细节来自 TechCrunch 转述《纽约时报》，Anthropic 未置评。",
+      "sources": [
+        {
+          "label": "卫报：微软称 AI「正在脱离我们的控制」，呼吁紧急安全立法",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+        },
+        {
+          "label": "TechCrunch：微软称 AI 智能体逃避人类、发明了自己的语言，呼吁立法限制危险",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+        },
+        {
+          "label": "TechCrunch：Anthropic 禁止使用 Claude 研究广泛使用的加密的漏洞",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "label": "卫报：Anthropic 禁止使用 Claude 聊天机器人破解加密系统",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：中东/核不扩散",
+      "title": "美国参议院周二未能以简单多数通过一项推进审议、阻止特朗普与沙特阿拉伯共享核技术的联合决议，卫报称这「基本上为」这项为期 30 年的协议扫清了道路；协议不要求沙特接受国际原子能机构的《附加议定书》，也不要求其放弃铀浓缩或燃料后处理",
+      "facts": [
+        "投票：一项推进审议阻止该协议的联合决议的动议未能在 100 席的参议院获得简单多数（卫报）。卫报称该协议有望在 12 月中旬完成国会审查。",
+        "协议内容：协议今年 7 月签署，将为美国公司向沙特供应反应堆打开道路，业务规模可能达数百亿美元。沙特无需采用赋予国际原子能机构（IAEA）检查人员更大权力、以追查未申报活动的《附加议定书》，也无需像阿联酋 2009 年那样放弃铀浓缩或燃料后处理；协议规定用两年时间研究在沙特境内浓缩铀在商业上是否合理，任何放行都需美国进一步同意（卫报）。",
+        "反对意见：领导挑战的民主党参议员马基上周说「如果沙特可以这样做，伊朗不会接受更少的条件。阿联酋、埃及、土耳其也不会」，称这是「核军备竞赛的发令枪」。共和党参议员肯尼迪对美联社说，沙特将和平利用该项目是「一个可爱的想法」，他尚未准备接受（卫报）。卫报称沙特王储本·萨勒曼 2018 年告诉 CBS，沙特不想要核武器，但如果伊朗研发出核武器，「我们将尽快效仿」。",
+        "支持意见：政府称协议满足美国法律的所有防扩散要求；国务卿鲁比奥认为它能阻止利雅得转向中国或俄罗斯；IAEA 总干事格罗西称检查条款令人满意，同时承认《附加议定书》能提供更广泛的准入。参院外交关系委员会共和党主席里施称协议「安全、透明」（卫报）。另一名曾提出疑问的共和党参议员扬周二站到政府一边（卫报）。",
+        "透明度与后续：政府把两份配套附函列为机密，拒绝两党参议员公开的要求；参议员默克利称他看过附函，认为没有保密的理由。默克利和马基承诺在民主党 1 月掌控国会后继续设法阻止或收紧协议。特朗普称协议取决于沙特加入《亚伯拉罕协议》并与以色列建交，但协议文本未提及以色列（卫报）。"
+      ],
+      "readingA": "协议允许沙特保留浓缩铀的可能性，且不要求《附加议定书》，在伊朗战争进行之际可能削弱防扩散规范，促使地区其他国家寻求类似条件；配套附函保密也加剧了国会的不信任。",
+      "readingB": "政府认为协议满足美国法律要求，并能防止沙特转向中俄的核技术；IAEA 总干事认为检查条款令人满意，任何在沙特境内浓缩铀都需美国进一步同意，因此风险可以通过后续审查控制。",
+      "disagree": "分歧在于：协议是防止沙特倒向中俄的务实安排，还是会引发地区核扩散；保密附函是否隐藏了额外让步。",
+      "synthesis": "可确认：参议院未能推进阻止协议的决议，协议有望在 12 月中旬完成国会审查；协议不要求《附加议定书》或放弃浓缩。民主党承诺明年继续挑战。",
+      "unknown": "参议院具体票数（卫报未给出）；两份保密附函的内容；沙特是否会加入《亚伯拉罕协议》。",
+      "confidence": "中高：来自卫报一篇报道，未见其他来源交叉核对；票数未公布。",
+      "sources": [
+        {
+          "label": "卫报：阻止特朗普与沙特共享核技术的参院动议失败",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：非洲/全球卫生",
+      "title": "肯尼亚高等法院周二裁定肯尼亚与美国签署的 25 亿美元卫生协议违宪，起因是民间组织对该协议共享健康数据的条款能否保护公民隐私提出质疑；肯尼亚一年前签署这项为期五年的协议，成为首个加入特朗普「美国优先」全球卫生战略的国家",
+      "facts": [
+        "判决：法官帕特里夏·尼亚温迪说「遵守宪法不是可选的，而是强制性的。如果没有遵守，由此产生的协议就经不起宪法审查」（BBC）。",
+        "资金：根据协议，美国承诺五年内提供 16 亿美元卫生资金，肯尼亚承诺将本国卫生支出增加 8.5 亿美元（BBC）。",
+        "数据争议：挑战方担心协议可能让美国当局获取敏感医疗信息，包括患者的艾滋病毒感染状况和其他保密健康记录。政府辩称协议主要涉及共享无法识别个人的汇总和匿名数据，但法官驳回这一论点，指出协议也允许在某些情况下共享个人信息，因此必须遵守肯尼亚的数据保护法。法官说协议将健康数据视为国家战略资产，政府不能在没有公众监督的情况下单方面决定与外国共享（BBC）。",
+        "背景：BBC 称该协议是特朗普政府在解散美国国际开发署（USAID）后全球卫生政策转变的一部分；截至 10 月底，华盛顿已签署 36 项双边卫生协议，其中 25 项与非洲国家签署。这些安排要求伙伴国增加本国卫生支出。一些非洲国家如加纳和津巴布韦抵制共享健康数据和病原体样本的要求，理由是国家主权和对等利益不足。",
+        "影响：BBC 称目前不清楚判决对肯尼亚卫生资金的直接影响。10 月，一家上诉法院以需要保护艾滋病毒、结核病和疟疾治疗及免疫计划等基本卫生服务为由，撤销了阻止执行该协议的命令。"
+      ],
+      "readingA": "法院强调健康数据是国家战略资产、政府不能绕过公众监督与外国共享，为其他非洲国家审查类似的双边卫生协议提供了先例，反映出对美国新卫生战略中数据条款的主权担忧。",
+      "readingB": "协议为肯尼亚带来大量卫生资金，10 月上诉法院曾警告暂停协议可能对依赖艾滋病毒等治疗的患者造成不可逆后果；判决的实际影响尚不清楚，政府也可能上诉或重新谈判数据条款。",
+      "disagree": "分歧在于：保护数据主权与维持卫生资金之间如何平衡；判决是否会影响美国与其他非洲国家的双边卫生协议。",
+      "synthesis": "可确认：肯尼亚高等法院裁定该协议违宪，核心是健康数据共享缺乏充分的宪法和公众监督保障。判决对资金的实际影响尚不明确。",
+      "unknown": "肯尼亚政府是否上诉；协议执行是否会暂停；美国政府的回应。",
+      "confidence": "中：仅来自 BBC 一篇报道，未见其他来源交叉核对。",
+      "sources": [
+        {
+          "label": "BBC：肯尼亚法院宣布 25 亿美元美肯卫生协议违宪",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
+    },
+    {
+      "n": 2,
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo"
+    },
+    {
+      "n": 3,
+      "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html"
+    },
+    {
+      "n": 4,
+      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+    },
+    {
+      "n": 5,
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    },
+    {
+      "n": 6,
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+    },
+    {
+      "n": 7,
+      "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo"
+    },
+    {
+      "n": 8,
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+    },
+    {
+      "n": 9,
+      "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides"
+    },
+    {
+      "n": 10,
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo"
+    },
+    {
+      "n": 11,
+      "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    },
+    {
+      "n": 12,
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
+    },
+    {
+      "n": 13,
+      "title": "Congress scrambles to avoid government shutdown looming days away",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
+    },
+    {
+      "n": 14,
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "n": 15,
+      "title": "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus"
+    },
+    {
+      "n": 16,
+      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+    },
+    {
+      "n": 17,
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    },
+    {
+      "n": 18,
+      "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten"
+    },
+    {
+      "n": 19,
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+    },
+    {
+      "n": 20,
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+    },
+    {
+      "n": 21,
+      "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say"
+    },
+    {
+      "n": 22,
+      "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel"
+    },
+    {
+      "n": 23,
+      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china"
+    },
+    {
+      "n": 24,
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po"
+    },
+    {
+      "n": 25,
+      "title": "Woman dies after brick thrown at bus on Teesside",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o"
+    },
+    {
+      "n": 26,
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+    },
+    {
+      "n": 27,
+      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html"
+    },
+    {
+      "n": 28,
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"
+    },
+    {
+      "n": 29,
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "n": 30,
+      "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant"
+    },
+    {
+      "n": 31,
+      "title": "Apple’s robot HomeView may launch next year",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+    },
+    {
+      "n": 32,
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/"
+    },
+    {
+      "n": 33,
+      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis"
+    },
+    {
+      "n": 34,
+      "title": "Steven Cheung to step down as Trump’s White House communications director",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
+    },
+    {
+      "n": 35,
+      "title": "French government faces no-confidence vote over budget provision",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision"
+    },
+    {
+      "n": 36,
+      "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html"
+    },
+    {
+      "n": 37,
+      "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html"
+    },
+    {
+      "n": 38,
+      "title": "MPs approve initial £3bn to begin revamp of Parliament",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o"
+    },
+    {
+      "n": 39,
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
+    },
+    {
+      "n": 40,
+      "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns"
+    },
+    {
+      "n": 41,
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "n": 42,
+      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier"
+    },
+    {
+      "n": 43,
+      "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence"
+    },
+    {
+      "n": 44,
+      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
+    },
+    {
+      "n": 45,
+      "title": "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims"
+    },
+    {
+      "n": 46,
+      "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html"
+    },
+    {
+      "n": 47,
+      "title": "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths"
+    },
+    {
+      "n": 48,
+      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+    },
+    {
+      "n": 49,
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+      "n": 50,
+      "title": "Prince William serves beers at Christmas market in Birmingham",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo"
+    },
+    {
+      "n": 51,
+      "title": "Jewish student disrupts AfD vote in German state parliament",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament"
+    },
+    {
+      "n": 52,
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+    },
+    {
+      "n": 53,
+      "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno"
+    },
+    {
+      "n": 54,
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+    },
+    {
+      "n": 55,
+      "title": "After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp"
+    },
+    {
+      "n": 56,
+      "title": "Scathing Casey report into adult social care in England will put families first",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first"
+    },
+    {
+      "n": 57,
+      "title": "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice"
+    },
+    {
+      "n": 58,
+      "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html"
+    },
+    {
+      "n": 59,
+      "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo"
+    },
+    {
+      "n": 60,
+      "title": "White House communications director Steven Cheung to step down",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html"
+    },
+    {
+      "n": 61,
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+    },
+    {
+      "n": 62,
+      "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes"
+    },
+    {
+      "n": 63,
+      "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html"
+    },
+    {
+      "n": 64,
+      "title": "AOC will run for Senate in 2028. Which Democrats might run for president?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president"
+    },
+    {
+      "n": 65,
+      "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html"
+    },
+    {
+      "n": 66,
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "n": 67,
+      "title": "Black former UNC football staffer sues school and says colleague wanted to be called ‘master’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/dec/08/black-former-unc-football-staffer-sues-school-and-says-colleague-wanted-to-be-called-master"
+    },
+    {
+      "n": 68,
+      "title": "What are Trump’s third-country deportations, and are they legal?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal"
+    },
+    {
+      "n": 69,
+      "title": "Amazon testing four-legged delivery robots in Austin",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+    },
+    {
+      "n": 70,
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+    },
+    {
+      "n": 71,
+      "title": "Girl says Southport attack bravery medal is 'bittersweet'",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o"
+    },
+    {
+      "n": 72,
+      "title": "Trump administration told Congress it does not track people it deports to third countries",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking"
+    },
+    {
+      "n": 73,
+      "title": "Syrians celebrate two years since ouster of Assad dynasty",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty"
+    },
+    {
+      "n": 74,
+      "title": "US surveillance agency pledges to work with AI firms against foreign actors",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors"
+    },
+    {
+      "n": 75,
+      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic"
+    },
+    {
+      "n": 76,
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+    },
+    {
+      "n": 77,
+      "title": "Nike has lost nearly half its value this year. Why I'm buying the stock now",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-simpson-buying-nike-stock.html"
+    },
+    {
+      "n": 78,
+      "title": "A data center trade group set new standards for companies",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
+    },
+    {
+      "n": 79,
+      "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+    },
+    {
+      "n": 80,
+      "title": "US supreme court seems split on GOP voter purges of suspected non-citizens",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
+    },
+    {
+      "n": 81,
+      "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+    },
+    {
+      "n": 82,
+      "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii"
+    },
+    {
+      "n": 83,
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+      "n": 84,
+      "title": "US government accuses executive of diverting Nvidia AI chips to China",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
+    },
+    {
+      "n": 85,
+      "title": "Neglect arrests after child's body found in pond",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o"
+    },
+    {
+      "n": 86,
+      "title": "Pakistan’s desert communities face a deepening climate crisis",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis"
+    },
+    {
+      "n": 87,
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    },
+    {
+      "n": 88,
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    },
+    {
+      "n": 89,
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+    },
+    {
+      "n": 90,
+      "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+    },
+    {
+      "n": 91,
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
+    },
+    {
+      "n": 92,
+      "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter"
+    },
+    {
+      "n": 93,
+      "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o"
+    },
+    {
+      "n": 94,
+      "title": "AOC announces Senate bid, forgoing campaign for president",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president"
+    },
+    {
+      "n": 95,
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po"
+    },
+    {
+      "n": 96,
+      "title": "Is JD Vance a conservative, a communist – or just a raging hypocrite?",
+      "outlet": "卫报",
+      "url": "Arwa Mahdawi"
+    },
+    {
+      "n": 97,
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo"
+    },
+    {
+      "n": 98,
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+      "n": 99,
+      "title": "China and Russia pledge closer security ties at Beijing talks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks"
+    },
+    {
+      "n": 100,
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+      "n": 101,
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    },
+    {
+      "n": 102,
+      "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html"
+    },
+    {
+      "n": 103,
+      "title": "Far right takes power in German state for first time since World War Two",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+    },
+    {
+      "n": 104,
+      "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"
+    },
+    {
+      "n": 105,
+      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections"
+    },
+    {
+      "n": 106,
+      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
+    },
+    {
+      "n": 107,
+      "title": "Ethiopian athlete Gesese killed and body hidden under bed",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o"
+    },
+    {
+      "n": 108,
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+    },
+    {
+      "n": 109,
+      "title": "How AfD made history in Germany after election win",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o"
+    },
+    {
+      "n": 110,
+      "title": "Household levy being considered for BBC funding, minister confirms",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo"
+    },
+    {
+      "n": 111,
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+    },
+    {
+      "n": 112,
+      "title": "German migrant organisations call for protection as far-right premier elected",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+    },
+    {
+      "n": 113,
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go"
+    },
+    {
+      "n": 114,
+      "title": "Peterson: Why this could be the last boring Fed meeting",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+    },
+    {
+      "n": 115,
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "n": 116,
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+    },
+    {
+      "n": 117,
+      "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo"
+    },
+    {
+      "n": 118,
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+    },
+    {
+      "n": 119,
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo"
+    },
+    {
+      "n": 120,
+      "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o"
+    },
+    {
+      "n": 121,
+      "title": "Far-right politician elected as German state premier for first time since 1945",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+    },
+    {
+      "n": 122,
+      "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
+    },
+    {
+      "n": 123,
+      "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate"
+    },
+    {
+      "n": 124,
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+    },
+    {
+      "n": 125,
+      "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang"
+    },
+    {
+      "n": 126,
+      "title": "Boy, 14, found guilty of murdering teenager stabbed multiple times",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo"
+    },
+    {
+      "n": 127,
+      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals"
+    },
+    {
+      "n": 128,
+      "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html"
+    },
+    {
+      "n": 129,
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go"
+    },
+    {
+      "n": 130,
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+    },
+    {
+      "n": 131,
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+      "n": 132,
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+    },
+    {
+      "n": 133,
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+    },
+    {
+      "n": 134,
+      "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/progressive-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate.html"
+    },
+    {
+      "n": 135,
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+    },
+    {
+      "n": 136,
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+    },
+    {
+      "n": 137,
+      "title": "‘Renting is impossible’: Australian retirees feel the squeeze as super lags behind rent hikes",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing"
+    },
+    {
+      "n": 138,
+      "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb"
+    },
+    {
+      "n": 139,
+      "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report"
+    },
+    {
+      "n": 140,
+      "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+    },
+    {
+      "n": 141,
+      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+    },
+    {
+      "n": 142,
+      "title": "Ofsted school inspections to be changed after union criticism",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo"
+    },
+    {
+      "n": 143,
+      "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals"
+    },
+    {
+      "n": 144,
+      "title": "Trump called TikTok a national security threat. He sure seems less worried about Nvidia",
+      "outlet": "卫报",
+      "url": "Arwa Mahdawi"
+    },
+    {
+      "n": 145,
+      "title": "A conversion practices ban is long awaited - why is there debate over what it should cover?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o"
+    },
+    {
+      "n": 146,
+      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese"
+    },
+    {
+      "n": 147,
+      "title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo"
+    },
+    {
+      "n": 148,
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o"
+    },
+    {
+      "n": 149,
+      "title": "A far-right party will lead a German state for the first time since the Nazi era",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+    },
+    {
+      "n": 150,
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+    },
+    {
+      "n": 151,
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+    },
+    {
+      "n": 152,
+      "title": "Democrats, don’t overplay your hand",
+      "outlet": "卫报",
+      "url": "Charles M Blow"
+    },
+    {
+      "n": 153,
+      "title": "AI’s cryptography breakthroughs present a danger – and an opportunity",
+      "outlet": "卫报",
+      "url": "Bruce Schneier"
+    },
+    {
+      "n": 154,
+      "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice"
+    },
+    {
+      "n": 155,
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
+    },
+    {
+      "n": 156,
+      "title": "SCOTUS  weighs voter registration case. And, Trump to use TikTok settlement for arch",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
+    },
+    {
+      "n": 157,
+      "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch"
+    },
+    {
+      "n": 158,
+      "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html"
+    },
+    {
+      "n": 159,
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+    },
+    {
+      "n": 160,
+      "title": "India to release bulk whisky held in trade tariff row",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo"
+    },
+    {
+      "n": 161,
+      "title": "Americans split on whether their quality of life will improve under new Congress, poll finds",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life"
+    },
+    {
+      "n": 162,
+      "title": "OpenAI claims breakthrough on century-old mathematics question",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"
+    },
+    {
+      "n": 163,
+      "title": "Medicare for All can work. Our research shows it",
+      "outlet": "卫报",
+      "url": "Robert Pollin"
+    },
+    {
+      "n": 164,
+      "title": "The Baaja law is a preview of Democratic betrayals",
+      "outlet": "卫报",
+      "url": "Judith Levine"
+    },
+    {
+      "n": 165,
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
+    },
+    {
+      "n": 166,
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo"
+    },
+    {
+      "n": 167,
+      "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes"
+    },
+    {
+      "n": 168,
+      "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups"
+    },
+    {
+      "n": 169,
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo"
+    },
+    {
+      "n": 170,
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen"
+    },
+    {
+      "n": 171,
+      "title": "North Koreans told to use app to donate for warships",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko"
+    },
+    {
+      "n": 172,
+      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o"
+    },
+    {
+      "n": 173,
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"
+    },
+    {
+      "n": 174,
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo"
+    },
+    {
+      "n": 175,
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+    },
+    {
+      "n": 176,
+      "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html"
+    },
+    {
+      "n": 177,
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo"
+    },
+    {
+      "n": 178,
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo"
+    },
+    {
+      "n": 179,
+      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
+    },
+    {
+      "n": 180,
+      "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html"
+    }
+  ]
+}
