@@ -1,0 +1,1225 @@
+{
+  "date": "2026-12-11",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/10 约 08:09，即 UTC 12/10 00:09）至本期（12/11 约 08:10，UTC 12/11 00:10），约 24 小时，覆盖欧美周四（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均抓取成功（卫报科技频道 302 跳转到 /uk/technology/rss 后成功；CNBC 两个频道首次返回 403，改用浏览器标识后成功）。窗口内去重后共 233 条标题，其中 9 条已在此前简报索引中出现；索引再略去体育、娱乐、生活消费、个案犯罪及重复转载等 61 条，余 163 条。正文均为直接抓取的原文；第 4 条的参院拨款进展另参考《纽约时报》、CBS、CNN、华盛顿邮报和 Roll Call 的报道。",
+  "thinDay": false,
+  "thinDayNote": "本期不是薄日：窗口内去重标题 233 条。以色列艾森科特就任总理、黄仁勋众院情报委员会听证、11 月 CPI 与美股大跌、FBI 数据泄露指控为重大话题；停摆线有实质新进展。需注意：第 1 条 10 月 7 日调查委员会成立时间，半岛电视台称「第一周」，卫报称「两周内」；第 3 条股市跌幅仅来自卫报；第 5 条塔甘罗格伤亡数字来自俄罗斯地方官员，BBC 表示无法核实双方关于袭击目标的说法；第 6 条目前只有 TechCrunch 一篇报道，指控来自民主党议员。本窗口之后关注：12/11（周五）参院对临时拨款法案的表决、12/11 美东时间 23:59 政府拨款到期、12/17 商务部长卢特尼克参院银行委员会听证、以色列明年初年度预算。",
+  "vsYesterday": "新话题：FBI 数据泄露——众院司法委员会民主党首席成员拉斯金称 9 月 FBI 遭黑客攻击导致至少 10 万人个人信息被盗，并指责局长帕特尔掩盖 11 月 NCIC 泄露。续报：以色列线——议会以 58 对 50 通过对艾森科特政府的信任投票，11 人弃权，艾森科特就任总理，内塔尼亚胡下台并誓言推翻新政府；英伟达线——黄仁勋出席众院情报委员会闭门听证，书面证词中道歉并首次确认过去持有安全许可，宣布对区域云服务商保留 AI 系统所有权的新销售模式，多名议员会后仍不满意；美国经济线——11 月 CPI 同比 3.7% 符合预期，美股周四大幅下跌，Nscale 因融资问题暂停为 Anthropic 建设的西弗吉尼亚数据中心；停摆线——图恩表示参院将于周五表决众院通过的临时拨款法案，众院以 213 比 208 通过第四项伊朗战争权力决议，并以 197 比 224 否决推进包含芯片出口管制条款的国防授权法案；俄乌线——普京在年终记者会上称夺取顿巴斯「不可避免」，塔甘罗格遭乌克兰袭击造成 14 人死亡。列入索引：加拿大总理卡尼宣布建立加拿大首个对外情报机构；英国禁止所有厄立特里亚公民赴英访问；《时代》周刊评选 Anthropic 首席执行官达里奥·阿莫代伊为 2026 年度人物；帕兰提尔 NHS 数据合同成本增至三倍、达 5.7 亿英镑；澳大利亚总检察长部门遭网络攻击；新加坡樟宜机场遭黑客攻击，170 万名旅客数据被盗；特朗普被 FBI 授予「荣誉特工」称号；中国在航展上展示蜂群无人机、无人隐身战斗机和机器人士兵等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：中东/以色列政治",
+      "title": "以色列议会周四以 58 票赞成、50 票反对通过对前国防军总参谋长加迪·艾森科特（Gadi Eisenkot）新政府的信任投票，11 名议员弃权，内塔尼亚胡被赶下台；艾森科特随即宣誓就任以色列总理，领导一个少数派联合政府。他承诺「结束 10 月 7 日、撕裂与分裂的篇章」，并设立国家调查委员会调查 10 月 7 日袭击；内塔尼亚胡称这是一个「欺诈和谎言的政府」，誓言将其推翻",
+      "facts": [
+        "投票结果：以色列议会（Knesset）周四就艾森科特新政府举行信任投票，58 票赞成、50 票反对，11 人弃权、1 人缺席（半岛电视台；BBC 同样给出 58 对 50、11 人弃权）。58 票未达到 120 席中的 61 席多数，因此艾森科特领导的是少数派政府（BBC）。投票后艾森科特及其内阁立即宣誓就职（半岛电视台）。",
+        "阿拉伯裔政党的作用：卫报称，艾森科特得到巴勒斯坦裔主导的「联合阿拉伯名单」（Ra'am，由曼苏尔·阿巴斯领导）8 名议员支持，该党预计未来几天加入政府；另一个巴勒斯坦裔主导的联盟「联合名单」（Joint List）弃权。半岛电视台援引联合名单资深成员、议会副议长艾哈迈德·提比的话说：「扭转局面的正是弃权票」。半岛电视台称，10 月 27 日选举中内塔尼亚胡阵营获 53 席，艾森科特领导的反对派阵营获 48 席（其中艾森科特的「雅沙尔」党 21 席），阿拉伯裔主导政党合计 19 席。卫报称艾森科特自己党内有一名议员在其就职前投了反对票。",
+        "内阁：艾森科特告诉议会，他本人兼任内政部长，阿维格多·利伯曼任国防部长，亚伊尔·戈兰任国家安全部长，亚伊尔·拉皮德任外交部长（半岛电视台）。",
+        "艾森科特的表态：他说「以色列需要新的领导层，结束 10 月 7 日、撕裂与分裂的篇章，开启以色列历史的新篇章」（卫报、BBC）。他谴责近期针对以色列阿拉伯裔公民的「丑陋攻击」，并承诺为所有公民执政（卫报、半岛电视台）。BBC 称他表示将致力于落实特朗普结束加沙战争的 20 点和平计划，并旨在瓦解哈马斯；半岛电视台称他说「战争前线仍未关闭」，承诺阻止伊朗获得核能力，并表示看不到重启美以对伊朗打击的迫切需要，而内塔尼亚胡一直在游说重启。半岛电视台称艾森科特曾说两国方案的原则「是一个错误」。",
+        "调查委员会：BBC 称其关键政策之一是设立国家调查委员会，调查 2023 年 10 月 7 日哈马斯主导的袭击前的安全失误；半岛电视台称艾森科特说将「在第一周」成立该委员会；卫报称新政府将在两周内设立，并预计一年内获得中期报告，内塔尼亚胡此前坚决抵制此类调查。",
+        "内塔尼亚胡的回应：内塔尼亚胡称艾森科特的联盟是「欺诈和谎言的政府」，并说「我将领导你们每天与这个糟糕、危险的左翼政府斗争，把它推翻，靠上帝的帮助，这会比你们想象的早得多」（BBC）。卫报称他在卸任前最后一次讲话中说艾森科特的目标是「消灭犹太国家」。内塔尼亚胡与其阵营唱完国歌后离开会场（半岛电视台）。卫报称这是内塔尼亚胡第三次被赶下总理位置（此前为 1999 年和 2021 年）。",
+        "国际反应：特朗普在白宫对记者说「我和他有过多次谈话。我认为他会很出色」（卫报）。英国首相安迪·伯纳姆（Andy Burnham）说「现在是变革的时候，也是英以关系新阶段的开始」，并希望这一时刻有助于「重振两国方案」；法国总统马克龙致以「热烈祝贺」；欧洲理事会主席科斯塔期待讨论欧以关系；巴勒斯坦权力机构副主席侯赛因·谢赫说期待在以色列找到「真正的伙伴」，以两国方案为基础缔造「勇者的和平」（卫报、BBC）。哈马斯称新政府的组建没有改变以色列的「定居殖民性质」（半岛电视台）。",
+        "前景：BBC 称联合政府的计划包括打击定居者暴力、遏制非法定居点前哨的措施，但联合政府宣言中没有提到巴勒斯坦国；BBC 援引《国土报》称联合政府将致力于「加强」约旦河西岸的犹太定居点。BBC 指出，作为少数派政府，它依赖阿拉伯裔主导政党的支持；极端正统派免服兵役等议题可能分裂联合政府，明年初的年度预算若无法通过会自动导致政府倒台。BBC 援引宪法学教授苏珊·纳沃特称，反对派不能仅靠投反对票罢免艾森科特，内塔尼亚胡需要说服至少 61 名议员支持一个替代政府。"
+      ],
+      "readingA": "支持变革的一方会把这次投票视为选民在 10 月 27 日大选后对内塔尼亚胡及其极右翼盟友的否定：一个横跨左右、包括从内塔尼亚胡阵营出走的极端正统派的联合政府，承诺设立 10 月 7 日调查委员会、打击定居者暴力、修复国际关系；英国、法国、欧盟和巴勒斯坦权力机构都表达了对「新篇章」的期待。",
+      "readingB": "持怀疑态度的一方会指出：58 票未过半数，政府依赖阿拉伯裔政党的外部支持；联合政府内部矛盾很多，宣言中没有巴勒斯坦国，艾森科特本人支持约旦河西岸定居点并曾称两国方案原则是「错误」，对加沙和伊朗的基本立场（瓦解哈马斯、阻止伊朗获得核武）没有改变；半岛电视台援引的分析人士认为，对巴勒斯坦人而言政策未必会根本改变。2021 年取代内塔尼亚胡的联合政府只维持了一年。",
+      "disagree": "分歧在于：艾森科特政府是否会带来对巴勒斯坦人和地区局势的实质政策变化，还是主要是语气和外交方式的转变；以及这个少数派联合政府能否撑过明年初的预算和内塔尼亚胡的持续施压。",
+      "synthesis": "可确认：议会以 58 对 50 通过对艾森科特政府的信任投票，11 人弃权；艾森科特就任总理，内塔尼亚胡下台并誓言推翻新政府；艾森科特承诺设立 10 月 7 日调查委员会、修复以色列的国际地位；特朗普、英国、法国、欧盟领导人表示祝贺。",
+      "unknown": "联合阿拉伯名单是否以及何时正式加入政府；10 月 7 日调查委员会的确切成立时间（「第一周」还是「两周内」）；新政府对加沙、约旦河西岸定居者和伊朗的具体政策；明年初预算能否通过。",
+      "confidence": "高：卫报、BBC、半岛电视台对投票结果（58 对 50、11 人弃权）和宣誓就职一致。调查委员会成立时间的表述不同（半岛电视台「第一周」，卫报「两周内」）。",
+      "sources": [
+        {
+          "label": "卫报：艾森科特宣誓就任以色列总理，取代内塔尼亚胡",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+        },
+        {
+          "label": "BBC：艾森科特赢得信任投票，内塔尼亚胡被赶下台",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+        },
+        {
+          "label": "半岛电视台：艾森科特成为以色列新总理，取代内塔尼亚胡",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "label": "BBC：艾森科特成为以色列新总理，可能带来哪些改变",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：科技/AI与中美",
+      "title": "英伟达首席执行官黄仁勋周四出席众议院情报委员会闭门听证，在准备好的书面证词中为与被怀疑是中国间谍的 Alice Huang 的婚外情及其设备处理方式道歉，并首次确认自己过去持有安全许可；他宣布英伟达将改变对「区域云服务商」的销售模式，由英伟达保留所供 AI 系统的所有权并追踪其位置和使用方。多名两党议员会后表示仍不满意，共和党众议员帕特·法伦说「我认为他不应该当首席执行官」",
+      "facts": [
+        "听证：黄仁勋周四在众议院情报委员会的闭门、机密听证会上作证；NPR 称听证会持续两个半小时，这是他本月第三次出席国会听证。卫报称这是他上周以来出席的第四个政府委员会。",
+        "书面证词：黄仁勋写道：「我与 Alice Huang 的婚外情是一个严重的个人错误。它也反映出在安全方面判断不佳。我对设备的处理也是如此。我没有像英伟达这样公司的领导者必须做到的那样保护它们。我没有看到它们被入侵的证据，但这不是标准。」（CNBC、The Verge 引述证词全文）",
+        "安全许可：黄仁勋说「过去，我持有安全许可。我正在与团队一起了解它们是如何获得和维持的」（The Verge 刊出的证词全文）。CNBC 称这是他首次确认过去持有安全许可；众院外交委员会民主党首席成员米克斯 12 月 4 日曾说黄仁勋直到 11 月一直持有顶级机密许可。",
+        "芯片流向中国：黄仁勋写道：「最近的报道似乎证实，令人遗憾的是，英伟达芯片已被转移到中国……这种复杂性解释了转移如何发生，但不能成为借口。」（The Verge）",
+        "销售模式变化：英伟达计划对区域云服务商采用「端到端合规商业模式」：「英伟达将提供完整、集成的计算机系统，并在其整个使用寿命内保留所有权，使我们能够了解每套系统在哪里、由谁使用。」措施包括定期实地检查、用于核实 GPU 身份和位置的 Fleet Intelligence 软件；云服务商须向英伟达披露最终用户，并在提供访问前取得所需的美国商务部许可。黄仁勋说：「如果这一模式早已到位，就能解决围绕 Megaspeed 提出的转移问题：云服务商无法转售它不拥有的系统。」他还说，从现在起并与美国政府协调，英伟达最新一代 Vera Rubin 芯片只在这一框架下提供给区域云服务商（The Verge 刊出的证词全文、TechCrunch、BBC）。",
+        "议员反应：共和党众议员帕特·法伦说「我对他的回答感到难过」「我认为他不应该当首席执行官」（CNBC、NPR）；共和党众议员丹·克伦肖说「我原本希望出来后不那么担心，但我并没有」；情报委员会民主党首席成员吉姆·海姆斯说「我们仍然不知道 Alice Huang 到底是谁」，并称整个事件是「反情报灾难」和「大规模反情报失败」，同时指出政府在是否希望这些芯片进入中国的问题上「发出极其混乱的信号」（CNBC、NPR）。委员会主席里克·克劳福德称听证成功，但「对他无法回答一些问题感到失望」（CNBC）。民主党众议员杰森·克劳说特朗普政府缺乏回应是「最令人震惊的方面之一」（NPR）。",
+        "影响估计：咨询公司 Gartner 的古普塔对 NPR 说，英伟达「想做得过头、格外谨慎」；他估计改为向部分客户供应整机可能影响英伟达截至 10 月季度 1,158 亿美元营收中的 50 亿至 70 亿美元。",
+        "后续：TechCrunch 称参议员马克·沃纳已表示希望 1 月再次传唤黄仁勋；BBC 称议员们正在考虑明年向英伟达董事会发出传票。商务部长卢特尼克定于 12 月 17 日出席参院银行委员会听证（NPR、BBC）。中国此前否认 Alice Huang 是间谍的说法（BBC）。"
+      ],
+      "readingA": "批评者会认为：黄仁勋的道歉和销售模式改革来得太晚，而且听证会后多名两党议员仍说没有得到关键答案，例如 Alice Huang 的身份、黄仁勋过去接触过哪些机密；法伦甚至公开质疑他是否适合继续担任首席执行官。从这一角度看，书面道歉不能替代对已知问题的回答。",
+      "readingB": "另一种解读是：英伟达正在用可执行的商业模式变化回应指控——保留系统所有权、实地检查、披露最终用户和许可要求，并且最新一代芯片立即适用；Gartner 分析师认为这对英伟达是「小风险」，但可能对整个芯片行业和中国获取算力产生更大影响。海姆斯也把责任部分归于政府发出的「混乱信号」。",
+      "disagree": "分歧在于：新销售模式能否真正阻止芯片流向中国，以及黄仁勋的道歉是否代表承担责任，还是在回避关于他本人知情程度和安全许可的问题；政府的出口政策摇摆在多大程度上促成了这一问题。",
+      "synthesis": "可确认：黄仁勋在众院情报委员会闭门听证的书面证词中道歉，首次确认过去持有安全许可，承认报道显示芯片被转移到中国，并宣布对区域云服务商保留系统所有权的新模式；多名两党议员会后表示仍有疑问。",
+      "unknown": "黄仁勋目前是否仍持有安全许可、过去接触过哪些机密；Alice Huang 的身份和与中国情报机构的关系；新模式何时全面实施、是否适用于现有部署；SEC、司法部、商务部调查的结果。",
+      "confidence": "高：CNBC、NPR、BBC、卫报、TechCrunch、The Verge 对证词内容和议员反应一致；The Verge 刊出了证词全文。",
+      "sources": [
+        {
+          "label": "卫报：黄仁勋在众院情报委员会作证时表示遗憾",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+        },
+        {
+          "label": "CNBC：闭门听证后议员批评英伟达首席执行官黄仁勋",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
+        {
+          "label": "NPR：听证后议员称英伟达丑闻是「反情报灾难」",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+        },
+        {
+          "label": "BBC：黄仁勋称英伟达将在走私担忧下改革芯片销售模式",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+        },
+        {
+          "label": "TechCrunch：黄仁勋阻止英伟达芯片转移的计划",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "label": "The Verge：黄仁勋称英伟达将「保留所有权」以打击芯片走私（含证词全文）",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：美国经济/AI市场",
+      "title": "美国 11 月消费者价格指数（CPI）环比下降 0.1%，同比上涨 3.7%，剔除食品和能源的核心 CPI 同比 2.9%，均符合预期；同日美股大跌，标普 500 指数下跌 2.9%，纳斯达克下跌 3.03%，道琼斯下跌 3.1%、超过 1,500 点。卫报称投资者尤其受到英伟达支持的数据中心建设商 Nscale 因融资困难暂停为 Anthropic 建设的西弗吉尼亚项目的消息冲击",
+      "facts": [
+        "CPI：美国劳工统计局周四公布，11 月 CPI 环比下降 0.1%，同比上涨 3.7%，两项均符合道琼斯调查的预期；核心 CPI 环比上涨 0.2%，同比 2.9%，也符合预期（CNBC）。10 月整体 CPI 曾环比上涨 0.4%，核心环比上涨 0.3%（CNBC）。",
+        "分项：能源价格环比下降 4.6%，其中汽油下降 8.6%，是整体价格下降的主要原因；食品指数环比上涨 0.5%，其中西红柿环比上涨 11.5%；住房成本环比上涨 0.4%，同比 3.7%（CNBC）。卫报称食品杂货价格同比上涨 3.1%，为六个月来最快；剔除住房、食品和能源的「超级核心」通胀同比 3.8%，为 2025 年 1 月以来最高；物价涨幅连续第八个月超过工资涨幅。CNBC 称计算机软件及配件价格同比上涨 25.4%。",
+        "股市：卫报称周四标普 500 指数下跌 2.9%，道琼斯收跌 3.1%、超过 1,500 点，纳斯达克下跌 3.03%，是过去六个月最糟的交易日之一。CNBC 称周四股市在 CPI 公布后下跌，国债收益率涨跌不一。",
+        "Nscale：英国的 AI 数据中心公司 Nscale 周三表示，将对西弗吉尼亚的「Monarch Compute Campus」进行「有序缩减」，以争取时间「解决项目融资」，融资预计在 2027 年第一季度完成（卫报）。TechCrunch 称该项目规模为 8 吉瓦，Nscale 原计划把初期 1.38 吉瓦容量的约三分之一提供给 Anthropic；Anthropic 8 月表示将花费最多 450 亿美元使用该站点。Nscale 称「当前市场状况使其需要更多时间」；该公司原计划 11 月上市，已推迟到明年（TechCrunch）。",
+        "融资背景：卫报称，Nscale 在 11 月向美国证券交易委员会提交的文件中说，9 月已同意从英伟达获得 10 亿美元贷款，并预计再获得 10 亿美元，但第二笔尚未到位；几个月前微软放弃了租用 Nscale 在英国埃塞克斯建设的「超级计算机」容量的合同。卫报称英伟达股价过去三个月下跌约 40%。TechCrunch 称英伟达周三在延迟提交的季度报告中表示，neocloud 合作伙伴「已经并且可能继续经历计划融资的延迟或变化」。",
+        "neocloud 股票：CNBC 称 CoreWeave 和 Nebius 周四分别下跌 5% 和 9%，CoreWeave 较 5 月高点下跌 70%。",
+        "利率背景：美联储周三一致决定加息 0.25 个百分点，并暗示 2027 年至少再加息两次（CNBC）。CNBC 称 CME FedWatch 显示市场对 1 月再次加息的预期约为 80%。特朗普周四对记者说，他对周三的决定感到失望，并称美联储主席沃什「不想对抗理事会」（卫报、CNBC 标题）。卫报称 30 年期抵押贷款利率为 7.21%，比一年前高约一个百分点。"
+      ],
+      "readingA": "一种解读是：市场下跌反映的是对 AI 建设融资链的担忧。Nscale 暂停 Anthropic 项目，叠加英伟达自身的丑闻和调查，使投资者担心依赖英伟达担保和融资的数据中心建设商能否按时盈利还债；利率上升进一步增加了这些高负债公司的成本。",
+      "readingB": "另一种解读是：通胀数据本身符合预期，11 月整体价格因能源下降而环比回落，股市下跌更多是加息后利率前景与估值的重新定价。但核心通胀仍接近 3%，超级核心通胀升至 3.8%，物价连续八个月跑赢工资，说明通胀压力并未消除，美联储短期内没有放松的理由。",
+      "disagree": "分歧在于：周四的大跌主要是 AI 投资泡沫和融资风险的信号，还是高利率环境下的市场调整；以及 11 月能源价格下降带来的环比回落能否持续，还是核心通胀仍会推动美联储在 1 月再次加息。",
+      "synthesis": "可确认：11 月 CPI 环比下降 0.1%、同比 3.7%，核心同比 2.9%，符合预期；周四标普 500 跌 2.9%、纳斯达克跌 3.03%；Nscale 因融资问题暂停西弗吉尼亚 Anthropic 数据中心的建设，预计 2027 年第一季度完成融资。",
+      "unknown": "Nscale 能否在 2027 年第一季度完成融资并复工；英伟达是否会提供第二笔 10 亿美元贷款；美联储 1 月是否加息；股市下跌是否会延续。",
+      "confidence": "较高：CNBC 与卫报对 CPI 同比 3.7% 一致；股市跌幅仅来自卫报。Nscale 暂停的时间，卫报称周三宣布。",
+      "sources": [
+        {
+          "label": "CNBC：美国 11 月消费者价格下降，但年率仍为 3.7%",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "label": "卫报：美股因 AI 过度支出和更高利率的担忧大跌",
+          "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+        },
+        {
+          "label": "卫报：英国公司 Nscale 因融资压力暂停 Anthropic 数据中心工程",
+          "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+        },
+        {
+          "label": "TechCrunch：英伟达紧缩之际，Nscale 的 Anthropic 数据中心暂停",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        },
+        {
+          "label": "CNBC：处于 AI 崩跌中心的股票出现裂痕",
+          "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html"
+        },
+        {
+          "label": "NPR：尽管汽油价格下降，11 月通胀仍高企在 3.7%",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：美国政治/拨款与伊朗战争",
+      "title": "参议院多数党领袖图恩周四表示，参院将于周五就众院通过的、把政府拨款延长至 3 月 19 日的临时拨款法案进行表决，放弃此前把拨款与国防授权法案等捆绑的「超级法案」；政府拨款周五（12/11）午夜到期。同日众议院以 213 比 208 通过第四项旨在结束伊朗战争的战争权力决议，并以 197 比 224 否决推进包含芯片出口管制条款的国防授权法案",
+      "facts": [
+        "拨款：参院多数党领袖图恩周四说「我们打手里拿到的牌，我们会让政府保持运转。所以我们会设法推进它，争取明天完成」（CBS）。《纽约时报》称，图恩周四作出让步，表示参院将于周五就众院通过的临时拨款法案进行表决；该法案周三以 344 比 74 在众院通过，把大多数机构的拨款按现有水平延长至 3 月 19 日。参院拨款委员会民主党首席成员帕蒂·默里说「时间不多了，没有任何理由让哪怕短暂的停摆发生」（《纽约时报》）。",
+        "「超级法案」：图恩原本希望把年度国防政策法案、多年期农业法案和一项伊朗战争紧急拨款等纳入大型年底一揽子方案；周三晚参院推进该方案的程序性投票失败（《纽约时报》、CNBC）。Roll Call 称该投票为 45 比 50，距离所需的 60 票差 15 票，民主党此前要求停止为对伊朗的进攻性军事打击和海上封锁提供资金。CNN 称图恩警告，这些其他优先事项不再与拨款捆绑后，参院年底前通过它们会困难得多。",
+        "特朗普：特朗普周四对记者说「我想我们会避免停摆」「没有人想要停摆」（CNN、CBS）。",
+        "战争权力决议：众议院周四以 213 比 208 通过由共和党众议员托马斯·马西提出的伊朗战争权力决议，所有民主党人和四名共和党人投了赞成票，另外三名共和党人为宾夕法尼亚州的布赖恩·菲茨帕特里克、南卡罗来纳州的南希·梅斯和俄亥俄州的沃伦·戴维森（卫报）。这是众院第四次通过此类决议；此前三项中有一项在参院通过，但特朗普至今未予理会。卫报称自 2 月特朗普与以色列一起攻击伊朗以来，已有 23 名美军人员死亡。",
+        "国防授权法案：众议院周四以 197 比 224 否决推进年度国防授权法案（NDAA）（CNBC）。CNBC 称该法案包含 MATCH 法案、AI Overwatch 法案和 Chip Security 法案三项出口管制法案的内容，将对 AI 芯片、芯片制造设备和远程访问算力施加新限制；众参两院周二晚公布了不同版本的 NDAA。众院军事委员会民主党首席成员亚当·史密斯说「即使我们通过了，我们也没有走上通过 NDAA 的道路，没有明确的前进路径」。本届国会将于 1 月 3 日结束（CNBC）。",
+        "众院混乱：卫报称，战争权力决议通过当天，众院共和党内部争斗阻止了为推进国防政策法案、一项关键监控法律续期和一项大学体育监管法案铺路的程序性动议。"
+      ],
+      "readingA": "一种解读是：国会正在避免停摆，但以推迟决策为代价。参院转向众院的临时拨款，意味着停摆风险下降，但国防授权法案、农业法案和监控法律续期等事项被推迟到明年新国会；众院否决推进 NDAA，使加强 AI 芯片出口管制的立法在今年通过的希望下降。",
+      "readingB": "另一种解读是：国会内部的分裂正在公开化。众院第四次通过战争权力决议，显示部分共和党人也愿意在中期选举后公开反对伊朗战争，尽管决议此前被特朗普忽视；民主党在参院以伊朗战争拨款为条件阻挠「超级法案」，把对外战争与政府拨款联系在一起。",
+      "disagree": "分歧在于：转向临时拨款是务实避免停摆，还是把重大立法问题推给明年；战争权力决议是有实质约束力的国会表态，还是主要是象征性的谴责；芯片出口管制条款能否在本届国会结束前找到其他途径通过。",
+      "synthesis": "可确认：图恩表示参院将于周五表决众院的临时拨款法案（延长至 3 月 19 日）；众院以 213 比 208 通过伊朗战争权力决议；众院以 197 比 224 否决推进 NDAA。拨款于 12/11 美东时间 23:59 到期。",
+      "unknown": "参院周五是否通过临时拨款、特朗普是否签署；国防授权法案、农业法案和监控法律续期的去向；参院是否会审议众院通过的战争权力决议。",
+      "confidence": "较高：拨款进展来自《纽约时报》、CBS、CNN、华盛顿邮报和 Roll Call 的报道摘要，内容一致；战争权力决议来自卫报；NDAA 投票来自 CNBC。",
+      "sources": [
+        {
+          "label": "《纽约时报》：参院计划就临时拨款法案表决，停摆威胁减弱",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
+        },
+        {
+          "label": "CBS：图恩称参院将就众院拨款法案表决以避免停摆",
+          "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+        },
+        {
+          "label": "CNN：参院预计表决以避免政府停摆",
+          "url": "https://www.cnn.com/2026/12/10/politics/senate-vote-government-shutdown"
+        },
+        {
+          "label": "卫报：美国众院通过第四项战争权力决议，试图结束伊朗战争",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution"
+        },
+        {
+          "label": "CNBC：众院未能推进国防授权法案，芯片出口管制法案陷入困境",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        },
+        {
+          "label": "Roll Call：参院转向众院拨款法案，停摆风险下降",
+          "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：俄乌战争",
+      "title": "俄罗斯总统普京周四在年度电视直播的年终记者会和民众连线节目中称，乌克兰东部顿巴斯的「解放」是「不可避免的」，并说「我们将继续下去，直到我们都取得胜利」；他表示如果西方停止支持基辅，「冲突将在几个月内结束」。前一天，乌克兰无人机袭击俄罗斯南部城市塔甘罗格，当地官员称 14 人死亡、9 人失踪、69 人住院；乌克兰军方称目标是生产作战无人机的工厂",
+      "facts": [
+        "普京的表态：BBC 称普京在周四的节目中说战争节奏正在「加快」，夺取东部顿巴斯「不可避免」；他说「如果西方赞助者停止支持（基辅），冲突将在几个月内结束」，并称「我们的部队继续向前推进。一旦我们完成这一点，解放了领土，我们将决定下一步，并考虑在此背景下可以达成什么样的协议」。NPR 称普京宣布俄军掌握战场「战略主动权」。",
+        "领土说法：普京称今年乌克兰在东部顿涅茨克地区的控制范围从 18% 降至 8%，顿巴斯其余地区完全在俄罗斯手中；BBC 称独立估计显示乌克兰仍控制顿涅茨克约 20%，今年俄罗斯的推进远比其军方所说的慢。BBC 称前线长约 1,000 至 1,200 公里，今年沿线变化不大。",
+        "核威慑与西方：普京称俄罗斯的核潜力是「所有北约国家加起来的总和」的许多倍，并说北约盟国在用远程核武器或新运载系统威胁俄罗斯之前应「比较实际能力」，「我们无意攻击欧洲」（BBC）。NPR 称普京特别指出俄罗斯的战术核武器库远超北约。普京表示将加强加里宁格勒的防御。",
+        "伪造通话记录：BBC 和 NPR 称，普京在节目开始时被问及一份据称是英国首相伯纳姆与法国总统马克龙通话的记录，两国领导人已在联合声明中「强烈」否认，但普京称他们的否认「半心半意」。",
+        "美国：普京说俄罗斯准备与美国建立更密切的关系，但「球在美国一边」；他透露特朗普最近要求莫斯科不要把可口可乐在俄罗斯的资产置于外部管理，「我们同意了」（BBC）。",
+        "塔甘罗格：BBC 称，罗斯托夫州州长斯柳萨尔周四说，周三乌克兰对塔甘罗格的袭击已造成 14 人死亡，另有 9 人失踪、69 人住院，这是开战以来乌克兰对俄罗斯最致命的袭击之一。乌克兰军方称目标是 Altant-Aero 无人机工厂，该厂「开发并生产作战无人机」。俄罗斯方面称多处私人住宅、商业场所和车辆受损，还有塔甘罗格机械学院的一栋教学楼和一家商业设备厂的车间受损。BBC 称无法核实双方说法。BBC 称这是自 2022 年以来乌克兰对俄罗斯最致命的袭击之一；2023 年底乌克兰炮击边境城市别尔哥罗德造成 25 人死亡。",
+        "平民伤亡：BBC 援引联合国数据称，今年乌克兰已有超过 3,000 名平民被打死，是 2022 年以来最多。"
+      ],
+      "readingA": "一种解读是：普京在年终节目中继续释放强硬信号，把战争结束的条件与西方停止援助挂钩，并以核优势警告欧洲，显示莫斯科并不打算在近期接受停火；他对顿涅茨克控制范围的说法与独立估计不符，意在向国内展示进展。",
+      "readingB": "另一种解读是：乌克兰的远程打击能力正在增强，塔甘罗格袭击显示乌克兰能够深入俄罗斯境内打击军事生产目标；与此同时，节目中有民众询问战争何时结束、阵亡士兵家属提出抚恤问题，说明战争对俄罗斯社会的压力在上升。",
+      "disagree": "分歧在于：普京关于战场进展的说法是否可信；塔甘罗格袭击是对军事目标的打击还是造成大量平民伤亡的攻击（双方说法不同，BBC 无法核实）；以及俄罗斯是否有意在近期谈判。",
+      "synthesis": "可确认：普京在年终记者会上称夺取顿巴斯「不可避免」，称西方停止援助后冲突可在几个月内结束，并强调俄罗斯核优势；俄罗斯地方官员称塔甘罗格遇袭造成 14 人死亡，乌克兰称目标是无人机工厂。",
+      "unknown": "塔甘罗格遇袭的确切目标与平民伤亡原因；顿涅茨克前线的实际控制线；俄罗斯是否会因西方援助变化调整谈判立场。",
+      "confidence": "较高：BBC 和 NPR 对普京表态一致；塔甘罗格伤亡数字来自俄罗斯地方官员，仅 BBC 报道，BBC 表示无法核实双方关于目标的说法。",
+      "sources": [
+        {
+          "label": "BBC：普京称征服乌克兰东部「不可避免」，俄罗斯人询问战争何时结束",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+        },
+        {
+          "label": "NPR：普京在年终记者会上夸耀俄罗斯在乌克兰的地位和核武库",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "label": "BBC：乌克兰对俄罗斯塔甘罗格的袭击造成 14 人死亡，当局称",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：美国/网络安全",
+      "title": "美国众议院司法委员会民主党首席成员杰米·拉斯金周四说，9 月针对联邦调查局（FBI）的网络攻击使黑客窃取了至少 10 万人的个人信息，包括白宫工作人员、联邦法官、国会工作人员和 FBI 特工的安全许可档案；他指责 FBI 局长卡什·帕特尔「掩盖」11 月针对全国犯罪信息中心（NCIC）的第二次数据泄露，并要求帕特尔就这些泄露事件作证。FBI 发言人表示该局在法定期限前通知了国会",
+      "facts": [
+        "指控：TechCrunch 称，拉斯金周四说 9 月对 FBI 的网络攻击使黑客窃取了至少 10 万人的个人信息，被盗数据包括白宫工作人员、联邦法官、国会工作人员和 FBI 特工的安全许可档案。",
+        "第二次泄露：拉斯金称，11 月针对 FBI 运行的全国犯罪信息中心（NCIC）的第二次泄露从未被正式披露；该数据库包含超过 1,800 万条人员和失踪儿童记录，供执法部门和联邦检察官使用。拉斯金说司法委员会「获得的信息表明，FBI 局长卡什·帕特尔告诉 FBI 人员，对 11 月 FBI 全国犯罪数据库泄露事件的调查不要留下任何书面记录」，并称这是「掩盖」（TechCrunch）。",
+        "攻击方式：TechCrunch 称，ShinyHunters 黑客和勒索组织利用 FBI 招聘门户网站上一个未修补的漏洞窃取了 10 万份人员记录，数据据称包括姓名、地址、职位和社会安全号码；黑客此前告诉 TechCrunch，他们不是索要赎金，而是要求 FBI 更正其发布的关于该组织的所谓不实信息。",
+        "FBI 回应：FBI 发言人让 TechCrunch 参阅该局的一条推文，其中称 FBI 在法定期限前通知了国会。",
+        "背景：TechCrunch 称，拉斯金的信引用了 TechCrunch 的报道，称未修补的服务器是特朗普政府削减美国网络防御（包括美国网络安全机构 CISA 的裁员）背景下「一连串失败」之一。"
+      ],
+      "readingA": "批评者会认为：FBI 招聘门户存在未修补的漏洞，导致大量敏感人员信息被盗，而第二次涉及全国犯罪数据库的泄露据称未被正式披露，局长被指要求不留书面记录；这反映出联邦网络安全能力被削减后的系统性弱点，需要国会监督和局长作证。",
+      "readingB": "另一种解读是：这些指控主要来自反对党议员拉斯金，目前是单方面说法；FBI 表示已在法定期限前通知国会，而 11 月泄露的范围、是否需要披露以及帕特尔是否下达过相关指示，都尚未得到独立证实。",
+      "disagree": "分歧在于：FBI 是否隐瞒了 11 月 NCIC 泄露，以及帕特尔是否要求调查不留书面记录；被盗的安全许可档案会带来多大的实际风险。",
+      "synthesis": "可确认：拉斯金公开表示 9 月 FBI 遭黑客攻击导致至少 10 万人的个人信息被盗，并指责帕特尔掩盖 11 月 NCIC 泄露；FBI 回应称已在法定期限前通知国会。",
+      "unknown": "11 月 NCIC 泄露的具体情况和影响范围；帕特尔是否作出过相关指示；被盗数据是否已被公开或滥用；司法委员会是否会传唤帕特尔作证。",
+      "confidence": "中：目前只有 TechCrunch 一篇报道，指控来自民主党议员，FBI 的回应有限。",
+      "sources": [
+        {
+          "label": "TechCrunch：议员称 FBI 数据泄露暴露 10 万人的个人信息",
+          "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Cost of Palantir’s NHS data contract triples to £570m",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office"
+    },
+    {
+      "n": 2,
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+    },
+    {
+      "n": 3,
+      "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+    },
+    {
+      "n": 4,
+      "title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution"
+    },
+    {
+      "n": 5,
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go"
+    },
+    {
+      "n": 6,
+      "title": "Trump awarded honorary FBI agent title despite felony convictions",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226"
+    },
+    {
+      "n": 7,
+      "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings"
+    },
+    {
+      "n": 8,
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+    },
+    {
+      "n": 9,
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
+    },
+    {
+      "n": 10,
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
+    },
+    {
+      "n": 11,
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+    },
+    {
+      "n": 12,
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
+    },
+    {
+      "n": 13,
+      "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar"
+    },
+    {
+      "n": 14,
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "n": 15,
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+    },
+    {
+      "n": 16,
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+    },
+    {
+      "n": 17,
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    },
+    {
+      "n": 18,
+      "title": "Why is the UK blocking visitor visas for Eritreans?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans"
+    },
+    {
+      "n": 19,
+      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize"
+    },
+    {
+      "n": 20,
+      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+    },
+    {
+      "n": 21,
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "n": 22,
+      "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+    },
+    {
+      "n": 23,
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister"
+    },
+    {
+      "n": 24,
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo"
+    },
+    {
+      "n": 25,
+      "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques"
+    },
+    {
+      "n": 26,
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+    },
+    {
+      "n": 27,
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "n": 28,
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion"
+    },
+    {
+      "n": 29,
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "n": 30,
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+    },
+    {
+      "n": 31,
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "n": 32,
+      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+    },
+    {
+      "n": 33,
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    },
+    {
+      "n": 34,
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+    },
+    {
+      "n": 35,
+      "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel"
+    },
+    {
+      "n": 36,
+      "title": "Michigan auto industry under pressure from China, Southern states",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html"
+    },
+    {
+      "n": 37,
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+    },
+    {
+      "n": 38,
+      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html"
+    },
+    {
+      "n": 39,
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po"
+    },
+    {
+      "n": 40,
+      "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+    },
+    {
+      "n": 41,
+      "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot"
+    },
+    {
+      "n": 42,
+      "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+      "n": 43,
+      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go"
+    },
+    {
+      "n": 44,
+      "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+    },
+    {
+      "n": 45,
+      "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html"
+    },
+    {
+      "n": 46,
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+    },
+    {
+      "n": 47,
+      "title": "Women in Yemen face growing hardship as war rages on",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on"
+    },
+    {
+      "n": 48,
+      "title": "Palestinian teenager buried after Israel returns body held for a year",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank"
+    },
+    {
+      "n": 49,
+      "title": "UK considers extending BBC licence fee to streaming-only viewers",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers"
+    },
+    {
+      "n": 50,
+      "title": "Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing"
+    },
+    {
+      "n": 51,
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban"
+    },
+    {
+      "n": 52,
+      "title": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway"
+    },
+    {
+      "n": 53,
+      "title": "Putin’s year-end news conference: What are the key takeaways?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+    },
+    {
+      "n": 54,
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+    },
+    {
+      "n": 55,
+      "title": "US ends temporary protected status for eligible Lebanese people",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended"
+    },
+    {
+      "n": 56,
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o"
+    },
+    {
+      "n": 57,
+      "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html"
+    },
+    {
+      "n": 58,
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    },
+    {
+      "n": 59,
+      "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html"
+    },
+    {
+      "n": 60,
+      "title": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile"
+    },
+    {
+      "n": 61,
+      "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html"
+    },
+    {
+      "n": 62,
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko"
+    },
+    {
+      "n": 63,
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+    },
+    {
+      "n": 64,
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
+    },
+    {
+      "n": 65,
+      "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs"
+    },
+    {
+      "n": 66,
+      "title": "Ex-aide to California governor Gavin Newsom sentenced to 24 months for fraud",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/california-gavin-newsom-dana-williamson-sentenced-fraud"
+    },
+    {
+      "n": 67,
+      "title": "How an expired surveillance law became a defining fight in US Congress",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress"
+    },
+    {
+      "n": 68,
+      "title": "Here's the inflation breakdown for November 2026 — in one chart",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+    },
+    {
+      "n": 69,
+      "title": "What’s the impact of renewed violence in Somalia?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia"
+    },
+    {
+      "n": 70,
+      "title": "Trump seeks harsher sentences for minors after New York subway killing",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities"
+    },
+    {
+      "n": 71,
+      "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light"
+    },
+    {
+      "n": 72,
+      "title": "President Trump is now an FBI Special Agent - but what does that mean?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo"
+    },
+    {
+      "n": 73,
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+      "n": 74,
+      "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum"
+    },
+    {
+      "n": 75,
+      "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent"
+    },
+    {
+      "n": 76,
+      "title": "AOC is out. So who will represent progressives in 2028? | Panel",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/aoc-progressives-2028"
+    },
+    {
+      "n": 77,
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+    },
+    {
+      "n": 78,
+      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds"
+    },
+    {
+      "n": 79,
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+    },
+    {
+      "n": 80,
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
+    },
+    {
+      "n": 81,
+      "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"
+    },
+    {
+      "n": 82,
+      "title": "What happens if the UN is left without a leader?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader"
+    },
+    {
+      "n": 83,
+      "title": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant"
+    },
+    {
+      "n": 84,
+      "title": "Canada has been quietly building its own foreign spy service, Mark Carney says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
+    },
+    {
+      "n": 85,
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
+    },
+    {
+      "n": 86,
+      "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity"
+    },
+    {
+      "n": 87,
+      "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+    },
+    {
+      "n": 88,
+      "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html"
+    },
+    {
+      "n": 89,
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    },
+    {
+      "n": 90,
+      "title": "Cryptography for normies",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+    },
+    {
+      "n": 91,
+      "title": "Louisiana governor’s office thwarts use of John Lewis bus to get seniors to polls",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/john-lewis-voting-buses-louisiana"
+    },
+    {
+      "n": 92,
+      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+    },
+    {
+      "n": 93,
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro"
+    },
+    {
+      "n": 94,
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+    },
+    {
+      "n": 95,
+      "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz"
+    },
+    {
+      "n": 96,
+      "title": "Trump asks White House lawyers to review presidential pardon industry",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry"
+    },
+    {
+      "n": 97,
+      "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu"
+    },
+    {
+      "n": 98,
+      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+    },
+    {
+      "n": 99,
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
+    },
+    {
+      "n": 100,
+      "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html"
+    },
+    {
+      "n": 101,
+      "title": "UK life expectancy at highest-ever level but north-south divide widens",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo"
+    },
+    {
+      "n": 102,
+      "title": "How much crime is there on the New York City subway?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o"
+    },
+    {
+      "n": 103,
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    },
+    {
+      "n": 104,
+      "title": "Trump administration strips ABA's authority to accredit law schools",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools"
+    },
+    {
+      "n": 105,
+      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+    },
+    {
+      "n": 106,
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do"
+    },
+    {
+      "n": 107,
+      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+    },
+    {
+      "n": 108,
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o"
+    },
+    {
+      "n": 109,
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+    },
+    {
+      "n": 110,
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+    },
+    {
+      "n": 111,
+      "title": "Affordability stress doesn’t stay at home. Employers need to do more about it, CFP's CEO says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/financial-planning-employee-benefits.html"
+    },
+    {
+      "n": 112,
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    },
+    {
+      "n": 113,
+      "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+    },
+    {
+      "n": 114,
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "n": 115,
+      "title": "Gatwick Airport announces £7bn investment",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o"
+    },
+    {
+      "n": 116,
+      "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o"
+    },
+    {
+      "n": 117,
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo"
+    },
+    {
+      "n": 118,
+      "title": "How Nvidia has tried to influence congressional regulation",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+    },
+    {
+      "n": 119,
+      "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue"
+    },
+    {
+      "n": 120,
+      "title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb"
+    },
+    {
+      "n": 121,
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+    },
+    {
+      "n": 122,
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+    },
+    {
+      "n": 123,
+      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+    },
+    {
+      "n": 124,
+      "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding"
+    },
+    {
+      "n": 125,
+      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
+    },
+    {
+      "n": 126,
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo"
+    },
+    {
+      "n": 127,
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+    },
+    {
+      "n": 128,
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+    },
+    {
+      "n": 129,
+      "title": "Politicians approve budget 'to steady ship'",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo"
+    },
+    {
+      "n": 130,
+      "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides"
+    },
+    {
+      "n": 131,
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    },
+    {
+      "n": 132,
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/"
+    },
+    {
+      "n": 133,
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
+    {
+      "n": 134,
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+    },
+    {
+      "n": 135,
+      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo"
+    },
+    {
+      "n": 136,
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo"
+    },
+    {
+      "n": 137,
+      "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
+    },
+    {
+      "n": 138,
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+    },
+    {
+      "n": 139,
+      "title": "The Fed hiked — now all eyes are on CPI",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+    },
+    {
+      "n": 140,
+      "title": "Gina Rinehart claims victory after eldest children drop claim for mine royalties",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties"
+    },
+    {
+      "n": 141,
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+    },
+    {
+      "n": 142,
+      "title": "Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no"
+    },
+    {
+      "n": 143,
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo"
+    },
+    {
+      "n": 144,
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o"
+    },
+    {
+      "n": 145,
+      "title": "Labour party confirms its systems were hit by ‘cyber incident’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
+    },
+    {
+      "n": 146,
+      "title": "Chileans turn on far-right president who took power after election landslide",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast"
+    },
+    {
+      "n": 147,
+      "title": "Mamdani is facing off with Amazon – and Amazon is playing dirty | Steven Greenhouse",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery"
+    },
+    {
+      "n": 148,
+      "title": "Donald Trump’s ego makes finding a successor impossible | Sidney Blumenthal",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/donald-trump-ego-successor"
+    },
+    {
+      "n": 149,
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o"
+    },
+    {
+      "n": 150,
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo"
+    },
+    {
+      "n": 151,
+      "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip"
+    },
+    {
+      "n": 152,
+      "title": "What Jensen Huang's $1 Nvidia salary actually means",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo"
+    },
+    {
+      "n": 153,
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+    },
+    {
+      "n": 154,
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o"
+    },
+    {
+      "n": 155,
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo"
+    },
+    {
+      "n": 156,
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+    },
+    {
+      "n": 157,
+      "title": "TSMC’s November sales jump as AI chip demand stays strong",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+    },
+    {
+      "n": 158,
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+    },
+    {
+      "n": 159,
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+    },
+    {
+      "n": 160,
+      "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting"
+    },
+    {
+      "n": 161,
+      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo"
+    },
+    {
+      "n": 162,
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o"
+    },
+    {
+      "n": 163,
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po"
+    }
+  ]
+}
