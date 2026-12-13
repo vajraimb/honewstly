@@ -1,0 +1,837 @@
+{
+  "date": "2026-12-13",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/12 约 08:10，即 UTC 12/12 00:10）至本期（12/13 约 08:10，UTC 12/13 00:10），约 24 小时，覆盖欧美周六（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均抓取成功（卫报科技频道本次 302 跳转到 /us/technology/rss，改用 curl 默认标识跟随跳转后成功；CNBC 科技频道内容与 CNBC 头条频道重复，去重后未单独计入）。窗口内去重后共 144 条标题，其中 8 条已在此前简报索引中出现；索引再略去体育、娱乐、生活消费、个案犯罪及同一链接的重复转载等 39 条，余 97 条。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不算薄日，但周六新闻量明显少于前几期：窗口内去重标题 144 条（上期 200 条）。塞尔维亚炸药工厂爆炸、美国临时拨款最终通过并签署、特朗普与泽连斯基的紧张通话、G20 迈阿密峰会前夕、比利时首相辞职为主要话题；网络攻击潮有实质新进展，OpenAI 收入放缓为科技线报道。需注意：第 1 条伤者人数各家及不同时间点口径不一（约 1,300 至 1,772），原因尚未确定；第 2 条参院最终表决为 82 比 14，上期的 85 比 14 为程序表决，版权局条款仅见于半岛电视台；第 3 条通话细节来自《金融时报》经卫报转引；第 6 条 UKAEA 未披露原因和是否有数据泄露；第 7 条为《华尔街日报》报道经 TechCrunch 转述，属单一报道链条。半岛电视台伊朗战争直播页只抓到导语，加沙死亡人数（直播标题称 9 人）未能从正文核实，故未列入正文。本窗口之后关注：塞尔维亚 12/13 安全委员会会议后的通报、12/14–15 G20 峰会及特朗普与习近平的晚餐、比利时组阁走向、节日停火落实、UKAEA 与 Principal 系统恢复。",
+  "vsYesterday": "新话题：塞尔维亚巴里奇炸药工厂爆炸，至少 11 死、上千人受伤；G20 迈阿密峰会前夕，领导人陆续抵达，特朗普预计签署越南贸易协定并与习近平共进晚餐；比利时首相德韦弗因预算谈判破裂辞职。续报：拨款线——参院周五以 82 比 14 最终通过临时拨款法案，特朗普周六签署，停摆避免；俄乌线——《金融时报》报道特朗普在 50 分钟通话中对泽连斯基提高嗓门，敦促其「去莫斯科」；网络攻击线——英国原子能管理局确认入侵并暂停部分业务，Premier Inn、Gumtree、Jet2 等报告泄露，Woolworths 警告圣诞前供应缺口；AI 线——《华尔街日报》报道 OpenAI 11 月未达大部分收入目标。列入索引：普伊格德蒙特流亡九年后返回西班牙；德国 40 多个城市数万人抗议选择党；纽约地铁遇害华裔厨师梁杰才的家属出席全美悼念集会；Meta 拒绝与澳大利亚出版商达成新闻议价协议；副总统万斯拟敦促企业扩大利润分享以应对 AI 繁荣；加沙医生在母亲死于空袭后剖宫产救出婴儿。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新话题：欧洲/塞尔维亚爆炸",
+      "title": "塞尔维亚贝尔格莱德西南约 25 公里的巴里奇镇，国营炸药企业「第一火花」（Prva Iskra）工厂周六凌晨约 3 点发生一系列爆炸，官员称至少 11 人死亡（含一名消防员）、1,772 人受伤；15 分钟内记录到 10 多次爆燃，地震仪测得相当于 2.8 级的震动，周边几乎家家户户受损，全镇疏散。代理国防部长加希奇称不排除「蓄意破坏」，原因仍在调查；塞尔维亚宣布 12/13 起全国哀悼三天",
+      "facts": [
+        "伤亡与时间：BBC 援引地方官员称，至少 11 人死亡、1,772 人受伤；卫报直播汇总称卸任总理马楚特在记者会上说 11 人死亡、1,772 人受伤，直播结束时的汇总为「至少 11 死、超过 1,770 伤」；卫报较早的报道和内务部紧急事务部门负责人乔希奇一度给出「超过 1,600 伤」「1,642 人就医、确认 11 死」；BBC 幸存者报道称官员说「超过 1,700 伤」（BBC、卫报）。伤者人数随时间上升，各家口径不一。爆炸时间：BBC 称当地时间 03:14，卫报称约 3:00 至 3:30（北京时间约 09:00–09:30）。",
+        "爆炸规模：科学家在 15 分钟内记录到 10 多次爆燃，地面震动相当于 2.8 级地震（BBC、卫报）。乔希奇称该地区「几乎没有一栋房子没有受损」。BBC 核实的画面显示工厂正南方的房屋严重受损但仍立着；Planet Labs 在格林尼治时间 09:42 拍摄的卫星图显示厂区内多座建筑被夷平，多处仍在燃烧（BBC）。",
+        "工厂与经过：工厂总经理比奥查宁说首次爆燃似乎发生在存放「大量炸药」的地方并引发连锁反应（卫报直播）；他在另一场合说爆炸发生在「用自动化流程烘干炸药的建筑里，这个流程本应绝对安全」（卫报）。路透社资料称工厂约有 169 名员工，政府直接持股约 45.5%，属于塞尔维亚国防工业的 17 家国有企业之一（卫报直播）。金属工人工会主席马尔科维奇说工厂约有 170 名工人，爆炸时只有少数工人在厂内并受伤，工会将呼吁独立调查（卫报）。",
+        "原因调查：代理国防部长加希奇说「尚未排除蓄意破坏的可能」，当局将调查「导致这场灾难的所有情况」，并要「确立每个人的责任」（BBC、卫报）。临时总统丘皮奇周六晚敦促媒体不要猜测原因，称周日他与塞尔维亚安全委员会开会后会公布更多信息（BBC）。",
+        "应急与环境：当地宣布紧急状态，因担心再次爆炸而大规模疏散；贝尔格莱德各医院全部动员，急救中心一名医生说已收治至少 300 名伤者（卫报）。卫生部门建议工厂周边奥布雷诺瓦茨市镇的居民关窗、关闭通风设备、不要饮用当地供水；贝尔格莱德大学毒理学教授说现场监测结果「目前相当令人放心」（BBC）。中国驻塞尔维亚使馆对央视称，14 名中国公民在爆炸后接受住院治疗（卫报直播援引央视）。",
+        "背景与政治：工厂建于 1938 年，1999 年北约轰炸时遭重创，2006 年一次爆炸造成 3 名工人死亡（卫报、BBC）。BBC 塞尔维亚频道指出，10 月议会选举中大胜的「学生名单」尚未组阁，目前由落选的现任政府协调处置；临时总统兼议长丘皮奇来自「学生名单」。英国外相米利班德、马克龙、默茨和俄罗斯外交部发言人扎哈罗娃分别表示慰问或愿意提供援助（BBC）。"
+      ],
+      "readingA": "这是一起严重的工业安全事故：工厂生产 TNT 等高爆炸药，此前已有 1999 年和 2006 年的重大事故记录；厂长对「本应绝对安全」的流程的描述、工会呼吁独立调查，都指向生产安全与监管问题。塞尔维亚军工行业的安全问责也有先例可循——卫报提到 2017 年卢查尼工厂爆炸案中唯一被定罪的厂长后来获得了武契奇的赦免。",
+      "readingB": "当局自己没有排除蓄意破坏，在原因查明前下结论为时过早。塞尔维亚正处于政权交接期，落选政府与即将掌权的「学生名单」并存，加上俄、欧都迅速表态，外界对事故原因和责任的解读可能带有政治色彩；临时总统要求媒体不要猜测，说明官方也意识到这一点。",
+      "disagree": "分歧在于事件性质：工业事故、安全监管失职，还是蓄意破坏；以及在权力过渡期由谁来调查、问责是否可信。",
+      "synthesis": "可以确认的是爆炸发生在炸药工厂、造成至少 11 死和上千人受伤，周边居民区损失严重；原因目前没有任何公开结论。12/13 周日临时总统与安全委员会会面后的通报，以及后续调查是否独立，是判断性质的关键。",
+      "unknown": "爆炸的确切原因；死亡人数是否还会上升（BBC 称担心上升）；伤者最终统计；是否有污染影响；「蓄意破坏」说法有无依据。",
+      "confidence": "高（爆炸事实、地点和应急措施有 BBC、卫报、半岛电视台报道）；中（伤亡数字各家和不同时间点口径不一；原因未知）。",
+      "sources": [
+        {
+          "label": "BBC：塞尔维亚炸药工厂爆炸致 11 死、超过 1,700 伤",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+        },
+        {
+          "label": "卫报：塞尔维亚炸药工厂巨大爆炸致至少 11 人死亡",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "label": "卫报直播：塞尔维亚炸药工厂爆炸致 11 死、1,770 伤",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+        },
+        {
+          "label": "BBC：塞尔维亚爆炸幸存者讲述在尖叫和震动中惊醒",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o"
+        },
+        {
+          "label": "半岛电视台：贝尔格莱德民众援助致命工厂爆炸受害者",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：美国政治/拨款",
+      "title": "美国参议院周五晚在截止前数小时以 82 比 14 最终通过众院已通过的临时拨款法案，特朗普周六签署，避免了今年第三次政府停摆。法案把大多数联邦机构拨款延长至 3 月 19 日，并为立法部门、军事建设和退伍军人事务提供 2027 财年全年拨款；民主党要求切断进攻伊朗经费的修正案未纳入",
+      "facts": [
+        "最终表决：卫报、BBC、CNBC 和半岛电视台均称参院周五以 82 比 14 通过法案；卫报称此前周五上午推进法案的程序表决获得广泛两党支持，但最终表决因斯科特要求表决永久夏令时法案等被拖延了数小时（卫报）。上期简报记录的 85 比 14 是程序表决结果。",
+        "签署：CNBC 称特朗普周六签署了临时拨款法案；半岛电视台援引特朗普离开白宫时对记者说「我签了协议」。BBC 称特朗普周六说「不会停摆」，持续拨款「已经解决」，「我们明年再谈」（CNBC、半岛电视台、BBC）。",
+        "内容：法案为大多数联邦机构提供到 3 月 19 日的临时拨款，为立法部门、军事建设和退伍军人事务提供 2027 财年（9 月 30 日结束）全年拨款（CNBC、卫报、BBC）。半岛电视台称法案还为海军造船以及军方网络安全和人工智能项目提供额外资金，并包含一项让特朗普对美国版权局有更大控制权的条款，「可能有利于人工智能公司」；这一点仅见于半岛电视台。",
+        "未纳入内容：达克沃斯寻求一致同意通过切断对伊朗进攻行动经费的修正案，共和党二号人物巴拉索反对（卫报、CNBC）。CNBC 称法案也未包含国防授权延期、农业法案、永久夏令时或加强出口管制等附加条款。众院议长约翰逊推动的是不带附加条款的较窄法案（半岛电视台、BBC）。",
+        "后续：卫报称民主党在 11 月中期选举中获胜，1 月 3 日新国会开始后将以多年来最大优势掌控两院；舒默称民主党新多数将在 1 月 3 日后「动用一切工具」阻止「特朗普在伊朗的失误」（卫报、CNBC）。下周众院预计尝试表决年度国防政策法案、外国监听法（FISA）续期等，参院预计审议农业法案（卫报）。"
+      ],
+      "readingA": "国会在截止前完成了最基本的任务：以大幅两党多数通过干净的临时法案并由总统签署，避免了停摆及其连锁影响。把伊朗战争经费、长期预算等争议留给 1 月的新国会，是一种务实的过渡安排；特朗普称两党「关系似乎很好」。",
+      "readingB": "这只是把问题推迟到 3 月：法案没有处理伊朗战争授权，出口管制等议题也被搁置；半岛电视台称，自特朗普 2025 年 1 月重返白宫以来，美国国会已发生三次政府停摆。民主党人希夫说他对「又一份只是维持政府运转的拨款法案」深感失望。",
+      "disagree": "分歧在于这算负责任地避免停摆，还是再次拖延关键决定；以及是否应借拨款对伊朗战争设限。",
+      "synthesis": "可以确认的是停摆已经避免，参院最终 82 比 14 通过、总统已签署；上期的「最终通过尚未确认」至此有了结果。下一个节点是 3 月 19 日，届时将由民主党控制的国会与白宫谈判。",
+      "unknown": "斯科特要求的永久夏令时表决是否会在年底前进行；版权局条款的具体内容和影响（仅半岛电视台提及）；下周国防政策法案、FISA 续期能否通过。",
+      "confidence": "高（参院 82–14 最终通过有四家报道；签署有 CNBC、半岛电视台报道）；中（版权局条款仅单一来源）。",
+      "sources": [
+        {
+          "label": "CNBC：特朗普签署拨款法案以避免政府停摆",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+        },
+        {
+          "label": "半岛电视台：特朗普签署开支法案，避免最后一刻政府停摆",
+          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+        },
+        {
+          "label": "卫报：美国参议院通过短期措施避免政府停摆",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+        },
+        {
+          "label": "BBC：参议院通过拨款法案以避免美国政府停摆",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：俄乌战争",
+      "title": "英国《金融时报》报道，特朗普周六飞往佛罗里达前与泽连斯基进行了一次 50 分钟的紧张通话，多次提高嗓门，质疑泽连斯基是否真心想结束战争，并敦促他「去莫斯科」与普京达成协议；卫报称双方讨论的是特朗普称已与普京谈妥的节日停火。泽连斯基对天空新闻说「我不知道为什么特朗普总统会信任普京」",
+      "facts": [
+        "通话内容：卫报援引《金融时报》称，在一次紧张的 50 分钟电话中，特朗普敦促泽连斯基「去莫斯科」与普京达成协议，并对泽连斯基是否完全愿意结束战争表示怀疑；报道援引了解通话的乌克兰和欧洲官员（卫报）。",
+        "停火与出席 G20：卫报称，双方讨论了特朗普称已与普京谈妥的节日停火提议；当泽连斯基表示希望出席 G20 时，特朗普告诉他峰会讨论的是经济和 AI，而不是乌克兰战争（卫报）。卫报分析文章称，特朗普本周说他「从未想过」邀请泽连斯基，「如果他结束那场战争，他会是第一个被邀请的」；普京将派外长拉夫罗夫出席。",
+        "泽连斯基回应：泽连斯基对天空新闻说，「我确信乌克兰和美国是战略伙伴」「我们必须非常坦率地交谈」；「普京在双边、三边或多边峰会上对美国总统微笑的净值是零」；「我不知道为什么特朗普总统会信任普京」（卫报）。",
+        "半岛电视台一段视频的说明文字称，特朗普敦促泽连斯基与俄罗斯达成和平协议，说战争必须结束，并表示和平实现后他会访问乌克兰（半岛电视台）。",
+        "背景：卫报回顾，上期报道的节日停火（新年和东正教圣诞期间）以及 3,404 人（双方各半）的换俘此前已敲定；泽连斯基当时说「我们真的希望停火后不必再回到战争」。"
+      ],
+      "readingA": "通话中的冲突说明，节日停火和换俘并没有弥合美乌之间的根本分歧：特朗普似乎认为乌克兰是拖延和平的一方，要求泽连斯基直接去莫斯科，并把他排除在 G20 之外。对乌克兰来说，这意味着美国的压力正在加大，且更多指向基辅而非莫斯科。",
+      "readingB": "通话细节来自匿名官员向《金融时报》的转述，双方都没有公开完整内容；「提高嗓门」是媒体对气氛的描述。泽连斯基仍强调美乌是战略伙伴、需要坦率沟通，说明双方仍在接触；节日停火和换俘本身也仍在推进，不宜把一次紧张通话解读为关系破裂。",
+      "disagree": "分歧在于这次通话是美乌分歧加深的信号，还是谈判过程中的一次争执；以及美国施压的对象是乌克兰还是双方。",
+      "synthesis": "可以确认的是通话气氛紧张、特朗普要求泽连斯基与俄方达成协议，这有《金融时报》经卫报转引的报道；但通话的具体措辞和双方后续立场仍不清楚。接下来看节日停火能否落实、换俘是否进行，以及 G20 期间是否有新的接触。",
+      "unknown": "通话的确切日期与完整内容；乌克兰和白宫是否正式回应《金融时报》报道；泽连斯基是否会去莫斯科；节日停火的执行细节。",
+      "confidence": "中（通话细节为《金融时报》二手转引，经卫报报道；泽连斯基公开表态有卫报引述）；半岛电视台视频仅有简短说明文字。",
+      "sources": [
+        {
+          "label": "卫报：《金融时报》报道特朗普在紧张通话中对泽连斯基提高嗓门并敦促其前往莫斯科",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+        },
+        {
+          "label": "卫报：各国领导人抵达迈阿密参加由处境受困的特朗普主持的 G20 峰会",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+        },
+        {
+          "label": "半岛电视台：特朗普敦促泽连斯基达成协议结束乌克兰战争",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：美国/G20 迈阿密峰会",
+      "title": "各国领导人周末陆续抵达佛罗里达，出席特朗普主持的 G20 峰会：领导人会议 12/14（周一）在特朗普国家多拉尔迈阿密度假村开始，当晚在海湖庄园晚宴；特朗普预计周一签署与越南的贸易协定，周二晚与习近平共进晚餐，白宫称不预期美中宣布任何成果。普京、沙特王储不会出席，特朗普未邀请南非",
+      "facts": [
+        "日程与出席：预备谈判周五开始，约 35 个国家的领导人或高级官员陆续抵达；领导人峰会周一在多拉尔度假村开始，议题为增长和放松管制，随后前往海湖庄园；周二特朗普预计主持能源和创新议题（卫报）。出席者包括习近平、马克龙、默茨、莫迪和英国首相伯纳姆等（卫报）。",
+        "缺席：受邀的普京不会出席；特朗普也没有邀请南非；沙特王储因胡塞武装对沙特的袭击升级也不会出席（卫报）。白宫官员称没有被告知普京不出席的原因（卫报）。",
+        "双边安排：白宫官员说特朗普预计与土耳其总统埃尔多安举行双边会谈，并与习近平共进晚餐；还将与越南签署贸易协定，并与亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦举行美国支持的南高加索「特朗普之路」交通走廊签字仪式（卫报、CNBC）。CNBC 称与越南的签署预计在周一，协议细节未公布；与习近平的晚餐预计在周二晚，是两人今年第四次面对面会晤。",
+        "预期成果：白宫称峰会期间双边会谈时间有限，以「走廊交谈和场边简短会面」为主（卫报）。美国官员说不预期美中签署协议，也不预期与墨西哥、加拿大达成协议；白宫首席副新闻秘书凯莉说「就像在深圳一样，我们不预期这次活动有任何宣布」（卫报、CNBC）。CNBC 称特朗普说过他和习近平都希望延长 1 月 10 日到期的贸易休战；官员称峰会期间可能宣布与印度贸易谈判相关的消息。CNBC 援引美国高级官员称，英伟达风波和出口管制是「国内事务」，预计不会在与习近平的会晤中讨论。",
+        "议题与背景：卫报称，尽管特朗普官员希望突出峰会回归「核心」经济目标，伊朗和乌克兰战争预计仍会被讨论，一些成员国准备敦促特朗普不要对伊朗重新升级打击或持续施加经济压力。卫报分析称，英国明年将主办 G20，伯纳姆希望届时推动 AI 及其监管的国际共识；卫报另一篇报道称，英国财政部官员本周访问华盛顿，为明年英国 G20 主席国任期内的贫困国家债务方案寻求美方支持。"
+      ],
+      "readingA": "这次峰会的看点更多是象征意义而非成果：白宫自己降低了预期，美中不预期有宣布，重点是维持稳定关系。峰会在特朗普自家度假村举行、普京和南非缺席，也反映出美国主办方的取舍。",
+      "readingB": "即便没有正式协议，场边接触仍可能产生影响：美中贸易休战 1 月 10 日到期，与越南的协定、与印度的谈判消息和南高加索走廊签字都可能带来实际变化；伊朗和乌克兰问题虽然不在议程核心，但多国领导人到场本身就是施压和协调的机会。",
+      "disagree": "分歧在于这次 G20 是一场缺乏实质成果的展示，还是多项双边安排的平台；以及伊朗、乌克兰等冲突议题会否被边缘化。",
+      "synthesis": "可以确认的是峰会日程、预计的越南协定签署和特朗普—习近平晚餐，以及白宫对成果的低调预期。实际结果要等 12/14–15 峰会举行后才能判断。",
+      "unknown": "越南贸易协定的内容；特朗普与习近平会谈是否涉及贸易休战延期；是否发表联合宣言；乌克兰和伊朗问题如何被讨论。",
+      "confidence": "高（日程和预期安排有卫报、CNBC 援引白宫和美国官员的报道）；实际成果尚未发生。",
+      "sources": [
+        {
+          "label": "卫报：各国领导人抵达迈阿密参加由处境受困的特朗普主持的 G20 峰会",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+        },
+        {
+          "label": "CNBC：特朗普预计在 G20 峰会签署越南贸易协定并会见中国习近平",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+        },
+        {
+          "label": "卫报分析：伯纳姆前往迈阿密讨论 G20 优先事项",
+          "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai"
+        },
+        {
+          "label": "卫报：英国寻求特朗普支持为贫困国家达成重大债务协议",
+          "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：欧洲/比利时政治",
+      "title": "比利时首相巴特·德韦弗周六向国王菲利普递交政府辞呈，国王接受并要求政府继续处理日常事务；其五党联合政府数月来未能就 2029 年前节省 100 亿欧元的紧缩预算达成一致，联合政府中的社会主义政党 Vooruit 拒绝支持削减开支。德韦弗将以看守身份执政，之后可能组建新联合政府或提前选举",
+      "facts": [
+        "辞呈：王宫称，「首相在预算谈判破裂后递交了政府辞呈」「国王接受了辞呈，并指示政府处理日常事务」（卫报、BBC）。德韦弗将以看守首相身份执政，在继任者产生前依靠临时预算（卫报、BBC）。",
+        "分歧：卫报称谈判目标是到 2029 年节省 100 亿欧元，赤字超过 GDP 的 5%，政府考虑削减医疗等开支并提高增值税；BBC 称联合政府中的社会主义政党 Vooruit 拒绝支持削减，主张对富人加税、减少对养老金和医疗部门的削减。卫报称联合政府中唯一的左翼政党与工会一起推动对高收入者征税。",
+        "此前经过：德韦弗 11 月初曾因预算问题提出辞职，国王当时拒绝接受，他随后给自己定了年底前达成协议的期限；周五深夜又一轮联合政府谈判仍无突破（卫报、BBC）。",
+        "表态：德韦弗在视频中说，「我们目前面临的政治危机是严重的，而且来得最不是时候」；他为拟议的预算削减辩护，称「我国公共债务的历史性螺旋上升已变得不可持续」（卫报、BBC）。联合政府中的 Les Engagés 党领袖韦鲁格斯特拉特说「单靠选举是不够的」；反对党社会党领袖马涅特称「多么浪费时间，多么浪费金钱」（BBC）。",
+        "背景：几周前比利时发生反对紧缩计划的罢工，数百架次航班取消、公共交通严重受阻（BBC）。比利时 2010–11 年曾 541 天没有政府，是和平时期民主国家无民选政府时间最长的纪录（卫报、BBC）。"
+      ],
+      "readingA": "辞职反映的是财政压力与执政联盟内部路线分歧的叠加：赤字超过 GDP 的 5%，德韦弗认为必须削减开支，而左翼伙伴认为应更多依靠对高收入者征税、保护养老金和医疗。在这种分歧下，看守政府和临时预算只是推迟决定。",
+      "readingB": "比利时政治历来以漫长谈判著称，政府辞职并不必然意味着长期僵局或提前选举；联合政府中也有人呼吁妥协、认为「单靠选举不够」。此前国王拒绝接受辞呈给了谈判时间，接下来仍可能出现新的组合或协议。",
+      "disagree": "分歧在于危机的根源是财政整顿方案本身的分配之争，还是比利时碎片化政治体制的结构性问题；以及出路是重组联合政府还是提前选举。",
+      "synthesis": "可以确认的是政府已经辞职、进入看守状态，预算分歧仍未解决。下一步取决于国王如何指定组阁人选，以及各党是否选择谈判或选举。",
+      "unknown": "是否提前选举；谁将受命组阁；看守期间的预算安排；紧缩争议引发的罢工是否会继续。",
+      "confidence": "高（辞呈、国王接受和预算分歧有卫报、BBC 报道）。",
+      "sources": [
+        {
+          "label": "卫报：比利时首相在未能就削减成本的预算达成一致后辞职",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        },
+        {
+          "label": "BBC：比利时首相在预算谈判失败后辞职",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报：科技/网络安全",
+      "title": "网络攻击潮继续扩散：英国原子能管理局（UKAEA，负责英国核聚变研究）确认本周早些时候发现网络入侵，被迫暂停部分业务并关闭一些微软服务，周六称事件「已被控制」、正在分阶段恢复，英国国家网络安全中心（NCSC）参与应对；英国 Premier Inn、Gumtree、Jet2 等报告数据泄露，Jet2 称约 7.5 万名客户的有限个人数据受影响；澳大利亚 Woolworths 警告圣诞前部分商品供应出现缺口",
+      "facts": [
+        "UKAEA：卫报称 UKAEA 本周早些时候发现入侵，被迫暂停一系列业务，周五通过官网声明确认事件，并称出于预防关闭了一些微软服务；UKAEA 称「我们所有运行场所和活动仍然安全」，事件已被控制，「恢复工作正在作为谨慎管理的分阶段恢复正常运行的一部分进行」。卫报援引《星期日泰晤士报》调查称事件始于周三，员工仍无法使用微软电子邮件和 Teams 等服务；UKAEA 尚未披露原因或可能的肇事者（卫报）。半岛电视台称 NCSC 周六证实正在协助应对；UKAEA 没有说明事件何时开始、哪些微软服务受影响、是否有数据被泄露（半岛电视台）。UKAEA 称「没有证据表明有敌对国家或犯罪网络参与」（卫报图片说明）。",
+        "英国其他泄露：半岛电视台援引法新社称，Jet2 周六表示通过与瑞安航空相同的第三方支付服务商 APEXX 遭泄露，涉及「约 7.5 万名客户的有限个人数据」，其中 23 名客户的支付信息被访问；Premier Inn 母公司 Whitbread 称正在调查一起「未经授权访问客人预订信息」的事件。卫报称 Gumtree 表示「部分数据被复制」，包括联系方式和以受保护格式存储的账户密码，但没有金融或支付信息。卫报称匈牙利廉航威兹航空也报告了安全事件。",
+        "澳大利亚：卫报称 Woolworths 部分超市周末货架空置，昆士兰州受影响最严重，维州、南澳和北领地也受影响；Woolworths 称随着布里斯班配送中心恢复运营，昆州短缺「最为明显」，而维州、新州和南澳的红肉供应正在改善。卫报称过去两周至少 20 家澳大利亚企业和 2 个政府部门遭攻击，暴露了数千万澳大利亚人的个人数据。总理阿尔巴尼斯在迈阿密准备参加 G20 时说，他会向全球主要 AI 公司负责人表明，它们不能成为「全球黑客问题的加速器」（卫报）。",
+        "行业反应：CNBC 报道，安全公司 Sophos 事件响应副总裁莱韦斯克称这是「事件响应界的新冠」，其一周半内在 33 人团队基础上新开了 12 个职位，部分员工一周加班 40 小时；CNBC 称事件响应团队正在拒绝新客户或重新分配资源（CNBC）。CNBC 一篇评论称，Principal 的 401(k) 客户仍无法查看余额或联系公司，公司称客户储蓄「安全且仍在投资」，但没有给出恢复时间表。"
+      ],
+      "readingA": "事件扩展到英国国家核研究机构，说明这波攻击已触及关键科研基础设施，即便 UKAEA 强调场所安全、事件已控制。加上零售、航空、酒店接连泄露，以及安全厂商人手紧张，说明防守方面临的压力仍在上升，需要更系统的应对。",
+      "readingB": "UKAEA 没有披露原因、肇事者或是否有数据泄露，也表示没有证据显示敌对国家或犯罪网络参与；各起事件的性质可能差别很大，第三方支付服务商 APEXX 的泄露与核研究机构的入侵未必相关。把它们都归入同一波「AI 驱动」攻击，仍缺少公开的技术证据。",
+      "disagree": "分歧在于这些事件是否属于同一波有关联的攻击潮，以及 UKAEA 事件对关键基础设施的实际风险有多大。",
+      "synthesis": "可以确认的是 UKAEA 确认入侵并暂停了部分业务、现称已控制，英国多家企业报告数据泄露，澳大利亚超市供应受到后续影响。UKAEA 事件的原因和影响范围、Principal 等系统何时恢复，是接下来的观察点。",
+      "unknown": "UKAEA 入侵的原因、肇事者和是否有数据泄露；各起事件之间是否有关联；Principal 恢复时间；Woolworths 供应何时恢复正常。",
+      "confidence": "高（UKAEA 声明和各公司声明有卫报、半岛电视台报道）；低到中（事件之间的关联和「AI」因素缺乏公开证据）。",
+      "sources": [
+        {
+          "label": "卫报：英国核研究机构在网络安全入侵后被迫暂停业务",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+        },
+        {
+          "label": "半岛电视台：英国原子能管理局遭「网络安全事件」",
+          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+        },
+        {
+          "label": "卫报：Premier Inn、Gumtree 和 Jet2 等公司遭最新网络攻击",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+        },
+        {
+          "label": "卫报：网络攻击余波持续，Woolworths 警告圣诞前农产品出现「缺口」",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+        },
+        {
+          "label": "CNBC：网络攻击潮让企业调整人员、急于招聘",
+          "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：科技/AI 产业",
+      "title": "TechCrunch 援引《华尔街日报》报道，OpenAI 11 月没有达到大部分收入目标，增长较夏季和初秋明显放缓：企业产品销售额比公司收入目标低 42%，企业客户销售额环比仅增长 1%，消费者业务增长 6%；报道提到此前《华尔街日报》称 OpenAI 11 月底年化收入约 500 亿美元。OpenAI 刚发布的 GPT-6.3 Astra 被寄望扭转局面",
+      "facts": [
+        "收入目标：TechCrunch 援引《华尔街日报》称，OpenAI 11 月没有达到大部分收入目标；例如企业产品销售额比公司收入目标低 42%，消费者订阅也未达目标，大广告主的支出增长也遇到困难（TechCrunch）。",
+        "增长：报道称企业客户销售额环比仅增长 1%，消费者业务增长 6%；GitHub、Jane Street、OpenRouter 等重要客户的支出据称大幅下降（TechCrunch）。",
+        "背景：TechCrunch 称，此前《华尔街日报》报道 OpenAI 11 月底年化收入徘徊在约 500 亿美元，意味着过去几个月增长停滞。报道提到的可能原因包括今年早些时候的降价，以及 GPT-6.2 发布反响平平；奥尔特曼曾说「显然人们有不喜欢 6.2 的地方」。公司似乎寄望刚发布的 6.3 Astra 扭转局面（TechCrunch）。",
+        "同日其他 AI 动态：The Verge 报道，OpenAI 本周公布的报告称单次 ChatGPT 查询的能耗中位数为 0.33 瓦时、用水 0.002 毫升，但 OpenAI 自己表示该研究「衡量的是查询，而不是社区」，不包括训练模型、制造芯片和建设数据中心的用电；TechCrunch 报道，前 Anthropic 安全员工和前 OpenAI 安全员工加入倡导负责任 AI 的非营利组织 Encode，推动加州 SB 27 法案。"
+      ],
+      "readingA": "如果报道属实，OpenAI 面临的是增长放缓和竞争加剧：降价和 6.2 的不佳反响可能影响了收入，企业客户支出环比仅增 1% 尤其值得注意。对一家大型 AI 公司来说，收入增速是外界评估其价值和融资能力的关键指标。",
+      "readingB": "这些数字来自《华尔街日报》的报道，经 TechCrunch 转述，OpenAI 没有公开回应（本文所读报道未提及回应）；「未达目标」取决于公司内部目标的设定，环比增速也不能完全反映全年趋势。新模型 6.3 Astra 刚发布，其效果尚未体现。",
+      "disagree": "分歧在于这是 OpenAI 增长放缓的实质信号，还是内部目标偏高、产品迭代周期中的短期波动。",
+      "synthesis": "可以确认的是有媒体报道 OpenAI 11 月收入未达目标、增速放缓，但数据来自二手转述，缺少 OpenAI 的公开财务披露。后续可关注 OpenAI 是否回应、6.3 Astra 的市场表现，以及后续财务披露。",
+      "unknown": "OpenAI 的回应；内部收入目标的具体数值；放缓是否持续；对公司融资和估值的影响。",
+      "confidence": "中（报道来自《华尔街日报》，经 TechCrunch 转述，单一报道链条）；低（公司内部目标无法核实）。",
+      "sources": [
+        {
+          "label": "TechCrunch：OpenAI 据报出现重大收入放缓",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
+          "label": "The Verge：OpenAI 新公布的用水和用电数字忽略了更大的图景",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        },
+        {
+          "label": "TechCrunch：前 OpenAI 和 Anthropic 安全员工转向立法者约束前雇主",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Two dead and three others critical after Epik dance music festival in Sydney",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney"
+    },
+    {
+      "n": 2,
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    },
+    {
+      "n": 3,
+      "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest"
+    },
+    {
+      "n": 4,
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+    },
+    {
+      "n": 5,
+      "title": "Trump condemns Milwaukee mosque shooting",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226"
+    },
+    {
+      "n": 6,
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o"
+    },
+    {
+      "n": 7,
+      "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest"
+    },
+    {
+      "n": 8,
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o"
+    },
+    {
+      "n": 9,
+      "title": "Tens of thousands rally against far-right AfD across Germany",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany"
+    },
+    {
+      "n": 10,
+      "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching"
+    },
+    {
+      "n": 11,
+      "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns"
+    },
+    {
+      "n": 12,
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party"
+    },
+    {
+      "n": 13,
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+    },
+    {
+      "n": 14,
+      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+    },
+    {
+      "n": 15,
+      "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger"
+    },
+    {
+      "n": 16,
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions"
+    },
+    {
+      "n": 17,
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal"
+    },
+    {
+      "n": 18,
+      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return"
+    },
+    {
+      "n": 19,
+      "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+    },
+    {
+      "n": 20,
+      "title": "More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang"
+    },
+    {
+      "n": 21,
+      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest"
+    },
+    {
+      "n": 22,
+      "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina"
+    },
+    {
+      "n": 23,
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor"
+    },
+    {
+      "n": 24,
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
+    },
+    {
+      "n": 25,
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+    },
+    {
+      "n": 26,
+      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+    },
+    {
+      "n": 27,
+      "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit"
+    },
+    {
+      "n": 28,
+      "title": "Paris protesters demand French news channel CNews be taken off air",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air"
+    },
+    {
+      "n": 29,
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o"
+    },
+    {
+      "n": 30,
+      "title": "Syrian activist returns to Sednaya prison where he was detained",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria"
+    },
+    {
+      "n": 31,
+      "title": "Who should be responsible for ISIL-linked detainees?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees"
+    },
+    {
+      "n": 32,
+      "title": "Trump signs spending bill, averting last-minute government shutdown",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+    },
+    {
+      "n": 33,
+      "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us"
+    },
+    {
+      "n": 34,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    },
+    {
+      "n": 35,
+      "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits"
+    },
+    {
+      "n": 36,
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+    },
+    {
+      "n": 37,
+      "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb"
+    },
+    {
+      "n": 38,
+      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo"
+    },
+    {
+      "n": 39,
+      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+    },
+    {
+      "n": 40,
+      "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us"
+    },
+    {
+      "n": 41,
+      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+    },
+    {
+      "n": 42,
+      "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html"
+    },
+    {
+      "n": 43,
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+    },
+    {
+      "n": 44,
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era"
+    },
+    {
+      "n": 45,
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
+    },
+    {
+      "n": 46,
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+    },
+    {
+      "n": 47,
+      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+    },
+    {
+      "n": 48,
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo"
+    },
+    {
+      "n": 49,
+      "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack"
+    },
+    {
+      "n": 50,
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"
+    },
+    {
+      "n": 51,
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "n": 52,
+      "title": "Ledger tells Taproot users to move funds",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+    },
+    {
+      "n": 53,
+      "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors"
+    },
+    {
+      "n": 54,
+      "title": "Iran shuts down schools, offices as energy shortage bites",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites"
+    },
+    {
+      "n": 55,
+      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai"
+    },
+    {
+      "n": 56,
+      "title": "UK seeks Trump backing for major debt deal for poorer countries",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries"
+    },
+    {
+      "n": 57,
+      "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble"
+    },
+    {
+      "n": 58,
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+    },
+    {
+      "n": 59,
+      "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+    },
+    {
+      "n": 60,
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
+    },
+    {
+      "n": 61,
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
+    },
+    {
+      "n": 62,
+      "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html"
+    },
+    {
+      "n": 63,
+      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting"
+    },
+    {
+      "n": 64,
+      "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo"
+    },
+    {
+      "n": 65,
+      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+    },
+    {
+      "n": 66,
+      "title": "‘A referendum on the cruelty of our politics’: victorious trans state lawmakers take office",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trans-state-lawmakers-take-office"
+    },
+    {
+      "n": 67,
+      "title": "Catalan separatist leader returns to Spain after nine years in exile",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+    },
+    {
+      "n": 68,
+      "title": "Incoming Los Angeles mayor appoints all-women leadership team",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team"
+    },
+    {
+      "n": 69,
+      "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html"
+    },
+    {
+      "n": 70,
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+    },
+    {
+      "n": 71,
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+    },
+    {
+      "n": 72,
+      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
+    },
+    {
+      "n": 73,
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+    },
+    {
+      "n": 74,
+      "title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor"
+    },
+    {
+      "n": 75,
+      "title": "Which Democrats might run for president in 2028?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/12/democrats-presidential-run-2028"
+    },
+    {
+      "n": 76,
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
+    },
+    {
+      "n": 77,
+      "title": "Bringing up baby … in the White House? AOC decided the US may not be ready",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/pregnancy-white-house-congress-alexandria-ocasio-cortez"
+    },
+    {
+      "n": 78,
+      "title": "Texas’s ‘Snip Snip’ vasectomy bill won’t pass – but can it make a point? | Arwa Mahdawi",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/12/texas-vasectomy-bill"
+    },
+    {
+      "n": 79,
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
+    },
+    {
+      "n": 80,
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+    },
+    {
+      "n": 81,
+      "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say"
+    },
+    {
+      "n": 82,
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+    },
+    {
+      "n": 83,
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
+    },
+    {
+      "n": 84,
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture"
+    },
+    {
+      "n": 85,
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o"
+    },
+    {
+      "n": 86,
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+    },
+    {
+      "n": 87,
+      "title": "A pro-business mayor is shaking up France’s presidential race",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
+    },
+    {
+      "n": 88,
+      "title": "Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world"
+    },
+    {
+      "n": 89,
+      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude"
+    },
+    {
+      "n": 90,
+      "title": "Food bank fears closure could lead to shoplifting",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro"
+    },
+    {
+      "n": 91,
+      "title": "Lego owner set to take over UK theme park giant",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo"
+    },
+    {
+      "n": 92,
+      "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight"
+    },
+    {
+      "n": 93,
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+    },
+    {
+      "n": 94,
+      "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt"
+    },
+    {
+      "n": 95,
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o"
+    },
+    {
+      "n": 96,
+      "title": "US Senate passes short-term measure to avoid government shutdown",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+    },
+    {
+      "n": 97,
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot"
+    }
+  ]
+}
