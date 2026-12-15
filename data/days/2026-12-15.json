@@ -1,0 +1,917 @@
+{
+  "date": "2026-12-15",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/14 约 08:10，即 UTC 12/14 00:10）至本期（12/15 约 08:10，UTC 12/15 00:10），约 24 小时，覆盖欧美周一（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均抓取成功（卫报科技频道本次 302 跳转到 /us/technology/rss，跟随跳转后成功；CNBC 两个频道用 curl 默认标识返回 403，改用浏览器标识后成功；CNBC 科技频道本次与 CNBC 头条频道只有部分重复，去重后另计入 7 条）。窗口内去重后共 205 条标题，其中 4 条已在此前简报索引中出现（1 条链接相同，3 条为同一事件的其他报道：加拿大前总理保罗·马丁去世、索马里国家航空公司复航、邦迪海滩枪击案一周年）；索引再略去体育、娱乐、生活消费、个案犯罪、报纸摘要或视频版重复、此前已报道事件的后续以及新闻简报、市场评论和次要国内或专题报道等 96 条，余 105 条。正文均为直接抓取的原文。",
+  "thinDay": false,
+  "thinDayNote": "本期不算薄日：窗口内去重标题 205 条（上期 161 条），欧美周一新闻量较大。G20 峰会首日普京视频发言否认「入侵」、多国领导人要求普京结束战争及美越、美印贸易协定签署，中国甘肃地震造成数十人死亡，美国法官驳回对前科米的泄密指控，以色列新政府批准 10 月 7 日国家调查为主要话题；英国指责俄罗斯 6 月对英国能源部门发动网络攻击、网络攻击与宕机事件继续、伊朗声称袭击科威特美军设施及海峡油轮再遇袭为续报或科技线报道。需注意：第 1 条停火日期 BBC（12/24–25、12/31–1/1、1/6–7）与卫报（12/24–26、12/31–1/2、1/6–8）表述相差一天；美印贸易协定签署及内容主要来自半岛电视台转述路透社，细节有限，且需待最终文本和印度国内程序后生效；特朗普与习近平的会晤预计在周二晚，不在本窗口内。第 2 条死亡人数卫报和 NPR 称 62 人，BBC 称 61 人；震级中国官方媒体称 5.8 级，美国地质调查局测定 5.4 级；灾区报道受到地方限制。第 3 条裁决不涉及指控是否属实，法官表示不排除大陪审团起诉。第 4 条加沙死亡人数来自哈马斯管理的卫生部门。第 5 条归因主要依据卫报报道，伯纳姆本人的说法是「几乎可以肯定」。第 6 条美国政府网站攻击的幕后身份不明，微软和 Meta 称宕机不是网络攻击。第 7 条伊朗袭击科威特美军设施的说法为单方声明，未经独立证实；特朗普「攻势」言论为周日所说。塞尔维亚爆炸：周一报道主要是警方护送部分居民回去取证件和必需品、工厂负责人称多年来曾警告炸药存放空间不足，死亡人数仍为至少 14 人，原因仍未公布，因无实质性新进展未单列为续报。列入索引：美国最高法院拒绝审理挑战得州和路易斯安那州公立学校展示十诫的上诉；白宫就美联储理事库克举行闭门听证；哥伦比亚考卡地区武装人员杀害至少 13 人；印度西孟加拉邦煤矿爆炸致多人被困；摩洛哥任命首位驻以色列大使。本窗口之后关注：12/15 G20 第二天议程、伯纳姆关于 AI 的讲话、特朗普与习近平周二晚的会晤、甘肃地震最终伤亡、科米案司法部是否重新起诉、英国对俄罗斯网络攻击的具体回应、伊朗局势。",
+  "vsYesterday": "续报：G20 线——峰会周一开始，普京视频发言称俄乌战争「不是入侵」，伯纳姆等领导人要求普京结束战争，特朗普称「一个巴掌拍不响」；特朗普与越南签署贸易协定，并宣布将与印度签署贸易协定；以色列线——新政府内阁批准设立 10 月 7 日国家调查委员会，内塔尼亚胡称其为「政治洗白委员会」；网络攻击线——美国政府网站遭利用微软服务器软件新漏洞的攻击，英国 AJ Bell 等公司报告网络事件，微软、Meta 出现宕机；霍尔木兹线——伊朗称袭击科威特的美军通讯中心，阿曼附近又有油轮遇袭，欧盟制裁伊朗革命卫队网络部门。新话题：中国甘肃地震造成至少 61 至 62 人死亡；美国法官驳回对前科米的机密泄露指控；英国首相伯纳姆称 6 月针对英国能源部门的网络攻击「几乎可以肯定」是俄联邦安全局所为。塞尔维亚线：警方护送部分居民回去取物品，原因仍未公布，未单列。列入索引：美国最高法院维持得州和路易斯安那州要求公立学校展示十诫的法律；白宫就库克举行听证；哥伦比亚武装袭击；印度煤矿爆炸；摩洛哥首位驻以色列大使。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：美国/G20 迈阿密峰会",
+      "title": "G20 领导人峰会周一在迈阿密特朗普多拉尔度假村开幕：普京通过视频连线发言，称俄罗斯对乌克兰的战争「不是入侵」；英国首相伯纳姆说「只有一个人能现在结束杀戮……那就是普京总统」，冯德莱恩、马克龙、卡尼、阿尔巴尼斯等也点名要求普京结束战争，而特朗普说「一个巴掌拍不响」，结束战争需要普京和泽连斯基双方。特朗普周一与越南领导人苏林签署贸易协定，并宣布还将与印度签署贸易协定，半岛电视台称美印协定周一已签署；特朗普宣布新增 12/24–26 圣诞停火，俄罗斯国防部确认将在圣诞、新年和东正教圣诞期间分三段停火",
+      "facts": [
+        "普京视频发言：BBC 称普京周一在峰会开幕时通过视频连线发言，这是他多年来首次有机会直接对众多被俄方视为敌对的国家领导人讲话。普京说：「我们经常听到对俄罗斯军队所谓非法入侵乌克兰的谴责。我想指出，这不是俄罗斯军队的入侵」「这关系到尊重那些诉诸自决权的国家的合法权利，而自决权已载入国际法」。卫报称普京还表示愿意与乌克兰签署和平协议，但首先「乌克兰当局必须确认其合法性」，并质疑乌克兰政府和机构的合法性。克里姆林宫此前说普京将主要谈经济问题，但 BBC 称其讲话相当一部分涉及乌克兰。",
+        "欧洲及其他领导人回应：BBC 和卫报援引伯纳姆说：「只有一个人能现在结束杀戮、实现永久停火，那就是普京总统」「英国毫不保留地谴责对乌克兰的非法入侵，我们将尽一切所需时间支持乌克兰」。卫报援引伯纳姆称俄罗斯「最近两个月有 12 万伤亡」。欧盟委员会主席冯德莱恩说：「普京总统，是你选择发动这场战争……所以你可以随时结束它。为什么不是今天？」；马克龙回应普京对制裁的抱怨说：「要解除这些制裁非常简单。你只需要结束你发动的战争」；意大利总理梅洛尼敦促普京「最终回到谈判桌前」；卡尼称俄罗斯的战争「不公正且非法」（卫报）。德国总理默茨直接对代表俄罗斯出席的外长拉夫罗夫发问：「拉夫罗夫先生，既然你在这里，我想问你一个问题：你们还愿意为这场战争、这场毫无意义的战争牺牲多少俄罗斯士兵？」；卫报援引默茨称俄罗斯在战争中牺牲了 70 万士兵。阿尔巴尼斯说普京「明天就能结束」战争，「现在必须结束」（卫报）。",
+        "特朗普表态：卫报直播称，特朗普在与越南领导人苏林会面、双方签署贸易协定时被问及伯纳姆此前「只有普京能结束战争」的说法，回答：「一个巴掌拍不响。你知道，你也得让泽连斯基总统参与」「结束那场战争需要两个人，而不是一个」。BBC 援引特朗普开幕讲话称这场冲突「荒谬」，「两位领导人（普京和泽连斯基）之间存在巨大仇恨……但他们想达成协议，我认为我们会做到」。未被邀请的泽连斯基在 Telegram 视频声明中感谢「在 G20 上诚实回应普京、支持乌克兰的所有领导人」，称「只有对俄罗斯施压才能结束这场战争」（卫报直播）。",
+        "伯纳姆「不寻求战略击败俄罗斯」引发争议：卫报直播称，伯纳姆在 G20 发言中强调英国不寻求「战略击败俄罗斯」，只寻求乌克兰的持久和平；前首相约翰逊在 X 上说对此「震惊且深感担忧」，称这会鼓励克里姆林宫。首相府发言人说英国政策没有改变，「我们的政策一直是阻止俄罗斯与北约开战。我们从未寻求战略击败俄罗斯。我们寻求的是威慑侵略和扩张」。",
+        "停火：BBC 称俄罗斯国防部表示，俄方将在天主教圣诞、新年和东正教圣诞期间遵守停火，分为三段各 48 小时：12 月 24 和 25 日、12 月 31 日和 1 月 1 日、1 月 6 日和 7 日；基辅已同意这一源于上周特朗普与普京通话的提议。卫报（澳大利亚版）则称特朗普周一在 G20 宣布新达成 12 月 24 日至 26 日的圣诞停火，此前已宣布 12 月 31 日至 1 月 2 日、1 月 6 日至 8 日的停火；BBC 与卫报对停火日期的表述相差一天。泽连斯基周一敦促 G20 盟友推动美国加快交付防空拦截导弹，称拦截弹供应「再次被拖延」（BBC）。",
+        "贸易协定：卫报直播称，特朗普与越南领导人苏林在峰会间隙签署贸易协定，特朗普称其为「黄金标准贸易协定」；特朗普说越南将取消几乎所有美国出口商品的关税，取消对车辆、医疗器械、肉类、药品和能源出口的非关税壁垒，加强知识产权保护，并「创纪录地购买美国国防装备」；越南企业还签署了购买超过 26 亿美元美国农产品的协议，一家主要越南航空公司将购买 20 多架波音 777。特朗普在第一次全体会议结束时说：「我实际上要签署两项贸易协定：一项与越南，一项与印度」。半岛电视台称美印贸易协定周一在佛罗里达州多拉尔的 G20 峰会间隙签署，谈判持续数月；据路透社报道，印度将在未来五年购买价值 5000 亿美元的商品，包括能源、飞机、飞机发动机、GPU 和其他数据中心设备；协定还为印度玩具和皮革进入美国市场提供优惠关税路径，并为印度钻石和珠宝提供优惠准入；协定将在最终文本签署、印度完成国内法律程序后生效，更多细节暂未公布。半岛电视台援引美国智库新美国安全中心的齐姆巴称，这降低了美国对印度加征关税的风险，「但还有很多实质内容和细节尚未出现」。墨西哥总统辛鲍姆说墨西哥与美国周五同意本周 G20 峰会期间不签署双边贸易协定，下周将再举行会谈（卫报直播援引墨西哥电视台 N+）。",
+        "AI 议题：卫报称伯纳姆在峰会开幕时表示，希望在明年英国主办 G20 时达成其提议的协议（被称为「曼彻斯特契约」），建立一套类似 2009 年布朗政府在伦敦 G20 后推动的国际保障措施；他说：「我们可能距离一次相当危险的事件只有几个月、甚至几周」，因此「我们需要采取行动」。卫报称特朗普开幕时对 AI 监管态度冷淡，说领导人将讨论「我们是否应该有护栏，它们是否应该是共同的，我们是否应该一起或分别做，或者我们是否应该有护栏」。卫报直播称芬兰总统斯图布预计未来六个月内会出现某种形式的「AI 灾难」，提到「失控的 AI 智能体」和「泛滥的前沿模型」；巴西总统卢拉称目前缺乏 AI 监管是「灾难的配方」；卡尼支持英国推动全球 AI 协议，称周二的 G20 讨论可能有助于启动这一努力。伯纳姆周一与习近平举行面对面会谈，这是他出任首相后首次与习近平会面（卫报直播）。卫报称伯纳姆表示让美国和中国加入协议将是「挑战」，并称让中国加入「至关重要」。",
+        "其他：习近平在增长与放松监管议题会议上批评经济「保护主义」和关税，呼吁「不受阻碍的贸易」（卫报直播）。卫报直播援引多家媒体称，英伟达首席执行官黄仁勋获邀出席周一晚在海湖庄园的晚宴，但未能出席；卫报另一篇报道称晚宴嘉宾名单据报包括马斯克和奥尔特曼。卫报称特朗普说土耳其同意出售俄制 S-400 防空系统后，购买美国 F-35 战斗机的道路已经打开。BBC 称峰会为期两天；NPR 周一早间报道称与会外交官预计峰会不会达成重大协议。"
+      ],
+      "readingA": "峰会第一天显示，多数与会领导人在乌克兰问题上公开、直接地把责任归于普京，而普京借视频发言否认「入侵」，使分歧公开化。伯纳姆等中等强国推动 AI 国际规则，说明 G20 仍是协调全球议题的平台，尽管东道主美国对 AI 护栏态度冷淡。美越、美印贸易协定的签署则表明，双边经贸成果可能比多边共识更容易在峰会上实现。",
+      "readingB": "特朗普「一个巴掌拍不响」的说法显示美国与欧洲盟友在结束战争路径上的差异：美国把双方都视为需要施压的对象，欧洲则强调普京单方面结束战争的责任。普京通过视频直接向 G20 领导人讲话，本身就是俄罗斯重返多边舞台的信号。贸易协定的细节尚不完整，美印协定还要等最终文本和印度国内程序，实际效果有待观察。",
+      "disagree": "分歧在于结束俄乌战争的责任在普京一方还是双方，以及 G20 能否在 AI 治理和贸易上形成共同立场；此外，伯纳姆「不寻求战略击败俄罗斯」的措辞是否代表英国政策变化，英国国内也有争议。",
+      "synthesis": "可以确认的是普京视频发言否认入侵、多名领导人公开要求普京结束战争、特朗普表示结束战争需要双方，以及美越贸易协定签署。美印协定据半岛电视台称已签署，但细节有限且尚未生效。停火安排已由俄罗斯确认，但各家对具体日期表述不一。周二的议程、伯纳姆关于 AI 的讲话以及特朗普与习近平的会晤是下一步观察点。",
+      "unknown": "是否会发表联合宣言或成果文件；美印贸易协定的完整条款和关税水平；停火的确切日期和能否被遵守；伯纳姆周二 AI 讲话的内容及美中态度；特朗普与习近平周二会晤的结果；黄仁勋缺席晚宴的原因。",
+      "confidence": "高（普京发言、各国领导人回应、美越协定签署有 BBC、卫报多家报道）；中（美印协定签署及内容主要来自半岛电视台转述路透社，细节有限；停火日期 BBC 与卫报表述不一）。",
+      "sources": [
+        {
+          "label": "BBC：普京告诉 G20 乌克兰战争不是入侵，伯纳姆敦促他「现在结束杀戮」",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo"
+        },
+        {
+          "label": "卫报直播：G20 直播——特朗普称结束俄乌战争「一个巴掌拍不响」",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+        },
+        {
+          "label": "卫报：「现在必须结束」：阿尔巴尼斯加入 G20 领导人行列，要求普京停止乌克兰战争",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+        },
+        {
+          "label": "卫报：伯纳姆开始推动 G20 达成 AI 协议，但称让美国和中国加入将是「挑战」",
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+        },
+        {
+          "label": "半岛电视台：美国和印度在 G20 峰会上宣布贸易协定",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        },
+        {
+          "label": "BBC：俄罗斯确认乌克兰圣诞和新年停火",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+        },
+        {
+          "label": "NPR：特朗普的佛罗里达 G20 峰会周一开始，有几位重要缺席者",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新：亚洲/中国地震",
+      "title": "中国西北部甘肃省白银市会宁县周一当地时间 5:13 发生强烈地震，卫报和 NPR 援引官方数据称至少 62 人死亡（甘肃 60 人、宁夏 2 人），BBC 援引官方媒体称至少 61 人（甘肃 59 人、宁夏 2 人）；受伤人数超过 100 人，6,300 多座房屋受损。中国官方媒体称震级 5.8 级，美国地质调查局测定为 5.4 级。NPR 称官员周一晚间表示救援行动已基本完成，救出 73 人；正在出席 G20 峰会的习近平要求全力搜救",
+      "facts": [
+        "地震与震级：BBC、卫报和 NPR 均称地震周一当地时间 5:13（北京时间）发生在甘肃省白银市会宁县，震源深度 10 公里。NPR 称官方媒体说震级为 5.8 级，美国地质调查局（USGS）测定为 5.4 级；BBC 也称 5.8 级，卫报则引述 USGS 的 5.4 级。",
+        "伤亡：卫报和 NPR 称官员说至少 62 人死亡，其中甘肃 60 人死亡、116 人受伤，宁夏 2 人死亡、5 人受伤。BBC 援引官方媒体称至少 61 人死亡、100 多人受伤，其中甘肃 59 人、宁夏 2 人，并称据中央电视台报道受伤人数周一升至 121 人。",
+        "受灾与救援：新华社称 6,300 多座房屋受损（卫报、BBC）。BBC 援引央视称多达 44 人被认为被困；NPR 称央视早上报道救援人员在寻找 41 名被认为被埋在废墟下的人。NPR 称官员周一晚间在官方媒体直播的新闻发布会上说，震后 12 个多小时，救援队已完成两轮搜索，救援行动基本完成；甘肃省消防救援总队的陈俊宽说，救援队在部分受灾最严重地区救出 73 人、疏散 455 人。NPR 称目前不清楚早上所说的被困者是否在被救出的人之列。",
+        "天气与安置：卫报称当地正午气温约零下 3 摄氏度；BBC 称寒冷天气预计持续整周，到周六夜间最低气温可能降至零下 14 摄氏度，积雪和结冰道路给救援带来困难。新华社称已派出 900 多名救援人员、202 辆车和 26 条搜救犬，并向灾区运送帐篷、火炉、御寒衣物和临时住所（卫报、NPR）；卫报称中央政府拨付 1.4 亿元人民币应急资金，BBC 称甘肃省已向会宁县拨付 2,000 万元人民币。",
+        "官方反应与信息管制：正在美国出席 G20 峰会的习近平指示救援人员全力搜救、尽量减少伤亡，并要求确保受灾群众「在寒冷天气中保暖」（卫报、NPR 援引央视）。NPR 援引央视称，地方当局限制进入灾区，禁止在当地拍摄、直播和未经授权的无人机飞行，地震报道因此受限。",
+        "背景：卫报称 2023 年 12 月甘肃一次地震造成约 150 人死亡，是中国自 2014 年以来死亡人数最多的地震；2008 年四川地震造成约 9 万人死亡或失踪。"
+      ],
+      "readingA": "一场震级并不算极高的地震造成数十人死亡，说明当地农村房屋的抗震能力有限，冬季严寒又加大了救援和安置难度。官方迅速调拨资金和救援力量，并在一天内宣布救援基本完成，显示应急响应较快。",
+      "readingB": "死亡人数、被困人数和震级在各家报道间存在差异，加上地方限制媒体进入和拍摄，外界难以独立核实灾情和救援进展。死亡人数是否会继续上升，以及房屋倒塌是否暴露建筑质量或监管问题，仍需更多信息。",
+      "disagree": "分歧主要在信息透明度：官方通报是否完整反映灾情，以及限制采访是否影响对救援和建筑安全问题的独立评估。",
+      "synthesis": "可以确认的是地震造成数十人死亡、一百多人受伤、数千房屋受损，救援在严寒中进行。死亡人数卫报和 NPR 为 62 人，BBC 为 61 人；震级中国官方为 5.8 级，USGS 为 5.4 级。最终伤亡和安置情况需等待官方后续通报。",
+      "unknown": "最终死亡和受伤人数；被困人员是否全部救出；房屋倒塌的具体原因；灾区信息限制的范围和持续时间；安置和重建安排。",
+      "confidence": "高（地震发生、救援和官方响应有卫报、BBC、NPR 报道，均主要依据中国官方媒体）；中（死亡人数 61 与 62、震级 5.4 与 5.8 各家口径不一；灾区报道受限）。",
+      "sources": [
+        {
+          "label": "卫报：中国地震造成至少 62 人死亡，救援人员在零下气温中寻找幸存者",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+        },
+        {
+          "label": "BBC：中国地震造成 61 人死亡，救援人员在严寒中寻找幸存者",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+        },
+        {
+          "label": "NPR：中国西北部强烈地震造成至少 62 人死亡，救援人员基本完成搜索",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新：美国政治/科米案",
+      "title": "美国华盛顿特区联邦地区法官特雷弗·麦克法登周一驳回司法部对前 FBI 局长詹姆斯·科米泄露机密信息的刑事指控，理由是司法部以「刑事起诉书」（information）而非大陪审团起诉书提出指控，已超过五年追诉时效；法官指出裁决不妨碍大陪审团调查或及时起诉科米。这是不到 13 个月内司法部对科米的第二起被法官驳回的刑事案；特朗普称裁决「非常不公平」，并表示检方将「重新提出」案件",
+      "facts": [
+        "裁决：CNBC 称联邦法官周一驳回司法部对前科米以 2016 年 10 月向《纽约时报》泄露机密信息提出刑事指控的努力；科米被控故意向无权接收的人传递与国防有关的信息，并与他人合谋违法。半岛电视台称指控文件称科米「通过一名或多名共谋者指示 1 号个人」向一家全国性新闻机构的记者披露国防信息，该机构被认为是《纽约时报》。",
+        "理由：CNBC 援引麦克法登的意见说，政府援引国家安全相关犯罪的十年特别追诉时效，「但该法条只提到大陪审团作出的『起诉书』（indictment），而不是检察官提交的『刑事起诉书』（information）」；没有放弃权利的情况下，在犯罪五年后提出的 information「已超过时效」。CNBC 称麦克法登由特朗普任命。半岛电视台援引法官说，information 提交两个多月后、被指控的犯罪发生十多年后，大陪审团仍未作出起诉决定。",
+        "后续可能：CNBC 和卫报均援引麦克法登说，裁决「不妨碍大陪审团调查科米或对其及时起诉」；CNBC 援引法官称法院只是认定目前的 information「在法律上无效」。",
+        "司法部与科米方面回应：司法部发言人称裁决「并非针对案件实质」，而是认定指控超过追诉时效，「至于下一步，继续前进」（CNBC）。科米的律师帕特里克·菲茨杰拉德称这是「一个本不应提起的案件」，并说这起「轻率的起诉」进一步表明司法部为对科米进行「报复性起诉」而一再放弃原则（卫报、CNBC、半岛电视台）。菲茨杰拉德还说，第一届特朗普政府的两个不同检察官团队曾彻底调查此事并认定不应起诉（CNBC）。",
+        "特朗普回应：半岛电视台称特朗普在 G20 峰会期间对记者说司法系统有偏见、裁决「非常不公平」，并表示检方将「重新提出」（refile）案件；特朗普还说「我们不可能在华盛顿（法院）赢」。",
+        "其他案件：卫报称这是特朗普 2025 年 1 月重返白宫以来司法部对科米提出的第三组刑事指控。2025 年 11 月，弗吉尼亚州一名联邦法官驳回了指控科米 2020 年向国会撒谎的案件，理由是提起公诉的临时联邦检察官哈莉根（Lindsey Halligan）任命违法，司法部已上诉。CNBC 称科米今年 4 月第二次被起诉，涉及一张贝壳摆成「86 47」的社交媒体照片，检方称其为威胁总统生命，该案仍在审理；卫报称法官已同意在考虑驳回动议期间推迟诉讼程序。"
+      ],
+      "readingA": "由特朗普任命的法官以程序和时效理由驳回案件，加上科米方面指出此前两个检察官团队曾决定不起诉，支持了科米及其支持者关于这些案件带有政治动机的说法。连续两起案件被驳回，也反映出司法部在起诉程序上的问题。",
+      "readingB": "裁决并未涉及指控是否属实，司法部也强调裁决「并非针对案件实质」；法官明确表示大陪审团仍可调查或起诉，特朗普也表示将重新提出案件，因此案件未必就此结束。泄露国防信息的指控本身仍未被法院审理。",
+      "disagree": "分歧在于这起案件是司法部依法追究泄露机密行为，还是针对特朗普批评者的报复性起诉；以及司法部是否会通过大陪审团起诉重新启动案件。",
+      "synthesis": "可以确认的是法官驳回了以 information 方式提出的泄露指控，理由是超过五年追诉时效，且裁决不排除大陪审团起诉。司法部是否重新起诉、涉贝壳照片的案件如何进展，是下一步观察点。",
+      "unknown": "司法部是否会寻求大陪审团起诉或上诉；特朗普所说「重新提出」的具体方式；贝壳照片案的进展；2025 年撒谎案上诉的结果。",
+      "confidence": "高（裁决内容、理由和各方回应有 CNBC、卫报、半岛电视台报道）。",
+      "sources": [
+        {
+          "label": "CNBC：法官驳回针对詹姆斯·科米的刑事泄密案",
+          "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+        },
+        {
+          "label": "卫报：法官驳回特朗普官员对詹姆斯·科米的机密泄露指控",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations"
+        },
+        {
+          "label": "半岛电视台：法官驳回特朗普针对前 FBI 局长詹姆斯·科米的机密泄露案",
+          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：中东/以色列政治",
+      "title": "以色列新政府内阁周一一致批准设立国家调查委员会，调查 2023 年 10 月 7 日哈马斯领导的袭击，兑现总理艾森科特的竞选承诺；BBC 称委员会由五人组成，调查范围从 2014 年 8 月到 2026 年 1 月 26 日，包括战争期间的决策，目标是一年内提交中期报告、两年内提交完整结果。前总理内塔尼亚胡称其为「政治洗白委员会」，其结论「早已预定」；遇难者家属和获释人质团体欢迎这一决定。同日，摩洛哥国王任命该国首位驻以色列大使",
+      "facts": [
+        "内阁决定：BBC、卫报和 NPR 均称以色列新政府周一批准设立国家调查委员会。卫报称内阁一致通过，艾森科特在声明中说：「长期以来，我们一直带着问号……（这）是开始给出答案的最佳方式」「是学习和防止另一场灾难的最可靠方式」。BBC 援引艾森科特说：「我们无法抹去过去的失败，也无法抹去战争的痛苦，但我们可以为我们的过去和未来承担责任」。",
+        "委员会构成与权限：BBC 称五人委员会将「全面调查导致 10 月 7 日灾难的事实、情况和原因」，以及「应对措施和战争」；卫报称委员会由最高法院首席法官与总统协商设立，预计由五人组成，由一名前最高法院法官领导，有权传唤个人、强制提交证据，但证词不能用于其他法律程序；委员会将发布调查结果和建议，但无权提出刑事指控。NPR 称国家调查委员会传统上由退休最高法院法官领导。",
+        "调查范围：BBC 称调查范围从 2014 年 8 月上一场以色列与哈马斯战争结束，到 2026 年 1 月 26 日最后一具遇难人质遗体根据 2025 年 10 月停火协议从加沙归还之日；委员会还将审查战争目标和遣返在世及遇难人质的决策。卫报称范围为 2014 年至 2026 年 1 月最后一名被扣押在加沙的以色列人的遗体归还。NPR 称调查范围包括艾森科特担任军队总参谋长期间。艾森科特说他在这十年中担任了四年总参谋长、八个月战时内阁成员，「我将与所有人一起回答问题」（卫报）。",
+        "时间表：BBC 称委员会目标是一年内提交中期报告，两年内提交完整调查结果和建议；NPR 称委员会须在一年内发布初步调查结果的中期报告。",
+        "内塔尼亚胡及利库德反应：BBC 援引以色列媒体称，内塔尼亚胡对记者说：「这是一个政治洗白委员会，其结论早已预定。它意在分裂人民」。NPR 称利库德党发言人称其为「有偏见的政治委员会，结论早已预定」；NPR 还称新任利库德议员、最后一名从加沙返回的人质的母亲塔利克·格维利说，由于委员会成员由最高法院任命，委员会无法赢得公众信任。",
+        "家属反应与呼吁扩大范围：BBC 称代表幸存者、获释人质和遇难者家属的「十月委员会」说，内阁决定恢复了「以色列国的责任价值」。卫报称《国土报》总编辑阿卢夫·本说调查范围应扩大到加沙巴勒斯坦平民的大规模死亡和加沙大部分地区被夷平；联合阿拉伯名单议员哈桑·纳萨斯拉也呼吁调查包括加沙平民死亡。卫报称内塔尼亚胡得到部分遇难者家属支持，他们周一举行了小规模抗议。",
+        "伤亡数字：BBC 称袭击造成约 1,200 人死亡、251 人被劫持为人质，此后加沙有超过 74,890 人在以色列袭击中丧生（据加沙由哈马斯管理的卫生部门，联合国认为其数字可靠）。NPR 称约 1,200 人死亡、250 人被劫持为人质。",
+        "摩洛哥大使：卫报和 BBC 称摩洛哥国王穆罕默德六世周一任命齐内卜·本塔希拉为摩洛哥首位驻以色列大使；艾森科特本人是摩洛哥犹太移民之子，他感谢国王作出「历史性决定」。"
+      ],
+      "readingA": "设立国家调查委员会兑现了艾森科特的竞选承诺，回应了多数遇难者家属和获释人质长期以来的要求。委员会可传唤证人、审查范围包括政治领导层和战争期间决策，并覆盖艾森科特本人任职期间，显示新政府试图与内塔尼亚胡拒绝独立调查的做法划清界限。",
+      "readingB": "内塔尼亚胡及其阵营认为委员会由最高法院方面设立，带有政治偏向，且部分家属也持这一看法；委员会无权提出刑事指控，调查结果需要一到两年，能否被社会各方接受仍不确定。此外，调查是否充分涵盖加沙平民伤亡，也受到批评。",
+      "disagree": "分歧在于由国家调查委员会进行独立调查是否公正可信，尤其是委员会由最高法院方面设立；以及调查范围是否应包括加沙战争中的平民伤亡。",
+      "synthesis": "可以确认的是内阁已批准设立委员会，调查范围、权限和时间表已公布，内塔尼亚胡阵营反对，多数家属团体欢迎。委员会成员名单和实际调查进展将决定其公信力。",
+      "unknown": "委员会成员人选和主席；内塔尼亚胡和艾森科特何时作证；调查范围是否会扩大到加沙平民伤亡；委员会能否按期提交报告。",
+      "confidence": "高（内阁批准、委员会权限和时间表有 BBC、卫报、NPR 报道）；中（伤亡数字各家略有差异，加沙死亡人数来自哈马斯管理的卫生部门）。",
+      "sources": [
+        {
+          "label": "BBC：以色列新内阁批准对 2023 年 10 月 7 日袭击的调查",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+        },
+        {
+          "label": "卫报：以色列新政府批准对 2023 年 10 月 7 日袭击的调查",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+        },
+        {
+          "label": "NPR：与内塔尼亚胡决裂，以色列新政府启动 10 月 7 日调查",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        },
+        {
+          "label": "卫报：摩洛哥任命首位驻以色列大使以深化关系",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新：英国/俄罗斯网络攻击",
+      "title": "英国首相伯纳姆在前往 G20 峰会途中称，英国 6 月遭遇针对能源部门的网络攻击，「我们几乎可以肯定是俄联邦安全局（FSB）所为」，称这是「俄罗斯国家支持的首次针对英国能源基础设施的攻击」；他说英国将制裁与 FSB 有关的「第 16 中心」，并承诺「强有力的回应」。英国官员称攻击没有使英国能源供应面临风险；克里姆林宫称这一指责「毫无根据」",
+      "facts": [
+        "伯纳姆表态：卫报援引伯纳姆在前往迈阿密 G20 峰会途中对记者说：「6 月，我们在英国能源部门遭遇了一次网络攻击，我们几乎可以肯定是 FSB 所为」「这是俄罗斯国家支持的首次针对英国能源基础设施的攻击。几个月前波兰发生过类似事件，但正如我所说，我们几乎可以肯定是 FSB 实施的」。卫报称伯纳姆说英国将因这次针对英国能源部门的企图而制裁 FSB 第 16 中心，并承诺「强有力的回应」，「但我们很快会公布」。",
+        "影响：卫报称英国官员说攻击没有成功使英国能源供应面临风险，但能源部门已获通报新的防护方法；官员拒绝说明具体攻击目标，但据了解不涉及核部门。安全大臣贾维斯周一早上对 BBC 说：「我可以说的是，我们的能源供应没有受到重大威胁」，并称英国的防御「正受到对手的试探和攻击」，其中最主要的是俄罗斯，原因是英国支持乌克兰。",
+        "定性：卫报称据信这是俄罗斯国家首次试图攻击英国基础设施，而不仅仅是造成干扰；卫报另一篇分析称，这是莫斯科首次被官方指责实施此类网络攻击。卫报解释文章称，归因是与波兰合作完成的，波兰能源网去年曾遭第 16 中心攻击。",
+        "背景：卫报称英国和欧盟此前已认定 FSB 第 16 中心对 2025 年波兰能源系统遭攻击负责，该攻击危及近 50 万人的能源供应。伯纳姆说：「我们清楚看到俄罗斯在做什么，我们正与在迈阿密及其他地方的盟友合作，确保它付出代价」（卫报）。",
+        "俄方回应：卫报称克里姆林宫称伯纳姆的指责「毫无根据」。",
+        "更广泛的网络攻击与情报评估：卫报列举了近期针对英国机构和公司的多起网络攻击，包括 11 月底针对就业和养老金部的 AI 辅助攻击、上周投资平台 Hargreaves Lansdown 和英国原子能管理局遭入侵等，称这些攻击尚未造成巨大破坏。BBC 称投资平台 AJ Bell 周一表示遭疑似网络攻击，少数客户的信息被未经授权的第三方访问；时装零售商 New Look 周一也确认正在调查一起网络事件。卫报称英国武装部队负责人奈顿空军上将说，英国情报机构认为「2027 年普京极有可能加强对乌克兰的压力，并可能对北约国家采取日益强硬的『门槛以下』活动」。"
+      ],
+      "readingA": "英国首次公开将针对本国能源基础设施的网络攻击归因于俄罗斯情报机构，并宣布制裁，显示英国政府愿意公开回应「门槛以下」的敌对行动。攻击发生在 6 月而在 G20 前夕公布，也使英国在峰会上面对俄罗斯时有了更明确的立场。",
+      "readingB": "归因依赖情报判断，伯纳姆本人也只说「几乎可以肯定」，政府没有公布具体目标或证据细节；网络攻击归因本身存在不确定性，克里姆林宫否认。制裁和「强有力回应」的具体内容尚未公布，其实际影响仍待观察。",
+      "disagree": "分歧在于公开归因和制裁是否足以威慑俄罗斯的网络行动，以及在 G20 期间公布此事是否会影响英俄关系和乌克兰和平努力。",
+      "synthesis": "可以确认的是英国政府公开将 6 月针对能源部门的网络攻击归因于 FSB，并表示将制裁第 16 中心；官员称能源供应未受重大威胁。具体回应措施尚未公布。",
+      "unknown": "英国「强有力回应」和制裁的具体内容与时间；攻击的具体目标和手法；归因所依据的证据；俄罗斯是否进一步回应。",
+      "confidence": "中高（伯纳姆表态、制裁意向和俄方否认来自卫报多篇报道；贾维斯的相关表态亦经卫报转述 BBC）。",
+      "sources": [
+        {
+          "label": "卫报：英国指责俄罗斯对能源部门发动重大网络攻击",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+        },
+        {
+          "label": "卫报：解释——俄罗斯真的试图入侵英国能源网络吗，我们如何知道？",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
+        },
+        {
+          "label": "卫报：「FSB 第 16 中心」如何升级针对英国的俄罗斯网络攻击",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict"
+        },
+        {
+          "label": "BBC：投资公司 AJ Bell 成为最新一家遭疑似网络攻击的公司",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报：科技/网络安全",
+      "title": "网络攻击潮继续扩散：TechCrunch 援引安全公司称，周末数十个美国政府网站遭利用微软网络服务器软件新漏洞的攻击，至少 80 个政府系统遭使用 AI 驱动黑客工具 Artex 的攻击，研究人员称至少 1,800 台美国联邦 .gov 服务器尚未修补该漏洞；英国投资平台 AJ Bell 和零售商 New Look 称遭网络事件。另一方面，微软 Azure 周末宕机导致印度最大航空公司 IndiGo 取消 280 多个航班，微软周一又称 Microsoft 365 多项服务出现新故障；Meta 旗下 Instagram、Facebook 和 WhatsApp 周一也出现全球性访问故障后恢复",
+      "facts": [
+        "美国政府网站遭攻击：TechCrunch 称美国政府网站周末遭新一波网络攻击，此前安全研究人员披露了为这些网站提供支持的微软网络服务器软件中的新漏洞，该漏洞被称为 NemesIIS（编号 CVE-2026-142748），可让黑客无需凭据控制易受攻击的服务器；微软 12 月 8 日发布紧急补丁，但漏洞披露后数小时内黑客就开始大规模利用。SOCRadar 和 InfraWatch 等安全公司发现至少 80 个政府系统遭使用 AI 驱动黑客工具 Artex 的攻击；两家公司称这些黑客用中文写笔记，但目前不清楚幕后是谁。",
+        "受影响机构与未修补服务器：TechCrunch 援引路透社对底层数据的审查称，NASA、国家公园管理局和能源部在被入侵的政府域名之列；美国专利商标局确认发生「非常有限」的入侵。安全研究人员阿努拉格·森对 TechCrunch 说，美国联邦 .gov 域至少有 1,800 台易受攻击的服务器尚未修补。",
+        "美国其他措施：TechCrunch 称上周针对美国失业救济系统的网络攻击迫使至少七个州政府关闭面向公众的门户网站；美国社会保障署本周末表示正在切断与各州的部分计算机连接，以防止黑客进入其数据库。",
+        "英国：BBC 称 AJ Bell 表示发现一起「安全事件」，始于周五，少数客户的信息可被未经授权的第三方访问，客户资产和投资仍然安全；上周竞争对手 Hargreaves Lansdown 遭攻击，客户数据包括国民保险号码被获取，目前不清楚两起事件是否有关。New Look 周一确认正在调查一起网络事件，并「出于预防」暂停网站和应用程序交易，门店照常营业。",
+        "澳大利亚：卫报称 Woolworths 供应链仍受网络攻击影响，独立果蔬零售商顾客增加；Coles 周一表示自 Woolworths 停摆以来，其送货上门和自提时段几乎增加了三倍。",
+        "宕机事件：BBC 称微软 Azure 云平台宕机后，印度最大航空公司 IndiGo 取消了 280 多个航班，印度民航部称周一 IndiGo 约 12% 的计划航班被取消；BBC 称该航空公司将问题归因于软件故障，称没有网络攻击的证据。TechCrunch 称微软周一一刚解决周末 Azure 宕机，又称正在调查导致包括 Teams 在内的多项 Microsoft 365 服务中断的新问题，微软称问题影响西欧的 Azure Front Door 网络路由层，多数报告来自欧洲地区。半岛电视台援引 Meta 传播副总裁安迪·斯通说，周一「内部系统的技术问题」扰乱了部分服务，「这不是网络攻击」。"
+      ],
+      "readingA": "新漏洞披露后数小时即遭大规模利用、AI 工具被用于自动化攻击，以及大量政府服务器未及时修补，说明攻击速度已超过许多机构的修补速度，政府和关键基础设施面临持续压力。多家大型平台接连宕机，也凸显对云服务的依赖带来的系统性风险。",
+      "readingB": "微软和 Meta 均称相关宕机源于软件或内部系统故障，而非网络攻击，因此宕机与网络攻击潮应区分看待。美国政府网站遭攻击的幕后身份尚不清楚，安全公司只称黑客笔记为中文，不能据此确定归因；AJ Bell 等事件之间是否有关联也未知。",
+      "disagree": "分歧在于近期事件是同一波由 AI 辅助的攻击潮的延续，还是包括多种独立的技术故障和不同行为者；以及现有修补和防护措施能否跟上漏洞被利用的速度。",
+      "synthesis": "可以确认的是美国政府网站遭利用新漏洞的攻击、英国又有公司报告网络事件、Woolworths 影响仍在持续，以及微软、Meta 的宕机已恢复或正在处理。攻击者身份和事件之间的关联仍不清楚。",
+      "unknown": "美国政府网站攻击的幕后行为者；未修补服务器何时完成修补；AJ Bell 和 New Look 事件是否与此前攻击有关；微软新故障的根本原因；Woolworths 线上服务恢复时间。",
+      "confidence": "中高（各事件有 TechCrunch、BBC、卫报、半岛电视台报道）；中（攻击归因不明；宕机原因依据公司说法）。",
+      "sources": [
+        {
+          "label": "TechCrunch：新一波 AI 主导的黑客攻击袭击数十个美国政府网站",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+        },
+        {
+          "label": "BBC：投资公司 AJ Bell 成为最新一家遭疑似网络攻击的公司",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o"
+        },
+        {
+          "label": "卫报：Woolworths 遭网络攻击的影响持续，澳大利亚人转向独立杂货商",
+          "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite"
+        },
+        {
+          "label": "BBC：微软宕机后，印度最大航空公司取消 200 多个航班",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o"
+        },
+        {
+          "label": "TechCrunch：微软正在调查影响包括 Teams 在内的 Microsoft 365 服务的新故障",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+        },
+        {
+          "label": "半岛电视台：Instagram、Facebook、WhatsApp 在大范围故障后恢复",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：中东/伊朗战争与霍尔木兹海峡",
+      "title": "伊朗战争进入第十个月：CNBC 称伊朗革命卫队周一称向科威特阿里·萨利姆空军基地的一处美国通讯中心发射导弹和无人机，并称摧毁了该设施；科威特军方称其防空系统正在应对敌方无人机，未说明来源或美军基地是否被击中。英国海上贸易行动办公室（UKMTO）周一报告一艘油轮在阿曼附近通过海峡时被击中并起火。CNBC 援引特朗普周日的话说，美国可能对伊朗采取「攻势」，「把一切都了结」，并称将否决限制对伊朗军事行动的国防法案。欧盟周一以针对法国和其他国家工业控制系统的大规模破坏性网络攻击为由，制裁伊朗革命卫队网络部门",
+      "facts": [
+        "科威特基地遇袭说法：CNBC 称伊朗革命卫队周一称向科威特阿里·萨利姆空军基地的一处美国通讯中心发射导弹和无人机，并在伊朗国家通讯社 IRNA 发布的声明中称摧毁了该设施，称其被用于控制美国无人机。科威特军方称其防空系统正在应对敌方无人机，但未说明无人机来源或美军基地是否被击中；CNBC 称已联系美国中央司令部置评。",
+        "航运袭击：CNBC 称 UKMTO 周一报告一艘油轮在阿曼附近通过霍尔木兹海峡时被击中，船上起火；据该机构发布的信息，这使本月霍尔木兹海峡和阿曼湾已知的船只遇袭事件至少达到 10 起。CNBC 回顾称，革命卫队海军周日称五艘油轮触雷起火，美国中央司令部随后反驳称，没有任何船只在国际公认航道上触雷；联合海上信息中心称触雷报告未获证实，并确认周五在阿曼附近被不明投射物击中的油轮为「莱昂船长」号，船员安全。半岛电视台视频标题称印度外交部认为一艘阿联酋旗船只在阿曼附近海域遇袭，三名印度船员受伤、两人失踪，六名船员获救。",
+        "特朗普表态：CNBC 称特朗普周日在 G20 峰会前于佛罗里达州多拉尔与沙特国防大臣哈立德·本·萨勒曼会面时说，他将「不得不」否决包含限制军事行动条款的国防法案，「因为我们可能采取攻势，把一切都了结」；CNBC 称他没有宣布恢复打击的决定。CNBC 称战争已进入第十个月。半岛电视台视频称特朗普在 G20 上夸耀「解决战争」的记录，说希望「把伊朗和俄乌问题解决」。",
+        "国会：CNBC 称众议院上周四以 213 比 208 票通过一项战争权力决议，要求特朗普撤回参与对伊朗敌对行动的美军，除非获得国会授权，四名共和党人投了赞成票；民主党参议员达克沃思周日说，如果国防法案不包含对进攻性行动的限制，她将投反对票。",
+        "欧盟制裁：半岛电视台称欧盟周一宣布新制裁，针对伊朗革命卫队的网络部门「沙希德·卡维」，包括对该部门两名被指为领导官员的人员实施资产冻结和旅行禁令；制裁是对「针对法国和其他国家、以破坏为目的、针对工业控制系统的大规模行动」的回应。半岛电视台称 10 月数百家法国超市遭黑客攻击，冰箱和冷柜温度升至最高 50 摄氏度，法国 11 月指责革命卫队是幕后黑手。",
+        "外交与地区：CNBC 称美国继续对伊朗港口实施海上封锁；和平协议的外交谈判似乎陷入停滞，霍尔木兹海峡航运大幅受限，能源价格维持高位。BBC 称特朗普将于下周在佛罗里达接待以色列新总理艾森科特。"
+      ],
+      "readingA": "伊朗声称打击科威特的美军设施、海峡船只继续遇袭，说明在封锁持续、谈判停滞的情况下，冲突仍在升级，海上风险没有缓解。特朗普关于可能采取「攻势」的说法，加上国会试图限制军事行动，显示美国下一步行动存在不确定性。",
+      "readingB": "伊朗的说法尚未得到科威特或美国证实，科威特只说防空系统在应对无人机；此前伊朗关于油轮触雷的说法也遭美方反驳。特朗普的「攻势」言论可能是谈判或国会博弈中的施压手段，并不等同于已作出恢复打击的决定。",
+      "disagree": "分歧在于冲突是在走向新一轮升级，还是各方在通过施压寻求谈判筹码；以及国会能否限制总统对伊朗的军事行动。",
+      "synthesis": "可以确认的是伊朗声称袭击科威特的美军通讯设施、海峡又有油轮遇袭、特朗普表示可能采取攻势，以及欧盟对伊朗网络部门实施制裁。伊朗的袭击说法未经独立证实。美国中央司令部的回应和国会国防法案的进展是下一步观察点。",
+      "unknown": "科威特美军基地是否被击中及损失情况；阿曼附近遇袭油轮的细节和袭击者；美国是否会恢复对伊朗的打击；国防法案中的限制条款能否通过；欧盟制裁的实际影响。",
+      "confidence": "中（事件有 CNBC、半岛电视台报道，但伊朗的袭击说法为单方声明，未经独立证实；特朗普「攻势」言论为周日所说）。",
+      "sources": [
+        {
+          "label": "CNBC：「把一切都了结」：特朗普称美国可能对伊朗采取「攻势」",
+          "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+        },
+        {
+          "label": "半岛电视台：欧盟以超市遭黑客攻击为由对伊朗实施新制裁",
+          "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+        },
+        {
+          "label": "半岛电视台：印度称阿联酋船只在阿曼附近遇袭后有船员失踪",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman"
+        },
+        {
+          "label": "BBC：特朗普将于下周在佛罗里达接待以色列新总理",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    },
+    {
+      "n": 2,
+      "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+    },
+    {
+      "n": 3,
+      "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey"
+    },
+    {
+      "n": 4,
+      "title": "States sue to block rule that would allow sports betting on prediction markets",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+    },
+    {
+      "n": 5,
+      "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
+    },
+    {
+      "n": 6,
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways"
+    },
+    {
+      "n": 7,
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+    },
+    {
+      "n": 8,
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+    },
+    {
+      "n": 9,
+      "title": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments"
+    },
+    {
+      "n": 10,
+      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered"
+    },
+    {
+      "n": 11,
+      "title": "Judge dismisses criminal leak case against James Comey",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+    },
+    {
+      "n": 12,
+      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+    },
+    {
+      "n": 13,
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o"
+    },
+    {
+      "n": 14,
+      "title": "What are the powers of Israel’s new October 7 commission?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission"
+    },
+    {
+      "n": 15,
+      "title": "Judge dismisses Trump officials’ classified leak charges against James Comey",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations"
+    },
+    {
+      "n": 16,
+      "title": "UK electric vehicle sales target to be cut by government",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o"
+    },
+    {
+      "n": 17,
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+    },
+    {
+      "n": 18,
+      "title": "Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit"
+    },
+    {
+      "n": 19,
+      "title": "US and India announce trade deal at G20 summit",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    },
+    {
+      "n": 20,
+      "title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible"
+    },
+    {
+      "n": 21,
+      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html"
+    },
+    {
+      "n": 22,
+      "title": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset"
+    },
+    {
+      "n": 23,
+      "title": "How do the Houthis keep attacking Saudi Arabia?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia"
+    },
+    {
+      "n": 24,
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+    },
+    {
+      "n": 25,
+      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+    },
+    {
+      "n": 26,
+      "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html"
+    },
+    {
+      "n": 27,
+      "title": "Finnish president warns of ‘AI catastrophe’ at G20",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20"
+    },
+    {
+      "n": 28,
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+    },
+    {
+      "n": 29,
+      "title": "Russia-Ukraine war dominates discussions at G20 summit",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit"
+    },
+    {
+      "n": 30,
+      "title": "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort"
+    },
+    {
+      "n": 31,
+      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
+    },
+    {
+      "n": 32,
+      "title": "Former politicians to be investigated over Beirut port explosion",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion"
+    },
+    {
+      "n": 33,
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"
+    },
+    {
+      "n": 34,
+      "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front"
+    },
+    {
+      "n": 35,
+      "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html"
+    },
+    {
+      "n": 36,
+      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+    },
+    {
+      "n": 37,
+      "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html"
+    },
+    {
+      "n": 38,
+      "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html"
+    },
+    {
+      "n": 39,
+      "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says"
+    },
+    {
+      "n": 40,
+      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    },
+    {
+      "n": 41,
+      "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html"
+    },
+    {
+      "n": 42,
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+    },
+    {
+      "n": 43,
+      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
+    },
+    {
+      "n": 44,
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo"
+    },
+    {
+      "n": 45,
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "n": 46,
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update"
+    },
+    {
+      "n": 47,
+      "title": "Boeing to cut more than 800 workers in Washington state",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+    },
+    {
+      "n": 48,
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs"
+    },
+    {
+      "n": 49,
+      "title": "Will the West’s ‘reset’ with Israel mean any change?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change"
+    },
+    {
+      "n": 50,
+      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+    },
+    {
+      "n": 51,
+      "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users"
+    },
+    {
+      "n": 52,
+      "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais"
+    },
+    {
+      "n": 53,
+      "title": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+    },
+    {
+      "n": 54,
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+    },
+    {
+      "n": 55,
+      "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+    },
+    {
+      "n": 56,
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+    },
+    {
+      "n": 57,
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    },
+    {
+      "n": 58,
+      "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
+    },
+    {
+      "n": 59,
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do"
+    },
+    {
+      "n": 60,
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o"
+    },
+    {
+      "n": 61,
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo"
+    },
+    {
+      "n": 62,
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o"
+    },
+    {
+      "n": 63,
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o"
+    },
+    {
+      "n": 64,
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams"
+    },
+    {
+      "n": 65,
+      "title": "Ohio announces state’s first measles death since 1982 amid US outbreak",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak"
+    },
+    {
+      "n": 66,
+      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+    },
+    {
+      "n": 67,
+      "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran"
+    },
+    {
+      "n": 68,
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+    },
+    {
+      "n": 69,
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+    },
+    {
+      "n": 70,
+      "title": "India says sailors missing after attack on UAE boat near Oman",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman"
+    },
+    {
+      "n": 71,
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites"
+    },
+    {
+      "n": 72,
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+    },
+    {
+      "n": 73,
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+    },
+    {
+      "n": 74,
+      "title": "Israel’s new prime minister announces October 7 investigation",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation"
+    },
+    {
+      "n": 75,
+      "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
+    },
+    {
+      "n": 76,
+      "title": "EU split over Russian tourism ban – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+    },
+    {
+      "n": 77,
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+    },
+    {
+      "n": 78,
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+    },
+    {
+      "n": 79,
+      "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla"
+    },
+    {
+      "n": 80,
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+    },
+    {
+      "n": 81,
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+    },
+    {
+      "n": 82,
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+    },
+    {
+      "n": 83,
+      "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite"
+    },
+    {
+      "n": 84,
+      "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+    },
+    {
+      "n": 85,
+      "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime"
+    },
+    {
+      "n": 86,
+      "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general"
+    },
+    {
+      "n": 87,
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+    },
+    {
+      "n": 88,
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
+    },
+    {
+      "n": 89,
+      "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    },
+    {
+      "n": 90,
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o"
+    },
+    {
+      "n": 91,
+      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    },
+    {
+      "n": 92,
+      "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+    },
+    {
+      "n": 93,
+      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+    },
+    {
+      "n": 94,
+      "title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma"
+    },
+    {
+      "n": 95,
+      "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+    },
+    {
+      "n": 96,
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo"
+    },
+    {
+      "n": 97,
+      "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+    },
+    {
+      "n": 98,
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+    },
+    {
+      "n": 99,
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o"
+    },
+    {
+      "n": 100,
+      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict"
+    },
+    {
+      "n": 101,
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo"
+    },
+    {
+      "n": 102,
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    {
+      "n": 103,
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
+    },
+    {
+      "n": 104,
+      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
+    },
+    {
+      "n": 105,
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+    }
+  ]
+}
