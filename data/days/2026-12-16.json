@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-16",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/15 约 08:10，即 UTC 12/15 00:10）至本期（12/16 约 08:10，UTC 12/16 00:10），约 24 小时，覆盖欧美周二（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均抓取成功（卫报三个频道用浏览器标识返回 403，改用 curl 默认标识后成功；卫报科技频道跳转到 /us/technology/rss；CNBC 频道沿用浏览器标识抓取；CNBC 科技频道与 CNBC 头条频道部分重复，去重后另计入 6 条）。窗口内去重后共 214 条标题，其中 4 条已在此前简报索引中出现（1 条链接相同：英国电动汽车销售目标下调；3 条为同一事件的其他报道：塞尔维亚居民返回取物品、巴西原住民领袖拉奥尼去世、美国与越南和印度签署贸易协定）；索引再略去体育、娱乐、生活消费、个案犯罪、报纸摘要或视频版重复、此前已报道事件的后续以及市场评论、观点文章和次要国内或专题报道等 150 条，余 60 条。正文均为直接抓取的原文，科米案另参考了 CNN 的检索结果摘要。",
+  "thinDay": false,
+  "thinDayNote": "本期不算薄日：窗口内去重标题 214 条（上期 205 条），欧美周二新闻量较大。G20 峰会最后一天发布不提乌克兰战争的《多拉尔宣言》、特朗普闭幕表态及英国大使备忘录泄露，明尼苏达州以谋杀罪起诉射杀亚历克斯·普雷蒂的联邦移民特工，为主要话题；科米案大陪审团拒绝起诉、网络攻击潮（Allstate、MetLife、森宝利）、俄乌开战以来最大规模战俘交换、美国众议院国防法案程序性表决失败、英伟达据报暂停向中国运送部分 AI 芯片为续报。需注意：特朗普与习近平的晚宴在窗口结束前（北京时间周三约 07:50）开始，截至窗口结束所读报道只有两人会面的消息，没有会谈结果，中美贸易休战是否延期、是否讨论 AI 护栏均未知。第 3 条关于周一裁决理由的表述：昨日简报称适用于刑事起诉书（information）的是五年时效，卫报周二的报道则称法官说司法部错过了寻求起诉的十年期限，本期未重新核实裁决原文。第 5 条基辅遇袭死亡人数，卫报和 BBC 称至少 7 人，卫报直播的一处文字称至少 5 人。第 7 条英伟达暂停出货为路透社援引匿名消息人士的报道，经 TechCrunch 转述，英伟达未置评。第 2 条案件尚未审理，司法部称管辖权属于联邦。第 1 条英国大使备忘录内容来自卫报和 BBC 转述《泰晤士报》的报道。塞尔维亚爆炸：半岛电视台视频称巴里奇居民返回受损房屋取物品，死亡人数仍为至少 14 人，受伤超过 1,700 人，近 6,000 名居民曾被疏散，因属此前已报道的居民返回取物、无实质性新进展，未单列为续报。甘肃地震：本窗口的 RSS 列表中没有相关新报道。伊朗与霍尔木兹海峡：本窗口只有分析类视频和油价报道，未见实质性新进展，未单列。列入索引：委内瑞拉临时总统宣布赦免约 1,000 至 1,200 名因政治抗议被拘押者（卫报称约 1,200 人，BBC 称约 1,000 人）；联合国称海地卡尔富尔清剿帮派行动在 12 月 2 日至 10 日造成近 300 人死亡；特斯拉辅助驾驶系统获欧盟成员国批准；欧盟委员会提议禁止用 AI 解雇或处分员工；特朗普同意从 1 月 19 日起在 BBC 诽谤诉讼中接受宣誓作证；Anthropic 联合创始人杰克·克拉克称「奇点」已于今年夏天开始；以色列新外长拉皮德承诺打击定居者暴力。《纽约时报》与谷歌达成 AI 内容授权协议。本窗口之后关注：特朗普与习近平晚宴的结果、普雷蒂案是否移送联邦法院及奥乔亚是否到案、科米案周五听证会、众议院国防法案下一步、周三战俘交换、英伟达出货报道是否获确认、卢特尼克周四的出口管制听证。",
+  "vsYesterday": "续报：G20 线——峰会周二结束，最终宣言没有提及乌克兰战争，巴西拒绝签署；特朗普闭幕时说他认为普京比泽连斯基更想达成协议；特朗普把主席国移交给英国，伯纳姆称英国寻求的 AI 协议是自愿的；英国驻美大使称特朗普与普京的「友谊」阻碍乌克兰和平的备忘录被泄露；特朗普与习近平的晚宴在窗口末开始，尚无结果。科米案——大陪审团上周五拒绝起诉科米，法官周二批评司法部未及时告知法院。网络攻击线——Allstate 承认持续数周的故障由网络攻击造成，MetLife 确认客户信息被盗，英国森宝利称顾客个人数据被访问。俄乌线——双方开始开战以来最大规模的战俘交换，周二各交换 500 人。伊朗战争相关——众议院国防法案程序性规则被否决，民主党要求加入限制伊朗战争的条款。英伟达线——据报英伟达暂停向中国运送部分 AI 芯片，股价收于 2025 年 5 月以来最低。新话题：明尼苏达州以二级谋杀罪起诉射杀亚历克斯·普雷蒂的联邦移民特工。塞尔维亚线、甘肃地震、伊朗与霍尔木兹海峡：无实质性新进展，未单列。列入索引：委内瑞拉赦免政治抗议被拘押者；海地清剿帮派行动近 300 人死亡；特斯拉辅助驾驶获欧盟批准；欧盟拟禁止用 AI 解雇员工；特朗普同意在 BBC 诉讼中宣誓作证。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：美国/G20 迈阿密峰会",
+      "title": "G20 迈阿密峰会周二结束：白宫发布的《多拉尔宣言》没有提及乌克兰战争，半岛电视台称巴西拒绝签署；特朗普在闭幕记者会上说「我认为普京想达成协议，我不认为泽连斯基现在想达成协议」，并称与习近平的晚宴将讨论 AI「护栏」，「如果他们要设护栏，我们也会设」。特朗普把 G20 主席国移交给英国首相伯纳姆，伯纳姆强调英国寻求的 AI 安全协议是「自愿的」；英国驻美大使的一份泄露备忘录称特朗普与普京的「友谊」阻碍了乌克兰和平进程。特朗普与习近平的晚宴在窗口结束前开始，尚无会谈结果报道",
+      "facts": [
+        "《多拉尔宣言》：卫报称白宫发布了一份约 3,000 字的 G20 领导人宣言，没有提及乌克兰或俄罗斯对乌克兰的入侵；半岛电视台称巴西是明显的例外，拒绝签署该文件，G20 成员国南非未被邀请与会。宣言没有提及气候变化、俄乌战争、美国和以色列对伊朗的战争或关税，并称赞美国作为东道主的一年对「让 G20 再次伟大」作出了「积极贡献」（半岛电视台）。卫报称宣言也没有提及气候危机或可再生能源，但表示「原油和石油产品的健全储备体系使各国能够承受意外的供应中断」。",
+        "拉夫罗夫争议与乌克兰措辞：卫报称，宣言发布前数小时，美国国务卿鲁比奥和副总统万斯在周一晚海湖庄园晚宴上与俄罗斯外长拉夫罗夫谈笑的照片引发广泛批评；俄罗斯外交部发布的照片还显示拉夫罗夫与马斯克、威特科夫等人交谈，俄罗斯外交官称这些照片表明克里姆林宫正在摆脱 2022 年后的孤立。拉夫罗夫周二称，美国反对欧洲方面在最终宣言中提及乌克兰战争的提议，并说「我们坚决拒绝任何在最终宣言中加入政治化、以乌克兰为中心的措辞的企图」（半岛电视台）。意大利总理梅洛尼说泽连斯基本应与普京一同受邀（半岛电视台）。",
+        "特朗普闭幕表态：卫报直播报道，特朗普在峰会闭幕记者会上说：「我认为他想达成协议」，指普京；「我想泽连斯基不那么想达成协议，因为欧洲给了他那么多钱，他可能不需要」；「我认为普京想达成协议。我不认为泽连斯基现在想达成协议」。他在闭幕发言中重申「一个巴掌拍不响」，说：「我与泽连斯基相处得很好，与普京也相处得很好。但如果我坐在那里痛骂其中一方或另一方……我不骂泽连斯基」「需要两个人来达成协议。我是第三方，但我所能做的就是施加影响」。卫报称英国首相府驳斥了特朗普「一个巴掌拍不响」、认为乌克兰对战争未能结束负有部分责任的说法。NPR 援引特朗普说：「我是来实现和平的。如果我不在这里，情况会比你们想象的更糟」。",
+        "峰会第二天议程与成果：卫报称特朗普周二开始时说将合并若干场会议，并让领导人在座位上用餐，因为周一有约 36 次发言。宣言称 G20 国家关切「自由、安全和可预测的航行」，点名霍尔木兹海峡、曼德海峡和黑海（卫报、半岛电视台）。特朗普在多边签字仪式上宣布扩大「国际和平与繁荣特朗普之路」（TRIPP），土耳其、乌兹别克斯坦和哈萨克斯坦正式加入（半岛电视台）。特朗普称峰会前后 G20 领导人宣布对美投资和采购总额 6,250 亿美元，其中包括最后一天半的 580 亿美元（卫报直播）。",
+        "AI 与主席国交接：卫报称宣言使用特朗普偏好的「超级智能」（SI）一词，称 G20 经济体将「拥抱」AI 的快速发展和部署，同时强调应对与 SI 相关的风险，例如数字系统和关键基础设施的网络安全风险。伯纳姆说宣言对 AI 护栏的承诺与他希望在明年曼彻斯特峰会上促成的国际协议「大体相同」。卫报称特朗普周二正式把 G20 主席国移交给英国，把象征性的木槌交给伯纳姆；特朗普在峰会上说美国「完全拒绝任何试图建立一个限制或过度监管超级智能的全球主义体制的企图」，称美国必须「保护我们杰出的天才」。伯纳姆在闭幕讲话中说，明年的协议「一开始将是自愿的努力，我们在这里达成一致，然后把这些原则带回各自国家，按我们认为合适的方式实施」。美国贸易代表格里尔对 Politico 说英国不会在 AI 的未来中发挥「巨大作用」。英国政府周二发表声明说，AI 将是其明年 G20 主席国任期的「首要议程」（半岛电视台）。",
+        "特朗普与 AI 护栏、英伟达：卫报直播报道，特朗普被问及与习近平的晚宴是否会提出具体 AI 方案时说：「我们将讨论护栏，这在一定程度上取决于中国怎么做」「如果他们要设护栏，我们也会设护栏。但如果他们不设护栏，我们也不能」「有可能我们会设，有可能我们会一起设」。他在闭幕发言中说：「我们将讨论超级智能。讨论我们是否要共同设立护栏，还是根本不设护栏。但我们处于领先地位，我们必须保持领先。」卫报称特朗普还说英伟达的情况损害了经济，他已就此与习近平谈过。NPR 援引特朗普在记者会上为英伟达 CEO 黄仁勋辩护说：「芯片是我们现代的机枪。它是我们现代的武器。」",
+        "英国大使备忘录泄露：卫报称，英国驻美大使特纳写给伯纳姆、为 G20 做准备的私人备忘录被泄露（首先由《泰晤士报》报道），其中说特朗普对伊朗的「个人敌意」和他对普京的「友谊」仍然是「找到前进道路的阻碍」，并说中期选举后特朗普会「更像愤怒的小鸟而不是跛脚鸭」。卫报称备忘录还说特朗普对中期选举结果「感到惊讶，但并没有特别收敛」；卫报援引备忘录称，民主党在中期选举中重新夺回了参议院和众议院的控制权。备忘录还提醒伯纳姆在谈论 AI 安全国际共识时措辞要谨慎，以免被理解为呼吁国际管控。首相府说泄露调查正在进行，首相对大使有充分信心；卫报提到前任大使达罗克曾因批评特朗普的备忘录泄露而被召回。",
+        "特朗普与习近平晚宴：卫报直播报道，据美联社，特朗普在入口处迎接习近平，两人握手并在红地毯上合影，特朗普说「我的朋友，你好吗？」；直播称这次私人晚宴是特朗普最后一项预定的 G20 活动。该直播页面显示的更新时间为美国东部时间周二 19:01（北京时间周三 08:01）。BBC 称两人今年已三次会面，这次是第四次也是最后一次；BBC 称美中贸易休战将于 1 月 10 日到期，并称据其了解峰会前谈判进展放缓。截至窗口结束，所读报道中没有晚宴结果。"
+      ],
+      "readingA": "从多边主义角度看，峰会的结果体现了东道主对议程的主导：最终宣言回避了俄乌战争，拉夫罗夫公开感谢美国拒绝「以乌克兰为中心的措辞」，而特朗普在闭幕时把不愿达成协议的责任更多指向泽连斯基，这与周一多数欧洲领导人要求普京结束战争的表态形成对照。拉夫罗夫与美国高层谈笑的照片，以及宣言对气候问题的沉默，说明 G20 作为协调平台的作用被削弱，峰会更像一系列双边交易的舞台。",
+      "readingB": "从务实角度看，峰会仍产生了一些具体成果：宣言强调霍尔木兹海峡等航道的航行自由，TRIPP 走廊扩大到土耳其和中亚国家，特朗普称宣布了对美投资和采购。AI 方面，宣言承认了风险，英国接手主席国后把 AI 列为首要议程，伯纳姆以「自愿」方式寻求共识，为明年的讨论留下空间。特朗普表示愿意与中国讨论 AI 护栏，说明他并非完全排斥相关讨论，而是把条件与中国的做法挂钩。",
+      "disagree": "分歧在于宣言不提乌克兰是为了促成和平谈判而避免争执，还是对俄罗斯的让步；特朗普把责任更多归于泽连斯基是谈判策略，还是对侵略者的偏袒。另一分歧在于 AI 护栏：美国强调不让中国获得优势，英国主张自愿的国际共识，两者能否衔接仍不确定。",
+      "synthesis": "可以确认的是 G20 宣言没有提及乌克兰战争，巴西未签署；特朗普在闭幕时表示认为普京比泽连斯基更想达成协议；英国接任主席国并把 AI 列为明年重点；特朗普与习近平的晚宴在窗口末开始。晚宴是否涉及贸易休战延期或 AI 护栏，以及泄露备忘录是否影响英美关系，是下一步观察点。",
+      "unknown": "特朗普与习近平晚宴的结果，包括贸易休战是否延期、是否讨论 AI 护栏和英伟达问题；巴西拒绝签署宣言的具体理由；白宫对英国大使备忘录的反应；宣言文本中关于 AI 的完整表述。",
+      "confidence": "高（宣言内容、特朗普闭幕表态和主席国交接有卫报、半岛电视台、NPR 报道）；中（特朗普与习近平晚宴截至窗口结束只有开始的报道，没有结果；英国大使备忘录内容来自卫报转述）。",
+      "sources": [
+        {
+          "label": "卫报：G20 宣言在拉夫罗夫争议后未提及乌克兰战争",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+        },
+        {
+          "label": "半岛电视台：乌克兰、AI、能源安全主导 G20 最后一天讨论",
+          "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+        },
+        {
+          "label": "卫报直播：特朗普称他认为普京而非泽连斯基想达成协议；美中将讨论可能的 AI 护栏",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+        },
+        {
+          "label": "卫报：特朗普拒绝 AI 限制以「保护杰出的天才」，英国寻求国际安全协议",
+          "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
+        },
+        {
+          "label": "NPR：特朗普主持的 G20 峰会要点",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        },
+        {
+          "label": "卫报：英国大使告诉伯纳姆，特朗普与普京的「友谊」阻碍乌克兰进展",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador"
+        },
+        {
+          "label": "BBC：特朗普与习近平今年第四次会面，有什么利害关系？",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新：美国/移民执法枪击案",
+      "title": "美国明尼苏达州亨内平县检察官周二以两项二级谋杀罪起诉联邦海关与边境保护局特工赫苏斯·奥乔亚，指控他在今年 1 月 24 日明尼阿波利斯的移民执法行动中射杀重症监护护士亚历克斯·普雷蒂；起诉书称普雷蒂已被缴械并被制服后才遭枪击，共中弹 10 枪，其中 8 枪由奥乔亚射出。这是该案首次提出刑事指控；司法部称此案管辖权属于联邦政府，案件「很可能最终进入联邦法院」",
+      "facts": [
+        "指控：卫报称亨内平县检察官玛丽·莫里亚蒂周二对来自得州的海关与边境保护局（CBP）特工赫苏斯·奥乔亚提出指控；BBC 称奥乔亚现年 44 岁，被控两项二级谋杀罪，每项最高可判 40 年监禁，指控分别涉及有意图和无意图。BBC 称已对奥乔亚发出逮捕令，保释金定为 100 万美元，检方说他目前在得克萨斯州，如果他不自首，将寻求引渡。半岛电视台称指控包括一项故意和一项非故意二级谋杀，并发出了全国范围的逮捕令。",
+        "事件背景：卫报称普雷蒂是明尼阿波利斯的一名重症监护护士，近一年前在明尼阿波利斯街头被枪杀；特朗普政府 2025 年底向明尼苏达州派遣了数千名联邦移民特工，1 月初一名特工枪杀了在南明尼阿波利斯观察特工行动的三个孩子的母亲蕾妮·古德（37 岁），当月晚些时候一名特工枪杀了抗议移民执法的普雷蒂。卫报称在此之前两名特工都没有受到刑事指控。半岛电视台称古德于 1 月 7 日遇害。",
+        "起诉书内容：卫报称起诉书说普雷蒂胸部、背部、颈部和四肢共中弹 10 枪，奥乔亚射出其中 8 枪；普雷蒂当时已被缴械，跪在地上，一只手拿着眼镜，另一只手拿着手机，上半身被至少两名特工按住。起诉书称奥乔亚第一枪在「近乎接触的距离」射中普雷蒂左肩胛骨下方。卫报和 BBC 援引美联社称，尸检发现普雷蒂在五秒内中弹 10 枪。BBC 称另一名特工雷蒙多·古铁雷斯被指开了两枪，尚未被起诉，检方说对其行为的调查仍在进行。卫报称起诉书称奥乔亚是涉事特工中唯一没有佩戴执法记录仪的人，普雷蒂的枪从未开火，他持有有效的持枪许可证。",
+        "奥乔亚的说法：BBC 称奥乔亚 2026 年 6 月 29 日向联邦调查人员作出自愿陈述，承认自己是第一个多次向普雷蒂开枪的蒙面特工；他说听到有人喊普雷蒂有枪，并说看到普雷蒂在古铁雷斯胸前附近做出「伸手的动作」，他认为这构成对联邦官员的袭击。CNBC 援引起诉书称，奥乔亚说他当时想：「如果对方在打斗中有枪，我们也需要有枪」。",
+        "联邦与州的争议：事发时国土安全部称两名 CBP 特工是在自卫中开枪，称普雷蒂持有手枪并反抗缴械（BBC）。BBC 称司法部在回应州指控时说明尼苏达州的「庇护」政策造成了混乱，并说「这位明尼苏达州地区检察官知道此事的管辖权属于联邦政府，案件很可能最终进入联邦法院，那里才是它应属的地方」；司法部说它仍在调查此事。CNBC 援引代理副司法部长麦科特在 X 上的帖子说，司法部「将对抗把起诉政治化、针对联邦官员的地方检察官」，案件「会被移送联邦法院」。明尼苏达州总检察长基思·埃利森说联邦政府没有配合调查，「事实上他们做的恰恰相反」（BBC）；莫里亚蒂说联邦政府「继续阻挠我们」（卫报）。",
+        "家属与其他反应：普雷蒂的父母迈克尔和苏珊在声明中说，过去一年对家人来说「痛苦而残酷」，「今天提出的证据证实了我们在一月亲眼所见：我们的儿子被处决，他最后的举动是帮助一位明尼苏达同胞」，并说其中一名枪手仍逍遥法外，「因为联邦政府继续扣留证据来庇护他」（卫报、BBC）。BBC 称特朗普政府和事发时负责的前边境巡逻队指挥官格雷格·博维诺批评了这些指控，博维诺在社交媒体上称奥乔亚是「英雄」。卫报称埃利森说：「耶稣·奥乔亚据称作出了个人决定，他将为此负责。但点燃导火索的是唐纳德·特朗普，而亚历克斯·普雷蒂已经不在了。」埃利森还说对古德遇害案的调查仍在进行。"
+      ],
+      "readingA": "从问责角度看，州检察官在事件近一年后依据起诉书所述的证据提出谋杀指控，包括普雷蒂已被缴械、被制服时遭近距离枪击，以及部分联邦特工和执法培训人员对是否有必要使用致命武力的质疑，说明州层面认为有足够理由追究开枪者的刑事责任。家属长期呼吁追责，指控被视为对联邦与州之间证据争议的回应。",
+      "readingB": "从联邦执法角度看，司法部认为此事管辖权属于联邦，并称案件很可能移送联邦法院；事发时国土安全部称特工是在自卫中开枪，奥乔亚本人说他听到普雷蒂有枪的喊声，并认为普雷蒂的动作构成袭击。案件还涉及联邦官员在执行联邦任务时能否被州政府起诉的问题，此前另一起明尼苏达州起诉联邦特工的案件中，得州州长曾拒绝协助引渡。",
+      "disagree": "分歧在于枪击是过度使用致命武力，还是特工在认为对方有枪的情况下作出的反应；以及州政府是否有权起诉执行联邦任务的联邦特工。此外，联邦政府是否阻碍了州调查，双方说法不一。",
+      "synthesis": "可以确认的是明尼苏达州检察官对奥乔亚提出了两项二级谋杀指控，并发出逮捕令；另一名开枪的特工古铁雷斯尚未被起诉；司法部表示案件管辖权属于联邦。案件是否移送联邦法院、奥乔亚是否到明尼苏达州受审，是下一步观察点。",
+      "unknown": "奥乔亚是否自首或被引渡；案件是否被移送联邦法院以及结果；对古铁雷斯的调查结果；联邦政府掌握但尚未向州方移交的证据；古德遇害案的调查进展。",
+      "confidence": "高（指控内容、起诉书细节和各方回应有卫报、BBC、半岛电视台、CNBC 报道）。",
+      "sources": [
+        {
+          "label": "卫报：明尼苏达州检察官以谋杀罪起诉射杀亚历克斯·普雷蒂的联邦特工",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+        },
+        {
+          "label": "BBC：美国移民特工因亚历克斯·普雷蒂枪击案被控谋杀",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo"
+        },
+        {
+          "label": "半岛电视台：射杀亚历克斯·普雷蒂的美国移民特工被控二级谋杀",
+          "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+        },
+        {
+          "label": "CNBC：边境巡逻队特工在明尼阿波利斯被控谋杀亚历克斯·普雷蒂",
+          "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：美国政治/科米案",
+      "title": "司法部检察官周二在法庭上透露，联邦大陪审团上周五拒绝就涉嫌泄密起诉前 FBI 局长詹姆斯·科米，此事发生在周一法官驳回司法部泄密指控之前；华盛顿联邦治安法官齐亚·法鲁奇指责司法部没有及时告知法院大陪审团的这一决定，称司法部「正在放弃其责任」。司法部说「尊重大陪审团程序」，并表示调查仍在继续",
+      "facts": [
+        "大陪审团决定：卫报称一名检察官周二告诉法官，联邦大陪审团上周拒绝就涉嫌泄密起诉前科米；这一决定是在周五作出的，几天后联邦法官驳回了指控科米十年前授权向记者披露机密材料的一份不同寻常的起诉文件。CNN（检索结果）称大陪审团的拒绝被称为「不予起诉」（no true bill），由治安法官法鲁奇周二在法庭上披露。",
+        "法官批评：CNN 援引法鲁奇说：「司法部正在放弃其责任」，他质问司法部律师为何没有通知法院大陪审团拒绝起诉；司法部和法官就通知义务属于检察官还是大陪审团首席陪审员发生激烈争执。CNN 称法鲁奇说法院规则要求「立即以书面形式」报告不予起诉的决定，并计划周五下午再举行一次听证会进一步审查司法部的做法。CNN 称检察官法拉纳克说他周二已告知科米的律师大陪审团拒绝起诉。",
+        "与周一裁决的关系：卫报周二的报道称，特朗普任命的地区法官特雷弗·麦克法登周一驳回了这份起诉文件，「称司法部错过了就 2016 年 10 月的指控寻求起诉的十年期限」，但为检方就更近期的指控寻求起诉留下了可能性。CNN 称麦克法登驳回指控是因为司法部没有在期限前通过大陪审团获得批准，且最近几周也没有获得大陪审团起诉。",
+        "司法部回应：CNN 援引司法部发言人说：「我们尊重大陪审团程序。进行了彻底的调查，我们严肃对待违反国家安全和间谍法的行为」「这项调查仍在继续，这是追求正义所应有的」。CNN 称特朗普政府仍有可能再次寻求大陪审团批准对科米的指控。",
+        "案件背景：卫报称科米于 2017 年 5 月被特朗普解雇；第一起针对科米的刑事案件指控他对国会撒谎，后因法官认定检察官任命非法而被驳回。另一项尚未了结的起诉指控科米通过一张摆成「86 47」的贝壳照片威胁特朗普，科米要求驳回该案的申请仍在审理中（卫报）。卫报称科米的律师在近期法庭文件中说，特别检察官达勒姆 2018 年 12 月曾写了一份机密备忘录，建议不就此次披露对任何人提出刑事指控；2019 年开启的第二次调查于 2020 年 2 月在没有提出任何指控的情况下结束。"
+      ],
+      "readingA": "从司法程序角度看，大陪审团拒绝起诉、加上周一法官驳回指控，说明司法部在这起案件中连续受挫；治安法官对司法部未及时告知法院的批评，也反映出法院对司法部处理方式的不满。考虑到此前两次调查都没有提出指控，这进一步削弱了案件的可信度。",
+      "readingB": "从检方角度看，司法部表示尊重大陪审团程序，并称调查仍在继续；检察官辩称通知法院的义务在大陪审团首席陪审员，而非法庭所说的检察官。大陪审团的决定并不等于对事实的最终认定，司法部仍可能再次寻求起诉，麦克法登周一的裁决也没有排除及时的大陪审团起诉。",
+      "disagree": "分歧在于大陪审团拒绝起诉是案件缺乏依据的证明，还是检方仍可补救的程序性挫折；以及司法部没有及时告知法院是违反规则，还是通知义务本不在检察官身上。",
+      "synthesis": "可以确认的是大陪审团上周五拒绝起诉科米，司法部直到周二才在法庭上披露；治安法官批评了司法部，并计划周五再举行听证会。司法部是否再次寻求起诉、周五听证会的结果，是下一步观察点。",
+      "unknown": "司法部是否会再次向大陪审团提出起诉；周五听证会的结果；贝壳照片案的进展；司法部未及时通知法院是否会带来进一步后果。",
+      "confidence": "高（大陪审团决定和法官批评有卫报报道和 CNN 检索结果）；中（关于周一裁决理由的表述：昨日简报和检索到的其他报道称适用于 information 的是五年时效，而卫报周二报道称法官说司法部错过了十年期限）。",
+      "sources": [
+        {
+          "label": "卫报：联邦大陪审团拒绝就涉嫌泄密起诉詹姆斯·科米",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury"
+        },
+        {
+          "label": "CNN：大陪审团拒绝起诉詹姆斯·科米，但司法部没有告知法院",
+          "url": "https://www.cnn.com/2026/12/15/politics/doj-failure-indict-comey-judge-reprimand"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：科技/网络安全",
+      "title": "网络攻击潮继续：美国保险商 Allstate 在向美国证券交易委员会提交的文件中承认，自 11 月 18 日起持续数周的系统故障是其认为的「AI 驱动的网络攻击」所致；MetLife 在监管文件中确认，11 月 18 日的网络攻击导致其美国团体福利门户中的信息被窃取。英国方面，第二大连锁超市森宝利称其圣诞食品预订网站遭黑客入侵，数千名顾客的姓名、地址等个人信息被访问",
+      "facts": [
+        "Allstate：TechCrunch 称 Allstate 此前告诉员工其大规模系统故障是「必要的」，周二终于承认原因是网络攻击；公司在新提交给美国证券交易委员会的文件中说，其系统遭到了它现在认为是 AI 驱动的网络攻击，因此需要让应用程序下线并暂停访问其他系统。文件称：「从 2026 年 11 月 18 日开始，Allstate 公司在其技术环境中发现了可疑活动时段」。公司说仍在调查事件的「全部范围、性质和影响」，但认为事件没有也不会对其财务状况产生「重大影响」。",
+        "Allstate 的披露与代理商：TechCrunch 称，按法律上市公司须在认定网络事件具有重大影响后四个工作日内向 SEC 提交 8-K 文件披露，而 Allstate 直到现在才提交文件，并且仍称影响不重大。TechCrunch 援引消息人士称，Allstate 管理层在一次内部会议上承认为代理商在故障期间产生的运营开支提供经济援助，每名代理商最少 500 美元、最多 15,000 美元，平均约 2,000 美元。文件还称公司正在与执法部门合作，并回应监管机构的询问。",
+        "MetLife：TechCrunch 称 MetLife 周二在向 SEC 提交的文件中确认，黑客在 11 月 18 日的网络攻击中窃取了其美国客户的信息；攻击没有影响公司向客户提供福利的能力，但其美国团体福利门户中的信息被暴露。目前不清楚被盗数据的具体类型，以及 MetLife 计划通知多少人。",
+        "森宝利：卫报称森宝利成为最新一家遭网络攻击的大型零售商，数千名顾客的个人数据被访问，包括姓名和地址；公司称入侵与其圣诞食品预订网站有关，顾客可在该网站预订火鸡、奶酪和甜点到店自取。被访问的信息包括姓名、电子邮件地址、家庭住址和电话号码。BBC 称该网站的用户只占其整体顾客群的少数。森宝利发言人说密码、Nectar 积分信息和支付卡号没有被访问，订单没有受到影响，网站已经安全。",
+        "更大范围：卫报称上周 B&Q、Wickes 和 Travis Perkins 的网站曾关闭，其中 Travis Perkins 确认遭遇网络事件；New Look 上周五开始调查导致其网站关闭的入侵，网站仍然关闭。卫报称上周 Hargreaves Lansdown 遭入侵，黑客访问了可能多达数百万顾客的余额信息和国民保险号码；周末 Wizz Air、Jet2、Premier Inn 和 Gumtree 等也发生数据泄露，瑞安航空 50 万名顾客的私人数据在第三方平台上被泄露。BBC 称瑞安航空、Jet2 和维珍大西洋受到第三方支付服务 Apexx 数据泄露的影响，目前不清楚近期一系列网络安全事件是否有关联。TechCrunch 称保险公司 Athene 周一说黑客在一次涉及 AI 黑客工具的网络攻击后窃取了「大量」个人的信息，Principal Financial 仍在从上周的网络攻击中恢复。"
+      ],
+      "readingA": "从风险扩散角度看，保险、福利和零售行业接连报告数据被盗，Allstate 在故障持续数周后才承认是网络攻击，说明企业和顾客难以及时了解风险。多家报道把这波攻击与 AI 黑客工具的扩散联系起来，攻击者追求速度而非隐蔽，防守方难以及时应对。",
+      "readingB": "从企业应对角度看，森宝利称已迅速控制事件，支付卡号和密码未受影响，网站继续运营；Allstate 称事件不会对其财务状况产生重大影响，并向代理商提供援助。各事件是否有关联尚不清楚，部分泄露发生在第三方平台，说明问题也可能出在供应链而非企业自身系统。",
+      "disagree": "分歧在于这波事件是同一波有组织的 AI 驱动攻击，还是多个独立事件；以及 Allstate 延迟披露是否合理，公司称影响不重大，而代理商承受了业务损失。",
+      "synthesis": "可以确认的是 Allstate 承认其故障源于网络攻击，MetLife 确认美国客户信息被盗，森宝利确认顾客个人信息被访问。各事件之间是否有关联、Allstate 事件的全部影响，是下一步观察点。",
+      "unknown": "Allstate 事件的全部范围和影响，以及是否有顾客数据被盗；MetLife 被盗数据的类型和受影响人数；森宝利受影响顾客的确切人数（卫报称「数千名」）；各事件是否有关联及幕后身份。",
+      "confidence": "中高（各事件有 TechCrunch、卫报、BBC 报道，多依据公司声明或监管文件）；中（攻击归因和事件之间的关联不明）。",
+      "sources": [
+        {
+          "label": "TechCrunch：Allstate 终于承认大规模技术故障由 AI 驱动的网络攻击造成",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+        },
+        {
+          "label": "TechCrunch：MetLife 确认 11 月网络攻击后发生数据泄露",
+          "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+        },
+        {
+          "label": "卫报：森宝利遭网络攻击后黑客访问顾客个人数据",
+          "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+        },
+        {
+          "label": "BBC：森宝利遭数据泄露，网络事件持续发生",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：俄乌战争",
+      "title": "俄罗斯与乌克兰周二在白俄罗斯开始交换战俘：双方各交换 500 人，数百人将在周三交换，预计总数超过 3,000 人；BBC 称这是双方开战以来规模最大的一次交换。同一天，基辅市长称俄罗斯对乌克兰首都的弹道导弹袭击造成至少 7 人死亡",
+      "facts": [
+        "交换规模：BBC 称莫斯科和基辅都表示，俄乌之间大规模战俘交换的第一阶段已在白俄罗斯进行；周二双方各交换 500 人，数百人将在周三交换，预计总数超过 3,000 人。半岛电视台的视频标题为「俄罗斯和乌克兰释放 1,000 名战俘」。",
+        "被释放人员：BBC 援引泽连斯基说，获释的乌克兰人中有「重病和重伤」人员，另一些人自 2022 年俄罗斯全面入侵开始以来一直被俄方关押。BBC 描述获释者面容消瘦、剃光头发，「讲述着遭受虐待和营养不良的故事」。白俄罗斯国家媒体贝尔塔发布的视频中，一名男子说：「直到最后我都不知道自己是否会被交换。现在，五年来我第一次感到快乐。」",
+        "协议与安排：BBC 称周二的交换按乌克兰的说法是第 78 次，是上个月俄罗斯、乌克兰和美国在阿布扎比举行的最近一次三方会谈中商定的；特朗普上周末在与普京通话后确认交换将进行。BBC 称美国特使威特科夫和库什纳预计将出席周三的战俘交换。俄罗斯人权专员兰德拉托娃在白俄罗斯戈梅利的机场会见了乌克兰对应官员卢比涅茨。",
+        "背景与袭击：BBC 称战俘交换几乎是基辅和莫斯科之间唯一合作的领域，并称人们希望停火和战俘交换能够建立信任，帮助推动结束战争。BBC 援引基辅市长克利奇科说，周二俄罗斯对乌克兰首都的弹道导弹袭击造成至少 7 人死亡、另有 10 人受伤，并造成停电；卫报也称这次袭击造成至少 7 人死亡，但卫报直播的一处文字称至少 5 人死亡。"
+      ],
+      "readingA": "从建立信任的角度看，这是开战以来规模最大的一次交换，由美俄乌三方会谈商定，美国特使还将出席周三的交换，说明在停火谈判停滞的情况下，双方仍能在人道主义问题上合作，这可能为更广泛的谈判积累一定信任。",
+      "readingB": "从战争现实角度看，同一天基辅遭到弹道导弹袭击并造成多人死亡，泽连斯基称俄罗斯在这样的时刻仍在设法让和平「不会更近」。战俘交换多年来一直在进行，本身并不意味着和平谈判取得进展，而且 G20 峰会上各方在乌克兰问题上的分歧依然明显。",
+      "disagree": "分歧在于大规模战俘交换是否是通向停火与和平的步骤，还是与战事并行、不能说明谈判进展的人道主义安排。",
+      "synthesis": "可以确认的是周二双方各交换 500 名战俘，预计总数超过 3,000 人，周三将继续交换；同一天基辅遭导弹袭击，死亡人数报道多为至少 7 人。周三交换是否完成、节日停火是否落实，是下一步观察点。",
+      "unknown": "交换的最终总人数；周三交换是否如期进行；美国特使出席后是否有进一步谈判；基辅遇袭死亡人数的确切数字。",
+      "confidence": "高（交换规模和安排有 BBC 报道）；中（基辅遇袭死亡人数卫报直播前后表述为至少 5 人和至少 7 人）。",
+      "sources": [
+        {
+          "label": "BBC：俄罗斯和乌克兰开始战争以来规模最大的战俘交换",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+        },
+        {
+          "label": "卫报：G20 宣言在拉夫罗夫争议后未提及乌克兰战争",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报：美国政治/国防授权法案与伊朗战争",
+      "title": "美国众议院周二以 212 比 216 否决了一项程序性规则，使 1.14 万亿美元的国防授权法案无法进入辩论和最终表决；四名共和党保守派议员与民主党一起投了反对票。卫报称，如果法案最终未能通过，国会将是 65 年来首次未能批准这项必须通过的立法；民主党表示，除非法案包含对伊朗战争的限制，否则不会支持",
+      "facts": [
+        "表决结果：卫报称一群保守派议员反对，与民主党一起投票反对一项允许就《国防授权法案》（NDAA）进行辩论和最终表决的程序性规则；表决结果为 212 比 216，肯塔基州的托马斯·马西、印第安纳州的维多利亚·斯帕茨、俄亥俄州的沃伦·戴维森和田纳西州的蒂姆·伯切特没有接受众议院议长约翰逊推动规则的请求。目前还不清楚约翰逊下一步会怎么做。",
+        "民主党的条件：卫报称民主党表示，除非法案包含对伊朗战争的限制，否则不会支持 NDAA，而特朗普已表示可能否决这样的法案。众议院民主党领袖杰弗里斯说，法案停滞是因为民主党拒绝为「唐纳德·特朗普鲁莽而代价高昂的选择战争再多给一分钱」。众议院军事委员会民主党首席成员亚当·史密斯说，如果没有有意义的伊朗条款，他不会投票支持法案；民主党修正案将禁止在没有国会批准或正式宣战的情况下为在伊朗的进攻行动提供额外资金。",
+        "伊朗战争与背景：卫报称特朗普周日说，如果法案包含此类限制，他可能会否决，并称这一努力「不爱国」。卫报称这场战争始于 2 月 28 日，原本预计持续数周，但除了 7 月的短暂停火外并未结束；根据五角大楼监察长的数据，到 9 月底战争费用已接近 470 亿美元，对长期军事行动的不满影响了共和党在 11 月中期选举中的表现。上周四名共和党人与民主党一起通过了一项战争权力决议。",
+        "历史与时间：卫报称自 1961 年以来国会每年都通过国防政策法案；由于共和党将在 1 月失去众议院，法案要么在共和党掌握多数的最后几天通过，要么拖到明年，届时前景不确定。周二的规则表决是在上周类似努力失败之后进行的，当时 14 名共和党人与民主党一起否决了该措施。此前被众议院阻止的规则还包含《外国情报监视法》第 702 条监控权力的续期，领导层后来把两项法案分成不同的规则。卫报称法案未通过不会导致政府停摆，特朗普周六签署了为大多数机构提供资金至 3 月 19 日的法案。",
+        "参议院：卫报称参议院方面民主党与白宫的谈判已持续数周；民主党主要谈判代表蒂姆·凯恩周一说「协议的要素已经具备」，参议院军事委员会共和党主席罗杰·威克周四对 The Hill 说法案「可能下周完成」，共和党多数党领袖约翰·图恩则说特朗普公开表示的疑虑使人难以看到协议达成。"
+      ],
+      "readingA": "从国会权力角度看，民主党要求把对伊朗战争的限制写入国防法案，是在行使国会对战争拨款的权力；上周战争权力决议获得部分共和党人支持，说明对战争的不满跨党派存在。共和党内部分裂使议长难以推进法案，也反映了中期选举后共和党的处境。",
+      "readingB": "从行政和国防角度看，特朗普认为限制伊朗战争的条款「不爱国」，并表示可能否决；部分共和党保守派反对的是规则本身，理由各不相同。国防授权法案涉及军队运作的整体安排，如果因伊朗条款或党内分歧而无法通过，可能影响国防政策的连续性，尽管不会导致政府停摆。",
+      "disagree": "分歧在于把伊朗战争限制写入国防法案是国会应有的监督，还是会削弱战争期间的军事行动；以及共和党能否在失去众议院多数之前通过法案。",
+      "synthesis": "可以确认的是众议院程序性规则以 212 比 216 被否决，四名共和党人投了反对票；民主党把支持与伊朗战争限制挂钩，而特朗普表示可能否决带有此类限制的法案。议长下一步安排、参议院谈判结果，是下一步观察点。",
+      "unknown": "约翰逊是否会再次安排表决或修改法案；四名共和党反对者的具体理由；参议院能否达成协议；法案是否会拖到明年。",
+      "confidence": "高（表决结果、各方立场和背景有卫报报道）。",
+      "sources": [
+        {
+          "label": "卫报：部分共和党人拒绝支持，1.14 万亿美元国防法案未能在众议院通过",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：科技/AI与中美",
+      "title": "TechCrunch 援引路透社报道称，英伟达正在暂停向中国运送部分 AI 芯片，尽管按现行美国出口管制法律出售这些芯片在技术上是允许的；报道称暂停涉及 L20、RTX Pro 5000 和 RTX Pro 6000D 等四款芯片，并称英伟达已告知客户取消 12 月少量运送新开发的 RTX Pro 5500 的计划。CNBC 称英伟达股价周二下跌 3.6%，收于 119.18 美元，为 2025 年 5 月以来最低收盘价",
+      "facts": [
+        "暂停出货报道：TechCrunch 援引路透社及匿名消息人士称，英伟达正在暂停向中国运送部分 AI 芯片，尽管按现行美国出口管制法律出售这些芯片在技术上是允许的。TechCrunch 称如果属实，这一决定似乎是受到针对 CEO 黄仁勋的一系列调查的推动，黄仁勋因涉嫌把英伟达一些更强大的 AI 芯片转移到中国而受到批评。英伟达没有立即回应置评请求。",
+        "涉及芯片：TechCrunch 援引路透社称，英伟达将暂停销售四款用于运行 AI 模型和训练较小模型的芯片，包括 L20、RTX Pro 5000 和 RTX Pro 6000D。报道还称公司已告知客户取消 12 月少量运送新开发的 RTX Pro 5500 芯片的计划，部分原因是该系统的计算能力将超过美国出口管制限制；取消计划将影响中国科技巨头字节跳动、阿里巴巴和腾讯，这三家公司已为 RTX Pro 5500 显卡合计准备了超过 350 亿美元。",
+        "此前立场：TechCrunch 称仅两周前黄仁勋还在为公司的中国战略辩护，称在有限制的情况下向中国销售芯片是确保美国在 AI 基础设施领域主导地位的最佳策略，并说英伟达「遵守了所有适用的出口管制和国家安全法律」。TechCrunch 称上个月美国宣布新的出口管制后，英伟达据报暂停了向马来西亚、泰国、新加坡和印度尼西亚等东南亚部分国家运送芯片。",
+        "股价：CNBC 称英伟达股价周二下跌 3.6%，收于 119.18 美元，为 2025 年 5 月以来最低收盘价，三周前黄仁勋回归 CEO 带来的提振进一步消退。CNBC 称上周四收盘时股价已跌破 11 月 20 日（宣布前最后一个交易日）的 125.53 美元；11 月 23 日英伟达宣布黄仁勋复职后股价上涨 31%。",
+        "调查与听证：CNBC 称商务部长卢特尼克定于周四在参议院银行委员会关于美国出口管制的听证会上作证；英伟达董事会正在调查黄仁勋与新加坡 Megaspeed 前高管的关系是否违反美国法律或公司政策。NPR 称服务器制造商 Super Micro 今年前九个月游说支出约 190 万美元，而去年全年约为 1 万美元；上周公布的扩大起诉书指控一名中国商人与两名前 Super Micro 相关人员共谋将装有英伟达高端芯片的服务器走私到中国，司法部没有起诉 Super Micro。"
+      ],
+      "readingA": "从合规和压力角度看，英伟达暂停销售在法律上仍被允许的芯片，如果报道属实，说明公司在调查和国会压力下趋于谨慎，也可能是在向美国政府表明合作态度。这与黄仁勋两周前为对华销售辩护的立场形成对比。",
+      "readingB": "从商业和市场角度看，报道来自匿名消息人士，英伟达未予置评；暂停可能与具体芯片的出口限制或客户需求有关，而不一定是对调查的回应。股价下跌反映的因素可能更多，包括黄仁勋复职后市场热情消退，不能单独归因于出货报道。",
+      "disagree": "分歧在于暂停出货是英伟达迫于调查压力主动收紧，还是出于出口管制或商业考虑；以及这是否意味着英伟达对华策略的根本转变。",
+      "synthesis": "可以确认的是路透社报道英伟达暂停向中国运送部分 AI 芯片，英伟达未予置评；英伟达股价周二收于 2025 年 5 月以来最低。英伟达是否正式确认、卢特尼克周四听证会上的说法，是下一步观察点。",
+      "unknown": "英伟达是否确认暂停出货及其原因；暂停的持续时间和涉及的客户；卢特尼克周四听证会上是否涉及此事；特朗普与习近平晚宴是否讨论英伟达问题。",
+      "confidence": "中（暂停出货为路透社援引匿名消息人士的报道，经 TechCrunch 转述，英伟达未置评）；高（股价数据有 CNBC 报道）。",
+      "sources": [
+        {
+          "label": "TechCrunch：英伟达据报暂停向中国运送 AI 芯片",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "label": "CNBC：英伟达股价跌破 120 美元，为 2025 年 5 月以来最低收盘价",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+        },
+        {
+          "label": "NPR：芯片走私受到审查之际，英伟达合作伙伴 Super Micro 加大游说力度",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo"
+    },
+    {
+      "n": 2,
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+    },
+    {
+      "n": 3,
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+    },
+    {
+      "n": 4,
+      "title": "Federal grand jury declined to indict James Comey over alleged leak",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury"
+    },
+    {
+      "n": 5,
+      "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+    },
+    {
+      "n": 6,
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees"
+    },
+    {
+      "n": 7,
+      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+    },
+    {
+      "n": 8,
+      "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+    },
+    {
+      "n": 9,
+      "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence"
+    },
+    {
+      "n": 10,
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+    },
+    {
+      "n": 11,
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "n": 12,
+      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20"
+    },
+    {
+      "n": 13,
+      "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20"
+    },
+    {
+      "n": 14,
+      "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+    },
+    {
+      "n": 15,
+      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo"
+    },
+    {
+      "n": 16,
+      "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks"
+    },
+    {
+      "n": 17,
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
+    },
+    {
+      "n": 18,
+      "title": "Who’s in control of the Strait of Hormuz?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz"
+    },
+    {
+      "n": 19,
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+    },
+    {
+      "n": 20,
+      "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+    },
+    {
+      "n": 21,
+      "title": "Tesla gets EU approval for assisted driving system",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+    },
+    {
+      "n": 22,
+      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+    },
+    {
+      "n": 23,
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
+    },
+    {
+      "n": 24,
+      "title": "New Israeli foreign minister promises to crack down on settler violence",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
+    },
+    {
+      "n": 25,
+      "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20"
+    },
+    {
+      "n": 26,
+      "title": "US House Democrats lay out plan to renew Epstein investigation next year",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year"
+    },
+    {
+      "n": 27,
+      "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank"
+    },
+    {
+      "n": 28,
+      "title": "‘Severe human rights abuses’: Jon Ossoff’s 10-month investigation at Alligator Alcatraz jail",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation"
+    },
+    {
+      "n": 29,
+      "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot"
+    },
+    {
+      "n": 30,
+      "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets"
+    },
+    {
+      "n": 31,
+      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+    },
+    {
+      "n": 32,
+      "title": "Europe takes €260m step towards becoming independent space power",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+    },
+    {
+      "n": 33,
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko"
+    },
+    {
+      "n": 34,
+      "title": "Tell us: have US immigration rules stopped you from attending a funeral or visiting sick relatives?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/immigration-restrictions-funerals-visas"
+    },
+    {
+      "n": 35,
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
+    },
+    {
+      "n": 36,
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo"
+    },
+    {
+      "n": 37,
+      "title": "France proposes social media ban for children",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children"
+    },
+    {
+      "n": 38,
+      "title": "French MP decries inaction over babies dying from cold in Gaza",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza"
+    },
+    {
+      "n": 39,
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go"
+    },
+    {
+      "n": 40,
+      "title": "Takeaways from the Trump-hosted G20 summit",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+    },
+    {
+      "n": 41,
+      "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador"
+    },
+    {
+      "n": 42,
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko"
+    },
+    {
+      "n": 43,
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go"
+    },
+    {
+      "n": 44,
+      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
+    },
+    {
+      "n": 45,
+      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+    },
+    {
+      "n": 46,
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+    },
+    {
+      "n": 47,
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
+    },
+    {
+      "n": 48,
+      "title": "MetLife confirms data breach after November cyberattack",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack"
+    },
+    {
+      "n": 49,
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo"
+    },
+    {
+      "n": 50,
+      "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+    },
+    {
+      "n": 51,
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+    },
+    {
+      "n": 52,
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct"
+    },
+    {
+      "n": 53,
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo"
+    },
+    {
+      "n": 54,
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo"
+    },
+    {
+      "n": 55,
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo"
+    },
+    {
+      "n": 56,
+      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
+    },
+    {
+      "n": 57,
+      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+    },
+    {
+      "n": 58,
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power"
+    },
+    {
+      "n": 59,
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o"
+    },
+    {
+      "n": 60,
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo"
+    }
+  ]
+}
