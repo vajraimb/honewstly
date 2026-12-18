@@ -1,0 +1,629 @@
+{
+  "date": "2026-12-18",
+  "title": "早间简报",
+  "windowNote": "窗口：自上一期（北京时间 12/17 约 08:05，即 UTC 12/17 00:05）至本期（12/18 约 08:05，UTC 12/18 00:05），约 24 小时，覆盖欧美周四（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、商业）、半岛电视台、CNBC（头条、科技）、NPR、TechCrunch、The Verge 的 RSS 列表；12 个频道均抓取成功（BBC 头条初次解析主机名失败，重试后成功；卫报三个频道沿用 curl 标识抓取，CNBC 两个频道沿用浏览器标识抓取）。窗口内去重后共 232 条标题，其中 4 条已在此前简报索引中出现（大堡礁珊瑚白化、澳大利亚呼吁勿恐慌囤货、黄仁勋闭门承认与更多外国人有性关系、卢特尼克听证前瞻）；余 228 条中再略去本期 7 条头条及其同事件重复报道、以及体育、娱乐、生活消费、个案犯罪、观点评论与次要国内报道等 162 条，余 66 条构成完整标题索引。正文均为直接抓取的原文，CNBC 印度—欧盟贸易报道改用网页抓取工具读取正文。",
+  "thinDay": false,
+  "vsYesterday": "续报：英伟达与对华芯片线——美国商务部长卢特尼克在参院银行委员会接受三小时两党猛烈质询，将 Megaspeed 延迟列入黑名单的责任推给财长贝森特与贸易代表格里尔，并称预计很快起诉 Alice Huang 与 Megaspeed（司法部长布兰奇称不知情）；卢特尼克还披露拟于下月推出新规要求芯片商内置软件在芯片进入中国时自动「锁死」；参院银行委员会两党领袖则要求英伟达董事长哈维·琼斯及董事会国家安全委员会三名成员明年一月公开作证。中美汽车禁令线（昨日索引升级为头条）——继参议院一致通过后，众议院周四以 405 比 7 压倒性通过《联网汽车安全法》，拟在 2042 年前禁售中国品牌汽车并送交特朗普签署。AI 安全与网络防御线——微软与亚马逊加入特朗普政府自愿性「白宫超级智能协议」，微软总裁布拉德·史密斯警告明年 AI 网络攻击烈度或增至今年十倍；汇丰宣布禁止第三方 AI 代理访问客户账户；加拿大总理卡尼呼吁民众为 AI 网络攻击导致的城市断网做好应急准备（列入索引）。昨日其他续报线：以色列炮击联合国叙利亚维和阵地后，联合国多国代表要求以军撤出叙利亚（列入索引）；俄乌线欧盟正式敲定第 22 轮对俄制裁，泽连斯基反驳特朗普称乌克兰不愿和平的说法为「胡说」（列入索引）；美中 G20 晚宴后台北指责北京「歪曲」美方对台立场（列入索引）。新话题：美国国会两院以压倒性票数推翻特朗普对第二部《爱泼斯坦档案透明法》的否决；欧盟以「成瘾性设计」对 TikTok 开出 19.1 亿欧元（约 20 亿美元）创纪录罚单；印度与欧盟在布鲁塞尔签署历经近二十年谈判的自由贸易协定；菲律宾参议院弹劾法庭裁定副总统萨拉·杜特尔特罪名成立并将其罢免、永久禁选公职；伊朗 24 小时内袭击至少八艘油轮创开战以来单日新高，吉布提外海另一艘油轮起火致七人失踪。另列入索引：英国首相伯纳姆提出十年内废除上议院计划引发王室关切、英国央行维持 4% 利率、埃及与特朗普「和平委员会」达成协议培训加沙警察、美国人口增速创 72 年新低。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新话题：美国政治/国会推翻特朗普否决",
+      "title": "美国国会两院压倒性推翻特朗普否决，第二部《爱泼斯坦档案透明法》正式生效：众议院 415 比 5、参议院 98 比 1 通过推翻表决，成为特朗普第二任期首次遭国会推翻否决；司法部长布兰奇称将诉诸法庭，爱泼斯坦幸存者同日起诉司法部",
+      "facts": [
+        "否决与推翻票数：卫报、BBC、NPR 和半岛电视台均报道，特朗普在周三午夜生效截止前不到一小时（BBC 称仅剩 20 分钟）否决了《爱泼斯坦档案透明法 II》（Epstein Files Transparency Act II）。周四，共和党主导的众议院以 415 比 5、参议院以 98 比 1 投票推翻否决，远超宪法要求的两院三分之二门槛，法案无需总统签字即正式生效。BBC 指出，这是特朗普第二任期内首次遭国会推翻否决。",
+        "反对推翻者：半岛电视台和卫报称，众议院仅 5 名共和党议员投票支持维持否决（爱德华兹、奥格尔斯、麦克林托克、希金斯、卢瑟福）；参议院唯一投反对票的是阿拉巴马州共和党参议员汤米·图伯维尔（Tommy Tuberville），民主党参议员克里斯·墨菲因中风康复缺席。图伯维尔称自己选择「相信三军统帅」。",
+        "法案内容与前情：半岛电视台称，2025 年 11 月特朗普签署的第一部透明法已促使司法部公开近 350 万页文件，但司法部共识别出约 600 万页相关证据，议员指责司法部大量涂黑并扣留文件。BBC 和 NPR 称，新法允许幸存者、国会议员和州检察长起诉司法部未依法公开文件的行为，并对故意隐瞒或扣留文件的官员设定处罚。",
+        "特朗普与司法部回应：BBC 和 NPR 援引特朗普在 Truth Social 的帖文称，该法案「公然违宪」，可能引发政治起诉并危及受害者隐私，他甚至扬言「若再提交将一再否决」（卫报指出宪法并无再次否决的机制）。推翻表决后，特朗普称对结果「并不意外」。司法部长托德·布兰奇（Todd Blanche）周四对记者表示，司法部将在法庭上挑战该法的部分条款，称其有义务「捍卫行政权并遵守宪法」。",
+        "国会追索与幸存者诉讼：卫报和 BBC 报道，参院表决刚结束，众议院监督委员会首席民主党人罗伯特·加西亚（Robert Garcia）即致函布兰奇，要求交出所有涉及特朗普的爱泼斯坦文件、证人访谈摘要及起诉备忘录草案。同日，幸存者劳拉·布鲁姆·麦吉（Lara Blume McGee）在华盛顿联邦法院起诉司法部要求公开未披露文件；另一批幸存者另案起诉布兰奇与司法部，指控其在今年早些时候公开档案时「未涂黑 180 名受害者姓名」，请求法院指定特别主事官（special master）监管后续公开。"
+      ],
+      "readingA": "从宪政制衡与问责角度看，415 比 5 和 98 比 1 的罕见两党压倒性票数表明，即使在共和党掌控两院的格局下，涉及重大公信力与司法透明度的议题仍能触发国会对白宫的实质性约束。共和党共同提案人马西（Thomas Massie）和参议员汤姆·科顿公开批评否决，说明党内也不愿为扣留档案背负政治代价；新法赋予幸存者和国会直接起诉权，将透明度要求从政治施压推进到司法可执行层面。",
+      "readingB": "从行政权与实际落地的角度看，法案生效并不意味着剩余约 250 万页文件会迅速公开。司法部长布兰奇已明确预告提起宪政诉讼，行政部门可以借保护执法机密、行政特权及受害者隐私为由在联邦法院长期拉锯。同时，另一批幸存者因此前 180 名受害者姓名泄露而起诉司法部并要求特别主事官介入，也在客观上凸显「全面公开」与「保护受害者隐私」之间的真实张力。",
+      "disagree": "核心分歧在于特朗普否决的真实动机，以及新法究竟会加速还是复杂化文件公开：支持者认为否决是为了掩盖涉及特朗普或权贵的记录，必须用可起诉的强制条款打破司法部拖延；白宫与司法部则主张该法侵犯行政权、危及受害者隐私，并将引发政治化诉讼。",
+      "synthesis": "国会两院以近乎一致的两党多数推翻特朗普否决，使第二部爱泼斯坦档案透明法成为法律，构成特朗普第二任期迄今最明确的国会政治受挫。但真正的博弈正从国会山转向联邦法院：司法部拟挑战该法合宪性，而幸存者与国会民主党人已同步启动诉讼和文件调取。后续关键在于法院是否签发禁令暂缓执行，以及是否任命特别主事官接管脱敏与披露流程。",
+      "unknown": "司法部何时会就该法提起正式违宪诉讼、依据哪些具体条款；联邦法院对幸存者两起诉讼的裁决走向；司法部尚未公开的约 250 万页文件中实际包含何种新信息。",
+      "confidence": "高（票数、法案条款、特朗普与布兰奇表态、加西亚致函及幸存者两起诉讼均有卫报、BBC、NPR 和半岛电视台四家独立媒体直接报道且细节相互印证）。",
+      "sources": [
+        {
+          "label": "卫报：美众参两院推翻特朗普对爱泼斯坦法案的否决",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+        },
+        {
+          "label": "BBC：国会推翻特朗普否决，新爱泼斯坦档案法案生效",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+        },
+        {
+          "label": "NPR：国会压倒性推翻特朗普否决，第二部爱泼斯坦法案成法",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+        },
+        {
+          "label": "半岛电视台：国会推翻爱泼斯坦法案否决，下一步将发生什么",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：中美芯片/英伟达风波与卢特尼克听证",
+      "title": "美国商务部长卢特尼克因英伟达芯片走私中国在参院遭两党猛烈质询，披露拟推新规要求芯片商内置软件「锁死」入华走私 GPU；参院银行委员会要求英伟达董事长及董事会成员明年一月公开作证",
+      "facts": [
+        "参院三小时质询：卫报、BBC 和半岛电视台报道，商务部长霍华德·卢特尼克（Howard Lutnick）周四在参议院银行委员会接受约三小时的激烈质询。两党议员追问商务部为何迟至 11 月 23 日才将自 2024 年起接受调查的新加坡云算力公司 Megaspeed 列入出口管制实体清单。民主党参议员伊丽莎白·沃伦质问卢特尼克「是无能还是腐败」，并质疑其政策是否惠及家族利益；共和党参议员约翰·肯尼迪批评其执法漏洞「正在伤害总统、伤害国家」。",
+        "内阁互相甩锅与起诉罗生门：BBC 报道，卢特尼克辩称「走私总会发生，就像毒品也会流入美国一样」，并将延迟制裁 Megaspeed 的责任推给主导对华贸易谈判的财长斯科特·贝森特（Scott Bessent）和贸易代表贾米森·格里尔（Jamieson Greer），斥责贝森特指责商务部的说法「完全错误」。卢特尼克还声称，曾与黄仁勋有染、被美方官员怀疑与中国情报部门有关联（北京否认）的 Megaspeed 前 CEO Alice Huang 及 Megaspeed 预计「很快」将被起诉；但司法部长布兰奇在会后对记者表示自己「并不知晓」有任何即将提出的指控。卢特尼克同时为黄仁勋辩护，称不认为黄仁勋知情或应面临刑事指控。",
+        "强制「锁死」（brick）走私芯片新规：TechCrunch 报道，卢特尼克在听证会上披露，商务部正在起草一项新规，预计「未来一个月内」公布，拟强制英伟达、英特尔、AMD 等所有受出口管制的芯片制造商在软件中内置类似 GPS 的定位功能，一旦受限芯片进入中国即自动「变砖并关机」（bricks and shuts down）。TechCrunch 指出，英伟达上月已要求海外新兴云服务商部署其 2025 年推出的 Fleet Intelligence 定位追踪软件，但仅用于政府审计，远不及自动远程锁死激进。",
+        "英伟达董事会遭传召：TechCrunch 另报道，参议院银行委员会共和党主席蒂姆·斯科特（Tim Scott）与民主党首席委员沃伦周四联名致函英伟达律师，要求董事长哈维·琼斯（Harvey Jones）以及董事会新设国家安全与出口管制监督委员会的三名成员（Suzanne Johnson、John Dabiri、Stephen Neal）在明年 1 月公开作证，否则将签发传票强制出席（明年新国会由民主党掌控参院，沃伦将出任主席）。其余六名董事被要求接受笔录问询；委员会同时传召英伟达总法律顾问蒂姆·特特尔（Tim Teter，其此前向众议院的陈述被指与黄仁勋公开说法存在关键出入）及商务部副部长杰弗里·凯斯勒（Jeffrey Kessler）。"
+      ],
+      "readingA": "从国家安全与出口管制执法的角度看，两党在听证会上的罕见一致以及对英伟达董事会的联名传召，表明华盛顿已将高端 AI 芯片流向中国视为严重的制度性漏洞。既然商务部承认靠自身人力难以堵住跨境转运，推动硬件/软件级的定位锁死规则，并追查企业董事会是否失职，被视为堵住灰色渠道、防止出口管制沦为一纸空文的必要升级。",
+      "readingB": "从商业可行性与政府内部协调的角度看，听证会暴露出特朗普政府在芯片管制上的严重内部分裂——商务部把锅甩给财政部和贸易代表办公室，商务部长预告的刑事起诉却遭司法部长当场否认。而强制「远程变砖」规则一旦落地，不仅面临误判锁死昂贵 GPU 的巨额成本风险，更可能引发欧洲、亚洲等非中国海外客户对美国芯片「随时可被华盛顿关停」的恐惧，反过来加速全球客户转向替代方案。",
+      "disagree": "分歧集中在两处：一是芯片流向中国的首要责任在政府跨部门拖延（商务部 vs 贸易团队），还是在英伟达管理层与董事会的合规失职；二是强制芯片内置远程「锁死」机制究竟是有效的技术执法手段，还是会损害美国半导体全球信任的过度反应。",
+      "synthesis": "英伟达风波已从高管个人丑闻升级为涵盖内阁问责、芯片监管技术路线与公司治理的三重风暴。卢特尼克虽极力撇清责任并抛出一月内出台「锁死芯片」新规的强硬方案，但未能平息两党怒火；而随着民主党明年一月接管参院、沃伦即将执掌银行委员会，英伟达董事会与总法律顾问的公开听证及笔录问询将成为下一阶段的焦点。",
+      "unknown": "商务部「定位锁死」规则的具体技术标准、适用芯片范围及法律授权；司法部是否真的会对 Megaspeed 或 Alice Huang 提起刑事诉讼；英伟达董事长与董事会成员是否配合出席明年一月的公开听证，以及特特尔与黄仁勋证词冲突的具体内容。",
+      "confidence": "高（听证现场发言、内阁推责与布兰奇回应有卫报、BBC、半岛电视台交叉印证；芯片「锁死」新规原话与参院银行委员会传召英伟达董事会的具体名单来自 TechCrunch 对听证会及委员会信函的直接报道）。",
+      "sources": [
+        {
+          "label": "卫报：美商务部长因英伟达芯片流向中国遭两党猛烈质询",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+        },
+        {
+          "label": "BBC：卢特尼克在激烈听证会上否认对英伟达芯片走私负有责任",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+        },
+        {
+          "label": "半岛电视台：卢特尼克因英伟达丑闻遭参院质询",
+          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal"
+        },
+        {
+          "label": "TechCrunch：卢特尼克称将要求芯片商「锁死」走私入华的芯片与 GPU",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "label": "TechCrunch：英伟达董事会被要求明年公开就芯片走私作证",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新话题：全球科技监管/欧盟重罚 TikTok",
+      "title": "欧盟以「成瘾性设计」对 TikTok 开出 19.1 亿欧元（约 20 亿美元）创纪录罚单，要求 2027 年 5 月前提交整改方案并取消无限滚动、自动播放等功能；TikTok 斥之为「政治决定」并将上诉",
+      "facts": [
+        "罚单金额与法律依据：BBC、NPR 和 TechCrunch 报道，欧盟委员会周四依据《数字服务法》（DSA）对 TikTok 开出 19.1 亿欧元（BBC 折合 16 亿英镑，NPR 和 TechCrunch 折合约 20 亿美元）罚款，这是欧盟迄今在大型科技平台监管法下开出的最大单笔罚单。TikTok 在欧盟 27 国拥有约 1.89 亿用户。",
+        "欧盟指控细节：负责科技主权、安全与民主事务的欧盟委员会执行副主席汉娜·维尔库宁（Henna Virkkunen）称，TikTok 的设计「像一台连未成年人都可以 24 小时接触的老虎机」，对所有用户（尤其是青少年和脆弱成年人）的身心健康构成严重风险。TechCrunch 援引欧盟委员会称，公开数据显示用户每天可轻易刷看超过 500 条视频，约 15% 的未成年人每天在平台上花费超过 4 小时；欧盟认为 TikTok 现有的屏幕时间限制等工具未能有效帮助用户控制使用时长。",
+        "强制整改要求与期限：BBC、NPR 和 TechCrunch 均报道，欧盟委员会勒令 TikTok 在 2027 年 5 月底前提交整改行动计划，要求其修改产品核心设计，包括限制或禁用「无限滚动」（infinite scroll）与自动播放（autoplay）、引入有效的屏幕休息提醒，并禁止未成年人在夜间使用该应用。",
+        "TikTok 回应：TikTok 在官网声明及对 BBC 的回应中表示「强烈反对」该决定，并将向欧盟法院提起上诉。TikTok 称自己以诚意提交了实质性整改建议，但欧盟委员会「上周还公开表示会认真评估，如今却置之不理，在缺乏客观证据的情况下作出了政治决定」。"
+      ],
+      "readingA": "从公共健康与平台治理的角度看，这笔创纪录罚单标志着监管重心从「事后删帖审查」彻底转向「事前产品架构规范」。欧盟不再满足于平台自行推出的软性防沉迷提示，而是直接瞄准无限滚动、自动播放和高度个性化推荐等驱动停留时长的底层商业机制，意在为全球社交媒体（包括 Meta、YouTube 等其他平台）树立强制性安全红线。",
+      "readingB": "从产业影响与地缘政治的角度看，近 20 亿美元的巨额罚款叠加废除无限滚动与自动播放等核心交互设计，无异于动摇短视频平台的基本产品形态。批评者与平台方认为，欧盟委员会无视企业提交的妥协方案、在缺乏公认客观因果标准的情况下单方面重罚一家中资背景平台，带有强烈的政治与监管示威色彩，也可能在欧美数字监管摩擦加剧之际引发更大争议。",
+      "disagree": "分歧在于无限滚动、自动播放和算法推荐究竟是构成可量化身心伤害的「违规成瘾机制」，还是现代流媒体与信息流产品的通用设计；以及欧盟此举是基于《数字服务法》的客观执法，还是对特定平台的政治化重罚。",
+      "synthesis": "欧盟以 19.1 亿欧元罚单首次动用《数字服务法》的顶格威慑力，直接挑战短视频平台的核心交互设计。由于 TikTok 明确表示将向欧盟法院上诉，且整改行动计划的截止日期设在 2027 年 5 月，短期内欧盟用户界面不会立即剧变，但此案的司法裁决将决定欧洲乃至全球监管机构能否通过法律手段重塑社交媒体算法与产品形态。",
+      "unknown": "TikTok 向欧盟法院提起上诉的时间表及法院是否会暂缓执行整改令；TikTok 此前向欧盟提交但被拒的整改方案具体内容；欧盟委员会是否会对 Instagram Reels、YouTube Shorts 等同类短视频产品采取类似执法行动。",
+      "confidence": "高（罚款金额、维尔库宁原话、整改要求与 2027 年 5 月期限、欧盟用户数及 TikTok 上诉声明均有 BBC、NPR、TechCrunch 三家独立媒体直接报道且高度一致）。",
+      "sources": [
+        {
+          "label": "BBC：TikTok 遭欧盟罚款 19.1 亿欧元并被勒令取消「成瘾功能」",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+        },
+        {
+          "label": "NPR：欧盟因「成瘾性」设计对 TikTok 罚款 20 亿美元",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+        },
+        {
+          "label": "TechCrunch：欧盟因「成瘾性设计」危害对 TikTok 罚款 20 亿美元",
+          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：全球贸易/印度与欧盟签署自贸协定",
+      "title": "印度与欧盟在布鲁塞尔正式签署历经近二十年谈判的自由贸易协定，覆盖近 20 亿人口及全球约四分之一 GDP；冯德莱恩称其为「史无前例的大协议」，但协定仍待欧洲议会批准",
+      "facts": [
+        "签署仪式与规模：BBC、半岛电视台和 CNBC 报道，印度总理莫迪、欧盟委员会主席冯德莱恩与欧洲理事会主席安东尼奥·科斯塔周三在布鲁塞尔正式签署印度—欧盟自由贸易协定，结束了长达近 20 年的谈判。BBC 称，该协定覆盖近 20 亿人口市场，双方合计占全球 GDP 约四分之一、世界贸易约三分之一；2026 财年双边货物与服务贸易额近 2,200 亿美元（其中印度货物贸易顺差 62 亿美元）。冯德莱恩称之为「所有协议之母」（mother of all deals），莫迪称在世界多地筑起新壁垒之际，印欧正在搭建新桥梁。",
+        "关税减让与重点行业：BBC 称，协定将对超过 96% 的欧盟对印出口和 99% 的印度对欧出口实现贸易自由化。在印度传统上高度保护的汽车市场，享受优惠关税的欧洲汽车（含整车与组装套件）年度配额将从第一年的 17.5 万辆逐步提高至第 14 年的 30 万辆；欧洲高端葡萄酒关税将从 150% 大幅降至 20%，橄榄油关税降至零，加工食品关税从 50% 降至零。半岛电视台称，欧盟车企、化工和制药企业以及印度纺织服装制造商是大赢家，而农业整体被排除在外（不过 BBC 援引新德里智库 GTRI 称，协定包含 10 万吨欧洲苹果进口配额，可能冲击克什米尔和喜马偕尔邦果农）。",
+        "战略与非关税壁垒：BBC 指出，协定还涵盖半导体、人工智能、量子计算、制药与清洁能源合作，以降低供应链地缘风险；且莫迪刚刚完成与美国和加拿大的贸易谈判。CNBC 援引分析称，系列贸易协定有望推动印度向 2 万亿美元出口强国迈进并支撑卢比汇率。但 BBC 同时援引 GTRI 提醒，印度目前已有约 55% 的对欧出口本就享受免税待遇，直接受益于新降税的不足 45%；此外印度出口商仍须面对欧盟碳边境调节机制（CBAM）、严格的农药残留限制以及化工与医疗器械高昂的合规注册费用。",
+        "生效门槛：BBC 明确指出，该协定仍需获得欧洲议会批准后方可正式生效。"
+      ],
+      "readingA": "从地缘经济重构的角度看，印欧自贸协定是在特朗普关税战与全球供应链去风险化背景下最具分量的多边贸易反制信号。双方经济结构高度互补——欧洲提供高端机械、汽车与工业中间品，印度提供纺织、制药、电子组装与庞大消费市场——不仅为欧盟找到了分散对华与对美依赖的新支点，也标志印度彻底告别过去的贸易保护主义传统，加速融入西方主导的高端供应链。",
+      "readingB": "从实际兑现难度来看，纸面上的宏大数字与企业实际获利之间仍有不小落差。一方面，超过一半的印度对欧出口原本就已免税，而欧盟严苛的碳关税（CBAM）与环保合规标准将构成实质性的「绿色壁垒」，限制印度制造业短期放量；另一方面，汽车和苹果配额在印度国内已引发受损行业担忧，而协定本身还需闯过欧洲议会的批准关，全面落地仍需多年过渡期。",
+      "disagree": "分歧在于这份协定究竟是能够重塑全球贸易版图、把印度推向出口强国的「分水岭协议」，还是政治象征意义大于短期经济增量、受制于欧盟碳关税与漫长过渡期的渐进式开放。",
+      "synthesis": "印欧在谈判近二十年后终于落笔签约，既反映了特朗普关税政策倒逼各国抱团的现实压力，也体现了印度近期接连与美、加、欧达成经贸安排的外交转向。不过，协定要转化为实际贸易增量，还需跨过欧洲议会审批、印度产业适应欧盟环保与碳税标准以及长达 14 年的关税过渡期等多道关口。",
+      "unknown": "欧洲议会何时就该协定进行表决及内部农业、环保派议员的态度；欧盟碳边境调节机制（CBAM）对印度钢铁、铝材及制造业出口的具体豁免或缓冲安排；印度与美国、加拿大刚完成的贸易谈判细则与印欧协定的协同效应。",
+      "confidence": "高（签署仪式、关税减让比例、汽车与葡萄酒具体税率及配额、GTRI 数据和欧洲议会审批门槛均有 BBC 详细报道，并有半岛电视台和 CNBC 相互印证）。",
+      "sources": [
+        {
+          "label": "BBC：在特朗普重塑全球贸易之际，印度与欧盟签署「史无前例的大协议」",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+        },
+        {
+          "label": "半岛电视台：印度与欧盟签署里程碑式自由贸易协定",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement"
+        },
+        {
+          "label": "CNBC：莫迪的巨额贸易协议或将推动印度迈向 2 万亿美元出口强国",
+          "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：亚太政治/菲律宾副总统遭弹劾罢免",
+      "title": "菲律宾参议院弹劾法庭以 15 票赞成裁定副总统萨拉·杜特尔特「不明来源财富」罪名成立并将其罢免、永久禁止担任公职，终结其 2028 年总统竞选之路",
+      "facts": [
+        "表决结果与定罪依据：卫报、BBC 和 NPR 报道，历经 23 周的电视直播弹劾审理后，菲律宾参议院弹劾法庭周四以 15 票有罪、4 票无罪、1 票弃权（投「审判无效」计为弃权）的裁决，达到出席 20 名参议员中三分之二（最低 14 票）的定罪门槛，正式裁定 48 岁的副总统萨拉·杜特尔特（Sara Duterte）罪名成立。参议院议长兼法庭主持官埃斯库德罗（Chiz Escudero）宣读宪法罚则：罢免其副总统职务，并永久剥夺其在菲律宾共和国担任任何公职的资格。",
+        "指控演变与缺席议员：NPR 称，由总统马科斯盟友主导的众议院于今年 5 月以不明来源财富、滥用机密资金、受贿以及公开威胁刺杀总统夫妇等四项指控弹劾萨拉；检方在 10 月撤回其中三项指控以加快审理，仅保留「不明来源财富」一项。BBC 指出，另有四名亲杜特尔特参议员未被允许投票，包括因国际刑事法院（ICC）通缉缺席的前警察总长德拉罗萨（Bato dela Rosa）、两名因涉腐被拘押的参议员以及一名在海外就医且涉腐被通缉的参议员。",
+        "历史先例与继任程序：BBC 称，萨拉是菲律宾历史上首位在弹劾审判中被定罪罢免的副总统，且菲律宾法律对弹劾裁决不设上诉程序。她是 2028 年总统大选的头号热门人选。根据菲律宾宪法，副总统空缺将由总统马科斯从参众两院议员中提名继任者，并经国会两院确认。",
+        "现场安保与各方反应：卫报称，周四参议院外署了超过 3,500 名防暴警察隔开支持与反对萨拉的示威人群。萨拉本人未出席宣判，其律师迈克尔·波阿（Michael Poa）会后呼吁民众保持冷静并表示「无论同意与否都必须尊重制度」。卫报与 BBC 均提到，宣判之时，萨拉 81 岁的父亲、前总统罗德里戈·杜特尔特正因任内禁毒战争被控三项反人类罪在国际刑事法院受审。"
+      ],
+      "readingA": "从宪政问责与反腐角度看，参议院在公开直播审理 23 周后，依据财务记录与资产申报之间的重大出入作出超过三分之二多数的定罪裁决，体现了菲律宾宪法弹劾机制的独立运转。包括议长埃斯库德罗在内的 15 名参议员均指出其 2022 年至去年的申报资产与实际财富存在显著缺口，且萨拉团队呼吁尊重制度，有助于避免街头冲突。",
+      "readingB": "从家族政治博弈的角度看，萨拉与总统马科斯的家族联盟在 2022 年联手胜选一年多后彻底决裂，这场弹劾被萨拉阵营定性为「政治迫害」。检方刻意缩减指控以速战速决，四名亲杜特尔特参议员因涉案或通缉无法投票，加之老杜特尔特同期在海牙受审，客观上让马科斯阵营在 2028 年大选前彻底清除了最具民意基础的头号对手，可能加深菲律宾南北地区与政治阵营的撕裂。",
+      "disagree": "分歧在于此次罢免究竟是一次证据充分、维护公职廉洁的宪政问责，还是马科斯家族借国会与司法程序提前终结杜特尔特家族 2028 年政治前景的权力清算。",
+      "synthesis": "随着参议院裁定定罪且无法上诉，萨拉·杜特尔特的副总统任期与 2028 年总统参选资格双双画上句号，菲律宾进入自 2001 年以来最剧烈的副总统更替与权力重组期。短期内萨拉律师释放了降温信号，但马科斯将提名谁接任副总统、以及杜特尔特家族庞大的地方基本盘如何在 2028 年前重新集结，将直接决定菲律宾政局的稳定程度。",
+      "unknown": "萨拉·杜特尔特本人对裁决的直接公开表态及后续政治动向；马科斯将提名哪位国会议员出任新副总统；杜特尔特家族是否会推出其他家族成员或盟友角逐 2028 年大选。",
+      "confidence": "高（15 比 4 比 1 票数、4 名未投票参议员详情、罪名演变、3,500 名防暴警察部署及律师回应均有卫报、BBC、NPR 三家独立媒体直接报道且细节吻合）。",
+      "sources": [
+        {
+          "label": "卫报：菲律宾参议院裁定萨拉·杜特尔特罪名成立，终结其 2028 年总统竞选",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+        },
+        {
+          "label": "BBC：萨拉·杜特尔特被罢免菲律宾副总统职务并被禁止从政",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+        },
+        {
+          "label": "NPR：菲律宾参议员裁定萨拉·杜特尔特犯有不明来源财富罪",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：中东战事/海湾与红海油轮遇袭升级",
+      "title": "伊朗 24 小时内袭击至少八艘油轮创开战以来单日新高，回应美方对伊朗石油的海上封锁；另有一艘与沙特相关的油轮在吉布提外海起火沉没致七人失踪",
+      "facts": [
+        "海湾单日遇袭创纪录：半岛电视台援引路透社及海事安全消息人士报道，在过去 24 小时内，伊朗在海湾地区袭击了至少八艘油轮（其中六艘载有原油），创下近一年前美以对伊朗开战以来的单日袭击数量新高；半岛电视台自身则记录了遍及海湾地区的九起船只受损或沉没事件。伊朗尚未就路透社的置评请求作出立即回应。",
+        "多点遇袭细节：半岛电视台综合各方通报称，伊拉克军方周三表示两艘油轮在伊拉克领海巴士拉港附近遭「不明」无人机袭击；另有两艘油轮在阿联酋富查伊拉（Fujairah）外海的阿曼湾船对船转运区受损；英国海事贸易行动办公室（UKMTO）通报周四清晨一艘试图穿越霍尔木兹海峡的油轮遭不明抛射物击中，周三沙特拉斯坦努拉/海夫吉（Ras al-Khafji）以东海域亦有一艘油轮被击中。路透社称伊朗日益针对经霍尔木兹海峡阿曼一侧运输海湾产油国原油的船只，以反制美国对伊朗石油的持续海上封锁；伊朗陆军战略研究中心负责人周三对伊朗学生通讯社（ISNA）称，德黑兰近期可能对在伊朗南部港口执行海上封锁的美舰采取先发制人行动。",
+        "吉布提外海油轮起火沉没：BBC 报道，吉布提财政部长达瓦莱赫（Ilyas Dawaleh）称，悬挂多米尼克国旗、与沙特有关的成品油轮「Lilac」号在吉布提港卸货后驶入亚丁湾国际水域时起火，造成 7 人失踪、19 人获救，起火原因尚不明确。但 UKMTO 通报称，一艘油轮在吉布提港东北 33 海里（约 61 公里）处遭抛射物击中，导致多人伤亡及船只沉没；印度外交部证实该船周三遇袭、失踪人员中包括两名印度公民，印度海军正与吉布提海警及驻吉布提法军联合搜救。",
+        "胡塞武装嫌疑：BBC 援引海事安全公司 Vanguard Tech 分析师对法新社表示，紧邻曼德海峡的「Lilac」号遇袭很可能是也门受伊朗支持的胡塞武装所为。"
+      ],
+      "readingA": "从威慑升级与能源安全风险的角度看，伊朗在霍尔木兹海峡与海湾多点单日打击至少八艘油轮，叠加曼德海峡附近油轮遇袭沉没，显示中东战事已进入针对海湾产油国能源出口命脉的全面海上消耗阶段。德黑兰借此向华盛顿及海湾邻国传递明确信号：只要美军继续封锁伊朗南部港口与石油出口，全球最关键的两条石油咽喉航道就不可能维持安全通航。",
+      "readingB": "从战局承受力与归因审慎的角度看，尽管单日遇袭船只数量创新高，但多起事件的直接归因仍依赖匿名海事消息源或初步判断（例如伊拉克军方仅称无人机「身份不明」，伊朗未公开认领，吉布提财长亦称「Lilac」号起火原因未明）。同时，海湾国家油轮与印度等第三方船员受损，可能反过来促使更多地区国家与亚洲能源进口国向德黑兰施压，未必能迫使美方放松海上封锁。",
+      "disagree": "分歧在于此次海上袭击激增究竟预示着霍尔木兹海峡与曼德海峡即将陷入长期航运瘫痪乃至美伊海上直接交火，还是伊朗在美军封锁压力下采取的高烈度、可否认的施压战术。",
+      "synthesis": "海湾与红海两条全球能源大动脉在 24 小时内同时出现密集油轮遇袭事件，使持续近一年的美以—伊朗战事在海上维度明显升级。接下来需密切观察伊朗是否真的对执行封锁的美军舰艇采取「先发制人」行动、海湾产油国与护航力量的反应，以及国际油价和航运保费是否出现剧烈波动。",
+      "unknown": "八起（或九起）海湾油轮遇袭事件的完整船籍、人员伤亡与泄漏评估；「Lilac」号七名失踪船员的搜救结果及确切袭击方；美军是否会就单日袭击激增采取直接军事报复。",
+      "confidence": "中高（吉布提外海油轮遇袭与搜救细节有 BBC 援引吉布提政府、印度外交部及 UKMTO 证实；海湾至少八艘油轮 24 小时内遇袭来自半岛电视台转引路透社、UKMTO 及伊拉克军方通报，但伊朗未公开认领且各事件直接归因仍部分依赖匿名海事消息人士）。",
+      "sources": [
+        {
+          "label": "半岛电视台：伊朗单日袭击油轮数量创开战以来新高",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        },
+        {
+          "label": "BBC：吉布提外海油轮起火沉没致七人失踪，印度称该船遇袭",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：中美经贸与汽车科技/美国国会通过中国汽车禁令",
+      "title": "美国众议院以 405 比 7 压倒性通过《联网汽车安全法》，拟在 2042 年前禁止中国品牌汽车在美销售并送交特朗普签署；法案同时涵盖俄伊朝，并允许商务部无限期延长禁令",
+      "facts": [
+        "两院通过与法案期限：BBC 和半岛电视台报道，继参议院周三一致通过后，美国众议院周四以 405 比 7 压倒性通过《联网汽车安全法》（Connected Vehicle Security Act），正式送交总统特朗普决定是否签署成法。法案拟至少在 2042 年前禁止中国品牌汽车及相关技术在美进口、制造和销售，并将禁令于 2032 年前扩展至中国重型卡车和客车；同时授权商务部基于国家安全理由无限期延长禁令。该法案同样适用于俄罗斯、伊朗和朝鲜企业。",
+        "国会理由与行业背景：BBC 和半岛电视台称，两党议员指称中国车企受巨额国家补贴且联网汽车会收集美国驾驶者数据，可能危及国家安全并摧毁美国本土汽车制造业。密歇根州民主党参议员斯洛特金（Elissa Slotkin）称若放任补贴中国汽车入美将对本土产业造成「灭绝级打击」；共和党参议员莫雷诺（Bernie Moreno）指责中国国企具有掠夺性。半岛电视台提到，议员援引欧洲汽车业因中国品牌扩张出现裁员（包括福特宣布停止在德国百年工厂生产汽车），且 Stellantis 本周刚宣布 2027 年一季度暂停北美生产以消化库存。",
+        "现有壁垒与特朗普态度悬念：BBC 指出，由于高额关税（半岛电视台提到中国电动车已面临 100% 关税，拜登政府 2025 年初亦出台过联网汽车禁令规定），中国汽车实际上已被挡在美国市场之外，新法更多是将长期禁令写入国会法律。值得注意的是，两家媒体均指出特朗普今年 9 月曾表示，只要中国车企在美国建厂并雇佣美国工人，他并不反对中国车企在美造车；如今法案在他与习近平迈阿密 G20 晚宴仅几天后送抵白宫，白宫尚未立即表态是否签署。",
+        "中方回应：BBC 援引中国驻美国大使馆发言人表示，中方反对该法案，称其「违背市场经济和公平竞争原则，是典型的保护主义和经济胁迫」。"
+      ],
+      "readingA": "从国家安全与产业保护的角度看，两院近乎全票通过该法案，说明美国两党已就「把中国智能联网汽车长期排除出美国道路」达成跨周期共识。通过立法把禁令锁死至至少 2042 年并扩展到商用重卡，可防止未来政府仅凭行政命令放松管制，既堵住智能汽车数据采集与远程控制的潜在安全隐患，也为处境艰难的北美传统车企和汽车工人争取长达十余年的结构缓冲期。",
+      "readingB": "从消费者成本与外交博弈的角度看，中国电动车本就因 100% 关税和 2025 年行政规章难以入美，此举在现实中具有强烈的保护主义色彩。批评者指出，在特朗普取消拜登时期 7,500 美元电动车补贴、本土车企纷纷收缩电动车产品线的当下，立法封杀低价高质量电动车将迫使美国消费者长期承受高车价；同时，法案与特朗普 9 月「欢迎中国车企来美设厂雇人」的表态相左，在 G20 晚宴刚结束之际把皮球踢到特朗普桌上，令白宫陷入外交与国内政治两难。",
+      "disagree": "分歧在于这项长达至少 16 年的立法禁令究竟是防范智能网联数据风险、挽救本土工业基础的必要护栏，还是在已有高关税基础上叠床架屋、牺牲消费者利益并束缚白宫对华谈判空间的政治保护主义。",
+      "synthesis": "美国国会两院在 48 小时内以近乎一致的压倒性票数通过 2042 年中国汽车禁令，将原本依赖行政命令与关税的对华汽车封锁固化为长期联邦立法。鉴于众议院 405 比 7、参议院全票通过的悬殊比例远超推翻否决门槛，特朗普即便此前释放过允许中国车企赴美建厂的信号，也几乎没有动用否决权的政治空间，白宫如何签署及表态将成为观察美中 G20 晚宴后经贸温差的直接风向标。",
+      "unknown": "特朗普是否会按惯例签署该法案，以及白宫如何解释其与 9 月「允许在美设厂」表态之间的差异；法案对含中国供应链软件或零部件的非中国品牌汽车的具体界定与合规过渡期。",
+      "confidence": "高（405 比 7 众院票数、参院全票通过、2042 年与 2032 年期限、无限期延长条款、中国驻美使馆回应及特朗普 9 月表态均有 BBC 与半岛电视台两家独立媒体直接报道且相互印证）。",
+      "sources": [
+        {
+          "label": "BBC：美国议员投票禁止中国汽车在美销售至 2042 年",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+        },
+        {
+          "label": "半岛电视台：美众议院通过中国汽车禁令并送交特朗普",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+    },
+    {
+      "n": 2,
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+    },
+    {
+      "n": 3,
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+    },
+    {
+      "n": 4,
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+    },
+    {
+      "n": 5,
+      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship"
+    },
+    {
+      "n": 6,
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company"
+    },
+    {
+      "n": 7,
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+    },
+    {
+      "n": 8,
+      "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
+    },
+    {
+      "n": 9,
+      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+    },
+    {
+      "n": 10,
+      "title": "HSBC prevents AI agents from accessing customer accounts",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+    },
+    {
+      "n": 11,
+      "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+    },
+    {
+      "n": 12,
+      "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats"
+    },
+    {
+      "n": 13,
+      "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises"
+    },
+    {
+      "n": 14,
+      "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees"
+    },
+    {
+      "n": 15,
+      "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers"
+    },
+    {
+      "n": 16,
+      "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting"
+    },
+    {
+      "n": 17,
+      "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk"
+    },
+    {
+      "n": 18,
+      "title": "More people leaving US than arriving in reversal of historical immigration trend",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population"
+    },
+    {
+      "n": 19,
+      "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador"
+    },
+    {
+      "n": 20,
+      "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals"
+    },
+    {
+      "n": 21,
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
+    },
+    {
+      "n": 22,
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
+    },
+    {
+      "n": 23,
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo"
+    },
+    {
+      "n": 24,
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o"
+    },
+    {
+      "n": 25,
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+    },
+    {
+      "n": 26,
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo"
+    },
+    {
+      "n": 27,
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+    },
+    {
+      "n": 28,
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
+    },
+    {
+      "n": 29,
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+    },
+    {
+      "n": 30,
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+    },
+    {
+      "n": 31,
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"
+    },
+    {
+      "n": 32,
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226"
+    },
+    {
+      "n": 33,
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+    },
+    {
+      "n": 34,
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+    },
+    {
+      "n": 35,
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report"
+    },
+    {
+      "n": 36,
+      "title": "Iranian FM visits western Africa to build trade and security relations",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations"
+    },
+    {
+      "n": 37,
+      "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader"
+    },
+    {
+      "n": 38,
+      "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank"
+    },
+    {
+      "n": 39,
+      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis"
+    },
+    {
+      "n": 40,
+      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold"
+    },
+    {
+      "n": 41,
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    },
+    {
+      "n": 42,
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    },
+    {
+      "n": 43,
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
+    },
+    {
+      "n": 44,
+      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+    },
+    {
+      "n": 45,
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
+    },
+    {
+      "n": 46,
+      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html"
+    },
+    {
+      "n": 47,
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
+    },
+    {
+      "n": 48,
+      "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html"
+    },
+    {
+      "n": 49,
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+    },
+    {
+      "n": 50,
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
+    },
+    {
+      "n": 51,
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+    },
+    {
+      "n": 52,
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+    },
+    {
+      "n": 53,
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+    },
+    {
+      "n": 54,
+      "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
+    },
+    {
+      "n": 55,
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+    },
+    {
+      "n": 56,
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+    },
+    {
+      "n": 57,
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
+    },
+    {
+      "n": 58,
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+    },
+    {
+      "n": 59,
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+    },
+    {
+      "n": 60,
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    },
+    {
+      "n": 61,
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "n": 62,
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    },
+    {
+      "n": 63,
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
+    },
+    {
+      "n": 64,
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    },
+    {
+      "n": 65,
+      "title": "How MI5 stopped an Iran 'assassination' plot in London",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o"
+    },
+    {
+      "n": 66,
+      "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo"
+    }
+  ]
+}
