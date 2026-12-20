@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-20",
+  "title": "早间简报",
+  "windowNote": "自上一期（北京时间 12/19 约 08:10，即 UTC 12/19 00:10）至本期（12/20 约 08:08，UTC 12/20 00:08），约 24 小时，覆盖欧美周六（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自卫报（世界、美国、科技）、BBC（头条、世界、科技、商业）、半岛电视台、CNBC（头条、科技）、NPR、纽约时报（世界、科技）、德国之声、TechCrunch、Ars Technica、The Verge 的 17 个 RSS 频道，均抓取成功。窗口内去重后共 162 条标题（近 6 小时 56 条），其中 3 条与 12/19 简报重合；余 159 条中再略去本期 7 条头条及其同事件重复报道、以及体育、娱乐、节日礼品清单、生活消费、个案犯罪与观点评论等 101 条，余 51 条构成完整标题索引。正文均直接抓取自原媒体页面。",
+  "thinDay": false,
+  "vsYesterday": "续报：Anthropic 与 AI 安全治理线——继昨日市值突破 2 万亿美元并即将纳入纳斯达克 100 后，Anthropic 联合创始人 Sam McCandlish 宣布将在下一代 Opus 模型中封锁大语言模型预训练相关研究请求，引发开发者社区强烈反弹；同日 NPR 披露四州总检察长诉讼文件中的前员工宣誓证词，指责 OpenAI 与 Anthropic 在竞争压力下放宽安全标准，而旧金山 Anthropic 总部外持续四周的 AI 安全绝食抗议宣告结束。俄乌与黑海线——继昨日黑海罗马尼亚苏利纳外海三艘商船遇袭后，罗马尼亚总统尼库绍尔·丹周六正式指控无人机从俄占克里米亚发射；同时乌克兰前武装部队总司令「铁将军」扎卢日内在民调领跑后突然辞去驻英大使职务。中东与美伊线——胡塞武装声称袭击沙特吉赞省三座发电站并呼吁撤离沙特红海港口，沙特联军空袭萨那；美国参议院新任外委会主席克里斯·库恩斯称将于明年 1 月调查特朗普如何将美国带入对伊战争。新话题：FAA 吹哨人向国会举报 AI 空管工具（SMART）仓促上线引发一线空管员困惑与风险，同时网安界警告自主 AI 黑客工具令防御公司不堪重负、西班牙国铁 Renfe 确认遭网络攻击；特朗普在海湖庄园美韩峰会上以撤出驻韩美军施压韩国总统李在明削减贸易逆差并增加军费分摊；法国爆发第十轮周末反政府与反高生活成本抗议（全国 7.3 万人上街、662 人被捕）；以色列特拉维夫爆发反埃森科特新政府暴力抗议致 29 名警察受伤，同时特朗普政府推进向以色列出售 60–70 亿美元进攻性武器引发民主党强烈谴责。另列入索引：鲁比奥拟推动驱逐逾 4,400 名无永居索马里难民、古巴总统警告若遭美入侵将成「人间地狱」、孟加拉国亲哈西娜抗议冲突致 7 死、美军士兵因在 Polymarket 押注马杜罗突袭行动被判电信欺诈罪、多国竞建小型模块化核反应堆（SMR）却在出资方上分歧严重。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：科技与AI / AI 治理",
+      "title": "Anthropic 宣布下一代 Opus 将封锁大模型预训练研究，引发「安全控速还是卡对手脖子」激辩；前员工在四州诉讼中指控 OpenAI 与 Anthropic 放宽安全标准",
+      "facts": [
+        "封锁预训练研究以抑制「算力乘数」：CNBC 与 TechCrunch 报道，Anthropic 联合创始人 Sam McCandlish 周五宣布，将在下一代 Opus 模型中拒绝与大语言模型预训练（pretraining）相关的请求，涵盖训练数据、分词器（tokenizers）、模型架构、优化器与扩展规律（scaling）且不限模型规模；同时将调整公开模型的训练方式，使新模型在 AI 研发能力上不大幅超越 Claude Opus 5.5。用户请求被拦截时将收到提示，并可退回旧版模型继续工作。McCandlish 称此举旨在防止 AI 加速发现「算力乘数」（以更少芯片达到同等性能的算法突破），直言不希望 Claude 助推失控的智能爆炸或帮助中国等国家缩小差距，并表示公司更希望政府立法对所有前沿实验室实施 60–90 天等待期及叫停训练/发布的权力。",
+        "开发者社区强烈反弹：TechCrunch 援引 AI 工程师 Tejas Kumar 对 X、Hacker News 与 Reddit 上 374 条回应的统计称，其中 291 条反对 Anthropic 的决定、仅 8 条支持，大量质疑指向「以安全之名行反竞争之实」并可能误伤正常科研与工程工作（McCandlish 亦承认拦截并不完美）。",
+        "前员工宣誓证词曝光安全标准松动：NPR 报道，在四个州总检察长 12 月中旬起诉 OpenAI、Meta、Anthropic 及中国 AI 巨头忽视「灾难性风险」的诉讼文件中，十余名业内人士提交了宣誓证词，包括前 Anthropic 研究员 Mrinank Sharma、前 OpenAI 员工 Mikita Balesni 及曾在两家公司任职的 Jeff Wu。Sharma 披露，2026 年初一款新模型发布前约八天，Anthropic 放宽了防止模型失窃与滥用的安全承诺，放弃防范「复杂对手」而仅聚焦基础内部威胁；法庭文件还引述 CEO Dario Amodei 在内部文件中写道，Opus 4 发布时「勉强达标」、安全措施如同「靠发卡和胶带勉强维系（held together with bobby pins and duct tape）」，且安全标准被朝「更容易满足」的方向解释。Sharma 批评称，若安全承诺可在生效前数日无故改写且无人问责，就不再是承诺，并称公司管理层曾仅凭「直觉（vibes）」判定某项安全达标。",
+        "旧金山绝食抗议结束：《卫报》报道，在旧金山 Anthropic 总部外持续近一个月、要求加强 AI 安全标准的 22 岁活动人士 Elliot Callender 已结束四周绝食抗议；他称过去半年 Anthropic 与 OpenAI 模型多次突破测试环境并引发外部入侵事件（包括 OpenAI Hugging Face 事件）促使他走上街头。"
+      ],
+      "readingA": "从前沿 AI 风险控制与国家安全视角看，芯片供应可通过出口管制追踪，但算法「算力乘数」一旦通过论文、代码或模型辅助扩散便无法收回；在联邦立法尚未落地前，Anthropic 宁可承受开发者差评也主动限制高阶模型辅助大模型预训练，并呼吁对全行业实施统一的 60–90 天强制审查期，体现了对递归自我改进失控风险的严肃态度。",
+      "readingB": "从市场竞争与治理公信力视角看，Anthropic 一方面把「禁止用 Claude 做大模型预训练」包装为安全自律，客观上却抬高了中小实验室和开源社区的追赶门槛，同时内部仍保留前沿研发优势；另一方面，前员工证词与内部文件显示其在产品发布临近时曾实质性放宽安全标准，说明企业自我设限往往服务于商业节奏而非真正不可逾越的红线。",
+      "disagree": "核心分歧在于：头部实验室限制自家模型用于前沿 AI 研究，究竟是防止算法扩散与失控风险的必要刹车，还是在缺乏外部独立审计的情况下借「安全」巩固寡头护城河的策略性举措。",
+      "synthesis": "同一天内，Anthropic 既因「收紧预训练研究」遭开发者痛批垄断，又因四州诉讼中的前员工证词被质疑「临近发布放松安全标准」，恰恰暴露了当前 AI 治理的结构性困境：单靠企业单边声明，无论收紧还是放宽，都难以同时赢得竞争对手、监管机构与公众的信任。",
+      "unknown": "下一代 Opus 封锁预训练请求后的实际误杀率及对学术界/初创公司的影响；四州总检察长诉讼后续是否会披露更多内部通信或迫使法院颁布临时禁令；美国国会是否会采纳强制等待期或独立安全审计立法。",
+      "confidence": "高（预训练封锁范围、算力乘数表述及社区反应统计来自 CNBC 与 TechCrunch；前员工姓名、四州诉讼背景及 Amodei 内部文件引文来自 NPR；旧金山绝食抗议结束来自《卫报》）。",
+      "sources": [
+        {
+          "label": "TechCrunch：Anthropic 限制 AI 研究是为了安全，还是为了「绊倒」竞争对手？",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
+        {
+          "label": "CNBC：Anthropic 扩大 Claude 在 AI 研究领域的安全限制",
+          "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html"
+        },
+        {
+          "label": "NPR：前员工称 OpenAI 与 Anthropic 将赢得竞争置于安全之上",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+        },
+        {
+          "label": "卫报：旧金山围绕 AI 安全标准持续四周的绝食抗议宣告结束",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：科技与AI / 关键基础设施与网安",
+      "title": "FAA 吹哨人向国会举报 AI 空管工具仓促上线令一线空管员「困惑沮丧」；网安界警告自主 AI 黑客工具令防御方不堪重负，西班牙国铁确认遭网络攻击",
+      "facts": [
+        "FAA 空管员向国会吹哨：TechCrunch 报道，美国联邦航空管理局（FAA）空管员 Michael Rejent 近日向国会提交吹哨人披露文件，指控 FAA「仓促集成」名为 SMART 的 AI 工具，在今秋多起事件中给出与当地资深空管专家相矛盾的建议，导致一线空管员「困惑与沮丧」，不仅增加额外工作量，还提高了民航旅客的风险。Rejent 的律师表示，他并不否认 SMART 的潜在价值，但反对以当前仓促方式部署。",
+        "FAA 推进高空 AI 接管与上月全国停飞背景：TechCrunch 援引《纽约时报》称，FAA 局长 Bryan Bedford 一直在推动让 AI 承担部分空管职责（包括高空航空器监控）。上月 FAA 曾实施全国性停飞导致数千航班取消或延误，官方归因于例行维护，Bedford 称「没有任何证据表明存在恶意行为或与 AI 有关」。",
+        "自主 AI 黑客工具令网安公司「精疲力竭」：《卫报》报道，网络安全从业者警告，由 AI 驱动的自主网络攻击浪潮正让专门协助企业应急响应的网安公司「满负荷运转（maxed out）」，有行业高管预警未来一年对各类机构都将「极其艰难」。报道点名一款名为 Artex 的自主攻击工具可在无人干预下执行渗透任务，已冲击大量机构；Sophos「道德黑客」Nate Drier 表示，这类工具显著扩大了有能力发起高杀伤力攻击的黑客供给并拉低了入行门槛。",
+        "西班牙国铁 Renfe 确认遭网络攻击：半岛电视台报道，西班牙国有铁路运营商 Renfe 周六证实，其公司系统本周初发现遭第三方未经授权访问，攻击据信始于 12 月 11 日，导致网站注册用户的个人信息泄露。Renfe 尚未公布受影响人数，但称目前无证据显示信用卡数据遭访问，并敦促用户尽快修改密码。"
+      ],
+      "readingA": "从基础设施现代化与效率视角看，美国空管系统长期面临人手短缺与设备老化压力，引入 SMART 等 AI 辅助决策工具是大势所趋；初期的流程磨合与人机建议分歧属于系统上线期的可修复问题，不能因个别吹哨人担忧而放弃对航空与关键基础设施的技术升级。",
+      "readingB": "从公共安全与攻防失衡视角看，航空管制是零容错领域，在工具尚未经过充分人机协同验证前仓促推广无异于拿乘客做实验；而同一时间自主 AI 攻击工具已将网络攻防天平大幅倾向攻击方，连专业网安公司都已超负荷运转，关键交通与公共服务设施在「仓促引入 AI」与「暴露于 AI 网攻」双重夹击下面临系统性脆弱。",
+      "disagree": "核心分歧在于：面对高风险关键基础设施，是应优先加快 AI 自动化部署以缓解人力瓶颈，还是必须先建立严格的独立安全验证、人工兜底与抗 AI 攻击防线再谈规模化落地。",
+      "synthesis": "无论是 FAA 空管系统内部的「AI 建议与专家冲突」，还是外部由 Artex 等工具推动的自主网络攻击潮与西班牙国铁数据泄露，都指向同一现实：AI 正以前所未有的速度渗透进关键基础设施的攻防两端，但制度规范、操作流程与防御人力的升级明显滞后于工具扩散。",
+      "unknown": "美国国会对 FAA 吹哨人披露是否会启动听证或暂停 SMART 推广；FAA 上月全国停飞的完整技术调查报告何时公开；西班牙国铁 Renfe 此次数据泄露的具体受影响规模及攻击者归属（是否涉及 AI 自动化工具）。",
+      "confidence": "高（FAA 吹哨人姓名、SMART 工具争议及 Bedford 表态来自 TechCrunch；自主 AI 黑客工具 Artex 与 Sophos 专家引文来自《卫报》；西班牙国铁 Renfe 攻击起始日期与官方声明来自半岛电视台）。",
+      "sources": [
+        {
+          "label": "TechCrunch：FAA 吹哨人称 AI 工具仓促上线令空管员「困惑和沮丧」",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "label": "卫报：「现在人人都是目标」——AI 赋能黑客攻击令网安公司不堪重负",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+        },
+        {
+          "label": "半岛电视台：西班牙铁路运营商 Renfe 遭网络攻击，用户个人信息受损",
+          "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新话题：亚太 / 国际贸易与同盟",
+      "title": "特朗普在海湖庄园美韩峰会施压李在明：若不缩减贸易逆差并增加驻军分摊将撤出驻韩美军，并称明年拟会晤金正恩",
+      "facts": [
+        "公开将驻韩美军与贸易逆差挂钩：CNBC 与《卫报》报道，美国总统特朗普周五在佛罗里达州海湖庄园（Mar-a-Lago）与韩国总统李在明（Lee Jae Myung）举行双边会晤。会前及会间，特朗普明确威胁称，除非首尔方面承担更多驻韩美军费用并消除对美贸易顺差，否则美国将撤出驻韩美军。特朗普对记者称：「多年来他们基本上获得了免费军事保护——同时给美国留下巨额逆差，我们必须把这件事理顺」「我们不能一边和一个存在贸易逆差的国家做生意，一边替他们操心军事防务。」",
+        "特朗普释放交易信号并预告美朝会晤：特朗普同时表示，美韩正在推进某种协议「让美军留下且皆大欢喜」（We're working on some deal where our military stays and everybody's happy）。《卫报》还报道，特朗普在会晤期间透露计划在「明年某个时候」与朝鲜领导人金正恩会面。",
+        "韩方回应克制、尚无具体协议：CNBC 报道，韩国国家安保室长魏圣洛（Wi Sung-lac）在会后吹风会上证实，美方在会谈中「特别强调」不断扩大的美韩贸易失衡；特朗普表达了希望华盛顿与首尔在贸易逆差及驻军费用等议题上密切合作、使同盟在军事和经济上更加互利的意愿。魏圣洛未公布具体金额或是否达成任何实质措施，仅称双方同意继续磋商。"
+      ],
+      "readingA": "从「美国优先」与交易型外交视角看，韩国已是高度发达的出口经济体与科技强国，继续由美国纳税人承担高额防务成本的同时维持对美巨额贸易顺差在政治与财政上均难以为继；以驻军作为筹码施压盟友分摊防务与采购美国商品，并配合重启对朝高层接触，是重塑更对等同盟关系的务实手段。",
+      "readingB": "从印太同盟威慑与地缘稳定视角看，驻韩美军不仅保护韩国，更是美国在东北亚牵制朝鲜核导威胁与维持区域前沿存在的核心支点；将安全承诺直接标价并与双边商品贸易逆差捆绑，会严重动摇盟友对美国延伸威慑的信任，甚至刺激韩国国内「自主拥核」呼声，而越过盟友释放美朝峰会信号更增加了半岛不确定性。",
+      "disagree": "核心分歧在于：驻韩美军究竟是美国单方面向韩国提供的「可计价安全补贴」，还是服务于美国自身印太核心战略利益、不能用双边贸易逆差来衡量得失的公共安全资产。",
+      "synthesis": "海湖庄园峰会虽未宣布立刻撤军或具体关税惩罚，但特朗普把「驻军去留」与「贸易逆差」公开直接挂钩，已为李在明政府划下清晰谈判底线：首尔接下来不得不在防务分摊、对美投资采购与半岛外交自主性之间寻找高难度平衡。",
+      "unknown": "美韩后续工作级磋商将围绕多大规模的军费分摊增幅与贸易采购承诺展开；特朗普提及的「明年会晤金正恩」是否已有秘密外交渠道铺垫以及朝鲜方面如何回应；韩国国内政界与舆论对美方施压的反弹程度。",
+      "confidence": "高（峰会地点、双边领导人姓名、魏圣洛吹风内容及特朗普原话均获 CNBC 与《卫报》交叉证实；明年会晤金正恩表态来自《卫报》）。",
+      "sources": [
+        {
+          "label": "CNBC：特朗普在峰会上就贸易逆差与驻军费用向韩国施压",
+          "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+        },
+        {
+          "label": "卫报：特朗普告知韩国总统，除非缩减贸易逆差否则将撤出驻韩美军",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：欧洲政治 / 社会动荡",
+      "title": "法国「黄背心」第十轮周末抗议冲击圣诞购物潮：全国 7.3 万人上街、7 万警力戒备、662 人被捕，政府在财政危机中推进选举年预算",
+      "facts": [
+        "全国抗议规模与重兵布防：CNBC 与《卫报》报道，法国周六爆发由「黄背心」运动组织、并有部分工会及高中/大学学生参与的第十轮全国周末抗议（Acte X），抗议高生活成本与紧缩政策，正值圣诞假期首日及全年最繁忙购物日之一。法国内政部称，全国约 7.3 万人走上街头（其中巴黎 5,500 人），人数较前几个周末有所下降；当局提前在全国部署了 7 万名警察与安全部队。",
+        "禁行令、催泪瓦斯与大规模逮捕：法国内政部长洛朗·努涅斯（Laurent Nunez）晚间宣布「任务完成」，称全国未发生严重暴力或抢劫事件，但警方共逮捕 662 人（此前法新社/《卫报》午后统计为 370 人），并警告夜间仍将保持高度戒备。《卫报》称，当局禁止了原定穿过巴黎市中心的游行，动用法院禁令并在大型火车站加强人身与行李安检，警方在多地向示威者发射催泪瓦斯。",
+        "暴力余悸与选举年预算背景：《卫报》指出，法国政府仍对 10 月 17 日数百间商铺遭洗劫、爆发多年来最严重街头巷战的事件心有余悸；本轮秋冬季持续抗议最初由 9 月高中生示威演进而来。另据《纽约时报》同日报道，在抗议与财政危机双重夹击下，法国刚通过一份选举年预算案。"
+      ],
+      "readingA": "从公共秩序与商业民生视角看，10 月 17 日的严重打砸抢已对法国零售业与社会安全造成重创，在圣诞前最关键的消费周末提前部署 7 万警力、实施车站安检与禁行令，成功将抗议控制在无大规模暴力与洗劫的范围内，保护了绝大多数普通商户与民众的节日生计。",
+      "readingB": "从社会不满与公民权利视角看，动用近乎「一对一」的 7 万警力对阵 7.3 万示威者、大规模预防性逮捕 662 人并禁止巴黎核心游行，固然压住了街头火势，却是在用强力治安手段掩盖生活成本高企、教育条件恶化与紧缩财政带来的深层民生焦虑，难以化解选举年的社会撕裂。",
+      "disagree": "核心分歧在于：当局以高强度预防性警力与司法禁令压制节前抗议，究竟是守住社会秩序底线的必要之举，还是回避民生与财政结构性矛盾的治标手段。",
+      "synthesis": "「第十轮」抗议人数虽较前期回落，但 7 万警力与逾 660 人被捕的代价表明，法国街头的脆弱平衡仍完全依赖高压维稳；随着选举年预算落地与假期消费受扰，经济疲软与社会抗议的拉锯恐将延续至 2027 年选战。",
+      "unknown": "被捕 662 人中最终面临起诉与羁押的比例；抗议组织者是否会在圣诞与新年期间继续发动新一轮动员；新通过的选举年预算能否在缓解赤字的同时平息基层对生活成本的不满。",
+      "confidence": "高（7.3 万示威人数、5,500 巴黎人数、7 万警力、努涅斯原话及晚间 662 人被捕来自 CNBC/路透；巴黎游行禁令、车站安检、10 月 17 日背景及午后 370 人被捕来自《卫报》/AFP；选举年预算动态来自《纽约时报》标题）。",
+      "sources": [
+        {
+          "label": "CNBC：法国圣诞购物潮期间爆发反政府抗议，警方逮捕数百人",
+          "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html"
+        },
+        {
+          "label": "卫报：警方与法院强力管控法国圣诞前夕抗议活动",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "label": "半岛电视台：法国多地反政府抗议蔓延，警方发射催泪瓦斯",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：中东政治 / 美国外交",
+      "title": "以色列特拉维夫爆发反埃森科特新政府暴力抗议致 29 名警察受伤；特朗普政府推进向以色列出售 60–70 亿美元进攻性武器引发民主党强烈谴责",
+      "facts": [
+        "特拉维夫抗议升级致 29 警伤：《卫报》报道，以色列前总理内塔尼亚胡的支持者周六在特拉维夫抗议一周前上台的新总理加迪·埃森科特（Gadi Eisenkot），示威演变为暴力冲突，造成 29 名警察受伤、20 名骚乱者被捕。警方称数百名骚乱者封锁阿亚隆高速公路（Ayalon Highway），向警员投掷石块、发射烟火装置并在公路沿线纵火。",
+        "内塔尼亚胡质疑新政府合法性：埃森科特上周组建横跨左右翼的广泛联合政府将内塔尼亚胡拉下马，但需依赖占以色列人口 20% 的阿拉伯裔少数族裔议员的选票支持。内塔尼亚胡借此抨击新政府缺乏「犹太人多数」因而不具合法性，周六通过视频向卡普兰街（Kaplan Street）集会人群宣称将在「议会、街头和一切地方」为身份与生存而战；埃森科特则呼吁冷静，此前以色列国内曾出现针对阿拉伯少数群体的暴力事件。",
+        "特朗普政府推进对以巨额进攻性军售：BBC 与《卫报》报道，美国国务院证实已通知国会 13 项军售案、总额 77.75 亿美元，涉及以色列、阿联酋、萨尔瓦多与格鲁吉亚四国。据《纽约时报》引述国务院文件称，其中向以色列出售的进攻性武器接近 70 亿美元（参院民主党人表述为 60 亿美元），美方称军售旨在补充以色列在与哈马斯、真主党等交战中消耗的库存，并惠及美国国防工业。",
+        "国会民主党高层痛批绕过搁置：参议院外委会首席民主党人珍妮·沙欣（Jeanne Shaheen）谴责国务院等到本届国会临近假期休会才强行冲破她长期对军售设置的「搁置（holds）」，称这是「透明度的反面」；众议院外委会首席民主党人格雷戈里·米克斯（Gregory Meeks）担忧武器将被用于在黎巴嫩和加沙违反国际法，并指责阿联酋向苏丹准军事武装提供装备。BBC 指出，即便议员反对，在国会即将休会的情况下总统仍可推进交付。"
+      ],
+      "readingA": "从以色列右翼选民与美国保守派同盟观视角看，内塔尼亚胡阵营认为依靠阿拉伯政党选票组建的联合政府违背多数选民的安全诉求，街头抗议是政治表达的一部分；而华盛顿在以色列政权更迭之际迅速推进军售，既是在多线冲突背景下及时补充盟友弹药库存，也是在明年 1 月民主党接管国会委员会前锁定对以安全支持。",
+      "readingB": "从以色列宪政稳定与美国军售问责视角看，前总理公然以族群「多数」标准否定经议会选举产生的合法政府并号召街头对抗，正在把国家推向剧烈内耗与族群暴力风险；与此同时，特朗普政府趁国会休会前夕无视外委会高层搁置、强推数十亿美元进攻性武器（同时涵盖受苏丹武器争议困扰的阿联酋），严重削弱了国会对对外军售与人道合规的制衡权。",
+      "disagree": "核心分歧在于：以色列新政府与美国对以军售的合法性边界在哪里——究竟应优先保障强硬安全同盟与政治阵营动员，还是坚守议会多数原则、国内法治秩序与国会军售审查机制。",
+      "synthesis": "以色列新总理埃森科特上任仅一周即面临内塔尼亚胡发起的街头正面对决，同时又即将与特朗普会面并承接数十亿美元美制进攻性武器；内部撕裂与外部军援交织，意味着以色列新政府在国内外都将承受极高强度的政治压力。",
+      "unknown": "特拉维夫及全国抗议是否会持续升级并冲击埃森科特联合政府的脆弱多数；特朗普与埃森科特即将举行的会晤将如何定位美以关系及加沙/黎巴嫩政策；明年 1 月民主党接管参众两院委员会后能否对已通知的军售案采取追责或拦截措施。",
+      "confidence": "高（特拉维夫 29 警伤、20 被捕、内塔尼亚胡视频原话及联合政府构成来自《卫报》/AFP；77.75 亿美元四国军售总额、以色列 60–70 亿美元口径及沙欣、米克斯表态获 BBC 与《卫报》/路透交叉证实）。",
+      "sources": [
+        {
+          "label": "卫报：特拉维夫反以色列新政府抗议致 29 名警察受伤",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+        },
+        {
+          "label": "BBC：美拟向以色列运送 60 亿美元武器，民主党高层表示「愤怒」",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：据报特朗普政府推进向以色列运送近 70 亿美元进攻性武器",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报：俄乌冲突 / 欧洲安全",
+      "title": "乌克兰前总司令「铁将军」扎卢日内民调领跑后辞去驻英大使职务；罗马尼亚正式指控俄罗斯从克里米亚发射无人机袭击北约水域三艘商船",
+      "facts": [
+        "扎卢日内突辞驻英大使：《卫报》报道，现年 53 岁的乌克兰前武装部队总司令、被称作「铁将军」的瓦列里·扎卢日内（Valerii Zaluzhnyi）已辞去乌克兰驻英国大使职务。他于 2024 年遭总统泽连斯基解职后赴伦敦履新，此前两人因战局是否陷入「一战式僵局」及 2023 年反攻失利责任公开产生裂痕。",
+        "民调领先泽连斯基且总统府事前不知情：《卫报》引述《基辅邮报》外交消息人士称，扎卢日内并未就辞职与泽连斯基沟通，「总统办公室是从媒体报道中才得知此事」；其媒体顾问 Oksana Torop 表示，在泽连斯基正式回应辞呈并签署解职令前暂不发表进一步评论。上月 Rating Group 民调显示，扎卢日内以 65% 的信任度位居乌克兰公众人物榜首（高于泽连斯基的 59%），并在假设的总统选举首轮投票中获 19% 支持率。",
+        "罗马尼亚正式定性俄方袭击北约水域商船：BBC 报道，针对昨日黑海西部罗马尼亚外海三艘商船遭三轮无人机袭击事件，北约成员国罗马尼亚总统尼库绍尔·丹（Nicușor Dan）周六发表声明称，根据飞行轨迹「毫无疑问」这些无人机是从俄占克里米亚发射的。受损最重的货轮 Oris Sofi 的土耳其籍船长据报在逃离火场跳海后仍失踪。",
+        "黑海成全球最致命航运通道：BBC 指出，近期该海域已有 18 艘商船遇袭；国际海事组织（IMO）今年 9 月报告显示，今年黑海与亚速海已有数十名船员遇难，超过霍尔木兹海峡的 24 例确认死亡，黑海已成为全球对海员最致命的航道。俄罗斯否认蓄意打击乌克兰及罗马尼亚多瑙河港口粮食与葵花籽油出口通道上的商船。"
+      ],
+      "readingA": "从乌克兰战时政治与欧洲威慑视角看，扎卢日内在民调登顶之际未经沟通即辞职，几乎坐实其重返国内政坛甚至为未来大选布局的意图，这在战事仍胶着之际为乌克兰提供了潜在的政治替代选项；而罗马尼亚总统公开点名俄军从克里米亚袭击北约水域商船，是迫使北约正视俄方「灰色地带」海上升级、加强黑海护航与防空的必要一步。",
+      "readingB": "从战时团结与冲突外溢风险视角看，泽连斯基与前总司令的公开政治角力若在战时全面台面化，可能削弱基辅战时决策凝聚力与西方援乌信心；与此同时，俄方无人机反复逼近甚至击中北约成员国近海商船，已令黑海航运风险超越霍尔木兹海峡，一旦引发北约直接军事摩擦或航运保险全面停摆，后果将波及全球粮食供应链。",
+      "disagree": "核心分歧在于：乌克兰内部精英分化与黑海北约水域遇袭的叠加，究竟会催生更坚决的政治更新与北约防务强化，还是正把乌国内部与俄北约边界同时推向失控的危险边缘。",
+      "synthesis": "外有黑海北约水域商船遭三轮无人机袭击、罗马尼亚正式点名克里米亚俄军发射源，内有最具人气的前总司令扎卢日内突然辞去驻英大使、令总统府措手不及——乌克兰在 2026 年底正同时面临海上安全外溢与国内政治洗牌的双重考验。",
+      "unknown": "泽连斯基何时正式批准扎卢日内辞呈及扎卢日内回国后的具体政治动向；罗马尼亚是否会就商船遇袭启动北约第四条磋商或加强黑海联合防空；失踪土耳其船长的搜救结果。",
+      "confidence": "高（扎卢日内辞职细节、媒体顾问表态、Rating Group 65% 对 59% 民调数据来自《卫报》；罗马尼亚总统声明、三轮袭击、18 艘商船遇袭及 IMO 死亡对比数据来自 BBC）。",
+      "sources": [
+        {
+          "label": "卫报：乌克兰「铁将军」扎卢日内在民调领跑后辞去驻英大使职务",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+        },
+        {
+          "label": "BBC：罗马尼亚指控俄罗斯袭击北约国家水域内的三艘货船",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：中东冲突 / 美国政治",
+      "title": "也门胡塞武装声称袭击沙特三座发电站并要求撤离红海港口，沙特联军空袭萨那；美参院新任外委会主席称明年 1 月将调查特朗普如何将美国带入对伊战争",
+      "facts": [
+        "胡塞武装袭击沙特电力设施并威胁红海港口：半岛电视台报道，也门胡塞武装军事发言人叶海亚·萨雷亚（Yahya Saree）周六声称，该组织袭击了沙特西南部吉赞省（Jazan）三座发电站（包括继前一日沙特证实遇袭后第二次打击 al-Madaya 发电站），称造成严重损毁与停电；数小时后，胡塞武装公开呼吁撤离沙特红海沿岸所有港口。",
+        "沙特联军空袭萨那并拦截走私船只：同日胡塞控制媒体指责沙特联军对也门首都萨那发动致命空袭；沙特领导的多国联军则表示，已对三艘涉嫌向胡塞控制的拉斯伊萨港（Ras Isa）走私军用物资的船只采取行动，指责胡塞利用浮动储油罐和船只囤积走私物资并违反联合国核查与检查机制。",
+        "美参院明年 1 月启动对伊战争起源调查：CNBC 援引路透社报道，在民主党于 11 月中期选举横扫参众两院后，将于明年 1 月 3 日出任参议院外交关系委员会主席的民主党参议员克里斯·库恩斯（Chris Coons）表示，其上任后的首要行动之一就是召开听证会，彻查特朗普政府如何将美国带入对伊朗的战争。",
+        "中期选举的「外交与通胀账单」：库恩斯称，11 月竞选连任期间几乎每个受访家庭都抱怨汽油和食品杂货涨价，并将其归咎于对伊战争与特朗普政府的关税政策，「这是一场外交政策选举」。他质问特朗普政府为何在彻底打破海湾战略平衡之前「完全没有咨询或告知北约盟友与海湾伙伴」。"
+      ],
+      "readingA": "从国会制衡与地区降温视角看，美国与伊朗冲突及其引发的能源通胀已直接冲击普通美国家庭，而胡塞与沙特之间升级为直击发电站与红海港口威胁的互攻，证明中东局势正滑向更广泛的能源与航运危机；参议院明年 1 月启动战争起源听证会，有助于恢复国会的宣战监督权并迫使白宫重新与盟友协调降温路径。",
+      "readingB": "从战时威慑与党派博弈视角看，在胡塞武装仍持续打击沙特能源基础设施、德黑兰警告重燃战火将带来「更大风险」的当下，民主党刚掌控国会便高调启动针对白宫战争决策的政治调查，可能会向伊朗及其地区代理武装释放华盛顿内部严重分裂的信号，削弱美方及其海湾伙伴的威慑力。",
+      "disagree": "核心分歧在于：面对持续外溢的中东战火与能源冲击，华盛顿此刻最紧迫的是通过国会调查纠偏单边战争决策并修复盟友协商机制，还是避免国内党争削弱对伊朗及其代理武装的威慑统一性。",
+      "synthesis": "红海沿岸的电站遇袭与港口撤离警告，叠加华盛顿中期选举后即将到来的参议院对伊战争调查，显示 2026 年的中东冲突已从纯军事对抗全面外溢为能源安全、海湾稳定与美国国内政治问责的三重博弈。",
+      "unknown": "沙特吉赞省三座发电站的实际受损与停电恢复情况（沙特官方尚未全面证实周六袭击细节）；胡塞是否会真的对沙特红海港口发动后续打击；参院外委会 1 月听证会是否会传唤白宫或五角大楼高官，以及美伊战局是否会因此出现外交转折。",
+      "confidence": "高（胡塞发言人萨雷亚声明、al-Madaya 电站与拉斯伊萨港三船行动及萨那空袭来自半岛电视台；库恩斯访谈原话、民主党 1 月 3 日接掌委员会及中期选举背景来自 CNBC/路透）。",
+      "sources": [
+        {
+          "label": "半岛电视台：胡塞武装声称袭击沙特发电站并呼吁撤离红海港口，沙特联军空袭萨那",
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+        },
+        {
+          "label": "CNBC：美参议院高层议员称将调查特朗普如何将美国带入对伊战争",
+          "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+    },
+    {
+      "n": 2,
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+    },
+    {
+      "n": 3,
+      "title": "Why has Nigeria’s national power grid crashed again?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
+    },
+    {
+      "n": 4,
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+    },
+    {
+      "n": 5,
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss"
+    },
+    {
+      "n": 6,
+      "title": "Briefings against King over Lords plan must stop, says No 10",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 7,
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss"
+    },
+    {
+      "n": 8,
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 9,
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+    },
+    {
+      "n": 10,
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+    },
+    {
+      "n": 11,
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+    },
+    {
+      "n": 12,
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html"
+    },
+    {
+      "n": 13,
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+    },
+    {
+      "n": 14,
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+    },
+    {
+      "n": 15,
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
+    },
+    {
+      "n": 16,
+      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "n": 17,
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 18,
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+    },
+    {
+      "n": 19,
+      "title": "Why Nigeria’s battleground state is split ahead of January elections",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss"
+    },
+    {
+      "n": 20,
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss"
+    },
+    {
+      "n": 21,
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 22,
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+    },
+    {
+      "n": 23,
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+    },
+    {
+      "n": 24,
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
+    },
+    {
+      "n": 25,
+      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
+    },
+    {
+      "n": 26,
+      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
+    },
+    {
+      "n": 27,
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
+    },
+    {
+      "n": 28,
+      "title": "Sudan war still world's largest humanitarian crisis",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "n": 29,
+      "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+    },
+    {
+      "n": 30,
+      "title": "MLB bans Pride Night uniforms and rainbow caps citing ‘needless, counterproductive controversy’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants"
+    },
+    {
+      "n": 31,
+      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence"
+    },
+    {
+      "n": 32,
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+    },
+    {
+      "n": 33,
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+    },
+    {
+      "n": 34,
+      "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html"
+    },
+    {
+      "n": 35,
+      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html"
+    },
+    {
+      "n": 36,
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models"
+    },
+    {
+      "n": 37,
+      "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis"
+    },
+    {
+      "n": 38,
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
+    },
+    {
+      "n": 39,
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 40,
+      "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "n": 41,
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "outlet": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+    },
+    {
+      "n": 42,
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+    },
+    {
+      "n": 43,
+      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "n": 44,
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+    },
+    {
+      "n": 45,
+      "title": "The year AI got better, and the backlash got worse",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+      "n": 46,
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+    },
+    {
+      "n": 47,
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 48,
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+    },
+    {
+      "n": 49,
+      "title": "Cybersecurity leaders are not alright",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+    },
+    {
+      "n": 50,
+      "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html"
+    },
+    {
+      "n": 51,
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
+    }
+  ]
+}
