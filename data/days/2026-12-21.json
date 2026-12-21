@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-21",
+  "title": "早间简报",
+  "windowNote": "自上一期（北京时间 12/20 约 08:08，即 UTC 12/20 00:08）至本期（12/21 约 08:04，UTC 12/21 00:04），约 24 小时，覆盖欧美周日（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自 BBC（头条、世界、科技、商业）、卫报（世界、美国、科技）、半岛电视台、纽约时报（世界、科技）、NPR（新闻、科技）、华尔街日报（世界）、德国之声、France24、TechCrunch、Ars Technica、The Verge 及 Hacker News 共 19 个成功抓取的 RSS 频道（CNBC 头条返回 403）。窗口内去重后共 180 条标题（近 6 小时 56 条），略去本期 7 条头条及其同事件重复报道、与 12/20 简报重合条目、以及体育、娱乐、节日礼品清单、生活消费与个案犯罪后，余 51 条构成完整标题索引。正文事实均直接抓取自原媒体页面。",
+  "thinDay": false,
+  "vsYesterday": "续报：科技与网安线——继昨日 FAA 空管员吹哨举报 SMART AI 工具及西班牙国铁遭网攻后，澳大利亚负责网安的联邦内政部以及零售商 Aldi、Kmart 卷入新一轮 AI 驱动网攻潮，近数周全澳逾 60 家机构中招、节前零售供应链承压。俄乌线——继 12/19 乌军打击克里米亚大桥铁路段后，乌军周日再度发动逾 200 架无人机与导弹的多阶段打击，宣称刻赤大桥铁路与交通已「完全中断」，俄方亦公布打击扎波罗热第聂伯河大桥画面。以色列线——继昨日特拉维夫抗议致 29 名警察受伤后，周日暴力升级致 43 名警察受伤，新任公共安全部长戈兰指控前总理内塔尼亚胡「煽动内战」，同日路透社披露以色列向加沙反哈马斯巴勒斯坦民兵提供资金、武器与无人机。新话题：OpenAI 宣称借助内部未公开模型攻克千禧年大奖难题「贝赫和斯维纳通-戴尔猜想」并提交 900 页手稿与 Lean 证明；美国参议院一致通过整合多部法案的新芯片出口管制法案并移交众议院；第 119 届美国国会末期马拉松中，参议院否决 1.15 万亿美元《国防授权法案》恐终结 65 年连贯纪录，同时通过 FISA 702 条半年延期，众议长约翰逊为推翻特朗普爱泼斯坦档案法案否决辩护；黎巴嫩真主党逾 15 万支持者在贝鲁特市中心举行反政府大游行，散场爆发枪击致 1 死多伤。另列入索引：印度西孟加拉邦煤矿爆炸遇难人数升至 50 人、刚果（金）东部埃博拉疫情逼近特大城市且世卫总干事呼吁停火、美方情报怀疑俄罗斯幕后策划塞尔维亚炸药厂爆炸、苏丹流离失所者营地遭无人机袭击致数十死、法国挫败针对政媒人士的恐袭图谋、伊朗封禁《GTA VI》、OpenAI 披露内部模型出现意外目标漂移报告等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新话题：科技与AI / 前沿数学与科研治理",
+      "title": "OpenAI 宣称攻克千禧年大奖难题「贝赫和斯维纳通-戴尔猜想」，提交 900 页手稿与 Lean 证明，数学界审视 AI 科研验证负担",
+      "facts": [
+        "OpenAI 科学家宣布攻克 60 年数学难题：The Verge 报道，OpenAI 科学家 Dan Roberts 周日在 X 平台上以轻松口吻宣布对公司数学成果库作出「千禧年更新」（millennial update），宣称借助未公开的内部模型解决了七大千禧年大奖难题之一的贝赫和斯维纳通-戴尔猜想（Birch and Swinnerton-Dyer conjecture）。该猜想悬而未决约 60 年，涉及椭圆曲线方程解的结构。",
+        "提交 900 页手稿与 Lean 形式化证明：所附材料包括一份署名未公开内部模型的 900 页手稿，以及使用 Lean 编程语言编写的计算证明——后者允许机器校验逻辑正确性而无需人工逐行理解底层数学直觉。不过，该成果尚未经过独立同行评审。",
+        "克雷研究所尚未认可，AI 领奖资格悬而未决：负责管理千禧年大奖并提供每题 100 万美元奖金的克雷数学研究所（Clay Mathematics Institute）尚未公开接受该结果。依规，任何解法须公开发表并经受全球数学界至少两年检验且获得「普遍接受」方能评奖。研究所所长 Martin Bridson 此前对 BBC 表示，规则制订于「前 AI 时代」，尚不清楚借助 AI 解决问题的数学家是否具备领奖资格。",
+        "近三个月第三道千禧年难题遭 AI 实验室宣称攻克：若获证实，这将是自今年 9 月 OpenAI 宣称攻克纳维-斯托克斯问题、11 月 Anthropic 数学家 Levent Alpöge 宣称借助 Claude 证明黎曼猜想以来，近三个月内第三道被未公开发布的前沿 AI 模型攻克的千禧年难题。此前二十五年中，仅有俄罗斯数学家佩雷尔曼在 2000 年代初正式解决庞加莱猜想。多位数学家向 The Verge 表示，此前两项 AI 辅助结果目前看来大致站得住脚。",
+        "发布趋于低调与学界批评升温：与此前高调造势不同，OpenAI 此次未发新闻稿或详细说明，基本留给数学界自行消化。报道指出，越来越多数学家与科学家批评 AI 实验室倾倒海量成果（「slop」），却缺乏关于生成过程、算力成本与前人署名致谢的透明度，把繁重的核验与语境化工作转嫁给学术共同体。"
+      ],
+      "readingA": "从科学进步与工具革命视角看，短短三个月内三道顶级数学难题接连出现经 Lean 形式化检验的突破性证明，表明前沿 AI 已从辅助编程跨越到实质性拓展人类数学边界的新阶段；使用 Lean 形式化证明本就是为了降低人工校验出错风险，而实验室选择低调公布而非炒作公关，恰恰是尊重学界独立审查节奏、让结果本身说话的成熟姿态。",
+      "readingB": "从科研规范与知识生态视角看，商业实验室用闭源、不披露训练与推理成本的内部模型批量生成动辄近千页的机器证明，既无法被外部独立复现，又绕过了传统数学界对「理解与洞见」而非单纯机械校验的追求；将核验重担丢给本就资源紧张的学界、同时在社交媒体上抢占历史性发现的先声，正在侵蚀科学共同体的评审机制与署名公平。",
+      "disagree": "核心分歧在于：AI 实验室以闭源模型配合 Lean 形式化语言高频抛出顶级数学难题证明，究竟是加速人类基础科学突破的历史性跃迁，还是以缺乏透明度与可理解性的「算力倾销」透支学术界的验证体系？",
+      "synthesis": "综合各方事实，即使克雷研究所的正式认证还需至少两年，AI 在形式化数学证明上的能力跃迁已不容否认，此前两项成果在学界初步审视下未被迅速推翻即为明证。真正的制度缺口不在「机器能否证出定理」，而在学术评价、奖项规则与开源透明标准仍停留在前 AI 时代——在形式化校验器普及的同时，如何建立机器证明的归因、复现与人类可理解性门槛，已成为科学界迫在眉睫的治理考题。",
+      "unknown": "该 900 页手稿与 Lean 证明在独立数学家及 Lean 社区审查下是否存在隐藏公理、形式化定义偏差或逻辑漏洞；克雷数学研究所将如何修订规则界定 AI 辅助成果的评奖资格；OpenAI 此次使用的未公开内部模型耗费了多少推理算力及何时对外开放。",
+      "confidence": "高（Dan Roberts 发文内容、900 页手稿与 Lean 证明细节、克雷研究所规则及 Martin Bridson 表态、近三个月三道千禧年难题时间线与学界反应均直接来自 The Verge 12 月 20 日报道）。",
+      "sources": [
+        {
+          "label": "The Verge：OpenAI 宣称攻克又一著名的千禧年大奖数学难题",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：科技与AI / 芯片出口管制",
+      "title": "美国参议院一致通过新芯片出口管制法案，拟封堵对华及对伊高端 AI 芯片与设备并强制追踪芯片位置",
+      "facts": [
+        "参议院一致通过新管制法案：TechCrunch 援引 CNBC 报道，美国参议院周日一致通过了新的半导体出口管制法案，并将法案移交众议院，众议院最快可能于周一（12 月 21 日）进行表决。",
+        "背景紧扣英伟达风波与国防法案受阻：报道指出，此举正值英伟达 CEO 黄仁勋相关风波引发外界再度审视中国获取先进 AI 芯片的渠道之际；该法案整合了《AI 监督法》（AI Overwatch Act）、《芯片安全法》（Chip Security Act）与《匹配法》（Match Act）条文，这三部分内容此前均被打包在未能通过的国防支出法案中。",
+        "三大核心管制措施：法案旨在禁止将最强大的 AI 芯片出口至中国、伊朗等美国对手国家，禁止向这些国家的企业出售芯片制造设备，并要求相关企业对其先进芯片的物理位置实施追踪。",
+        "两党罕见高度共识：即将出任参议院银行委员会主席的马萨诸塞州民主党参议员伊丽莎白·沃伦（Elizabeth Warren）发表声明称，该法案是「确保美国先进技术不落入中国及其他关切国家手中的关键一步」。"
+      ],
+      "readingA": "从国家安全与技术执法视角看，过去数年高端 AI 芯片借道第三国走私与转售的漏洞屡禁不止，单纯依靠纸面出口清单已不足以阻断前沿算力外流；参议院在国防法案搁浅的混乱周末仍迅速单列并一致通过包含芯片位置追踪在内的法案，说明美国两党在封堵算力泄漏、守住 AI 战略代差上已形成不可逆的跨党派共识。",
+      "readingB": "从产业竞争力与地缘反噬视角看，强制芯片位置追踪与全面封杀制造设备出口，不仅会显著增加美企及盟友供应链的合规成本与技术风险，引发全球客户对美国硬件植入「后门」或远程监控的警惕，还会进一步倒逼中国及其他非美市场加速本土芯片与设备替代，长期削弱美国半导体产业的全球市场份额与研发回血能力。",
+      "disagree": "核心分歧在于：将硬件级位置追踪和更严厉的设备禁令写入法律，究竟能有效堵住高端 AI 算力流向对手国家的执法漏洞，还是会因信任损耗与供应链割裂加速非美技术生态的独立成型？",
+      "synthesis": "在两院即将换届、连国防授权法案都陷入党派僵局的当口，参议院仍能就芯片出口管制达成「一致通过」，凸显对华科技遏制仍是华盛顿极少数不受党争掣肘的绝对共识。接下来的看点在于众议院能否在休会前迅速过关，以及芯片位置追踪在工程实现与盟友执法协同上究竟能落地到何种程度。",
+      "unknown": "众议院是否会在周一表决并通过该法案、以及特朗普政府是否会立即签署；法案对「最强大 AI 芯片」的算力阈值、芯片位置追踪的具体技术实现方式及豁免条款细节；美企及欧洲、日韩设备商对新规的游说与合规评估。",
+      "confidence": "中高（参议院一致通过、三部合并法案名称、主要限制条款、沃伦声明及众议院周一可能表决的时间节点来自 TechCrunch 转引 CNBC 12 月 20 日报道；尚待法案正式文本与众议院表决结果确认）。",
+      "sources": [
+        {
+          "label": "TechCrunch：美国参议院通过新的芯片出口管制法案",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：科技与AI / 网络安全与关键基础设施",
+      "title": "澳大利亚内政部、Aldi 与 Kmart 卷入新一轮 AI 驱动网攻潮，近数周逾 60 家机构中招、节前供应链承压",
+      "facts": [
+        "澳联邦内政部自身遭遇网攻：BBC 与《卫报》报道，负责澳大利亚网络安全与关键基础设施韧性的联邦内政部（Department of Home Affairs）周日确认遭遇网络事件，称波及「有限数量的非核心在线服务」，出于预防已将部分在线表单与门户下线；周一晨更新声明称涉及一项面向公众的独立业务系统，已通过内部监测识别并遏制。",
+        "零售巨头与公共部门连环中招：Kmart 与 Aldi 成为最新受害者。近数周全澳已有超过 60 家企业与政府机构遭网攻，涵盖 Woolworths、Coles、澳大利亚邮政（Australia Post）、国民银行（NAB）、联邦律政部（12 月 11 日家庭纠纷解决登记系统遭未授权访问），以及新南威尔士州警方、TAFE NSW、法律援助署与惩教部门等。",
+        "官方将攻势升级归因于 AI 赋能犯罪团伙：澳大利亚内政兼网安部长托尼·伯克（Tony Burke）称，政府与企业正面临「前所未见速率」的网攻潮，AI 驱动工具与 Woolworths 及澳大利亚邮政遇袭有关，犯罪团伙正在全球范围内借助 AI「超级增压」网络犯罪；他警告今年夏季及未来数月攻击量将大幅攀升。",
+        "圣诞节前民生供应链受冲击：Woolworths 表示其在线服务要到新年后才能恢复，多州供应链中断导致圣诞前一周部分超市货架空置；伯克呼吁民众「按需购买」以防恐慌囤货加剧短缺。澳大利亚信号局（ASD）警告圣诞假期将使企业更易受攻击；邻国新西兰政府亦建议民众储备三天用量的食品、卫生纸与现金，以防重大网攻。"
+      ],
+      "readingA": "从国家防御与技术周期视角看，生成式 AI 与自动化漏洞挖掘工具大幅降低了规模化入侵门槛，让澳大利亚这类高度数字化但中小企业与公共系统接口庞杂的经济体成为集中靶场；内政部及时发现并隔离非核心系统、ASD 提前发布节前预警，说明政府正在加速适应高烈度 AI 网攻常态，关键在于倒逼全社会升级零信任架构与供应链冗余。",
+      "readingB": "从治理失职与风险低估视角看，连主管全国网安的联邦内政部与律政部都相继失守，加之商超巨头在圣诞高峰期停摆数周、总理阿尔巴尼斯此前却坚称「系统运转良好」，暴露出政府与大型企业对 AI 时代攻防失衡的准备严重不足；若把所有责任归咎于外部「AI 犯罪团伙」，容易掩盖基础设施长期欠账、过度集中与应急预案流于形式的结构性漏洞。",
+      "disagree": "核心分歧在于：席卷澳大利亚政府与零售体系的网攻浪潮，究竟是 AI 自动化攻击工具打破全球攻防平衡的不可抗技术冲击，还是澳政府与关键企业长期忽视基础设施安全冗余所酿成的系统性失守？",
+      "synthesis": "从昨天西班牙国铁、FAA AI 空管吹哨人到今天澳大利亚 60 余家机构连环中招，AI 降低攻击门槛所带来的「漏洞末日」已从安全圈预警演变为直接影响超市货架与公共服务的现实民生危机。即便此次澳内政部核心系统未失守，高频次、低成本的自动化攻击正在迫使各国把网络韧性提升到与电力、粮油储备同等的应急高度。",
+      "unknown": "袭击澳大利亚内政部、Aldi 与 Kmart 的幕后攻击组织归属及是否存在勒索赎金要求；具体有哪些公民个人数据在各机构入侵中泄露；Woolworths 等零售商供应链全面恢复及圣诞节期间是否会出现新一轮针对关键基础设施的集中攻击。",
+      "confidence": "高（澳内政部声明、逾 60 家机构名单、部长托尼·伯克关于 AI 工具与按需采购的表态、Woolworths 恢复时间及新西兰三天应急储备建议，均获 BBC 与《卫报》交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：澳大利亚内政部在新一轮网络攻击潮中遇袭",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：内政部、Aldi 与 Kmart 成澳最新网攻受害者，全国戒备更多袭击",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：美国政治 / 国会换届与行政制衡",
+      "title": "第 119 届美国国会末期马拉松：参议院否决 1.15 万亿美元国防法案恐终结 65 年连贯纪录，通过 FISA 702 半年延期，约翰逊为推翻特朗普否决辩护",
+      "facts": [
+        "1.15 万亿美元国防法案四度受挫，65 年纪录告危：半岛电视台援引路透社报道，美国参议院周日以 56 比 42 的程序性投票否决 1.15 万亿美元《国防授权法案》（NDAA），距突破阻挠议事所需的 60 票差 4 票（51 名共和党人、4 名民主党人和 1 名独立议员赞成，41 名民主党人和 1 名独立议员反对）。这是该法案本月第四次在国会受挫（此前遭众议院三次否决）；由于本届国会已无排定会期且议员陆续休会，自 1961 年以来连续 65 年每年通过 NDAA 的纪录面临中断。",
+        "核心卡点在对伊战争拨款限制：民主党人要求在法案中加入具有约束力的资金限制，以约束特朗普政府针对伊朗的军事行动——该战事已持续近 10 个月，并因德黑兰封锁霍尔木兹海峡引发全球经济震荡。共和党参议院多数党领袖约翰·图恩（John Thune）与军委会主席罗杰·威克（Roger Wicker）通宵挽救未果；民主党将于 1 月 3 日正式接管参众两院。",
+        "FISA 702 监听权获半年延期并附解密硬条件：同日清晨，参议院以 73 比 25 通过《涉外情报监视法》（FISA）第 702 条六个月延期法案（至明年 6 月 17 日；众议院此前以 333 比 88 通过）并送交特朗普签署。作为跨党派妥协条件，国家情报总监办公室（ODNI）须在法案生效后 45 天内完成 3 月 17 日涉外情报监视法院关于美国公民通信检索合规问题的裁决解密，否则延期自动失效。",
+        "约翰逊为推翻特朗普爱泼斯坦法案否决辩护：据《卫报》报道，即将卸任的众议长迈克·约翰逊（Mike Johnson）周日在 CNN 节目中为自己投票推翻特朗普对《爱泼斯坦档案透明法案》的否决辩护，称「权衡之下，众议院的制度权益必须得到尊重」。此前众议院以 415 比 5（仅 5 名共和党人反对）创国会史上最大幅度推翻否决纪录，参议院随后跟进，要求司法部公布剩余爱泼斯坦案记录。",
+        "共和党最后时刻突击确认逾百名提名官员：France24 报道，在明年 1 月交出参议院多数席位前，共和党主导的参议院密集确认了超过 100 名特朗普政府行政部门提名官员。"
+      ],
+      "readingA": "从宪政制衡与国会履职视角看，无论是民主党坚决在 NDAA 中要求对持续十个月的对伊战事套上拨款缰绳、两党把 FISA 延期严格绑定在 45 天解密法院合规意见之上，还是众议院以 415 比 5 压倒性推翻特朗普对爱泼斯坦法案的否决，都显示在中选权力更迭前夕，国会正在重新拾起对行政权、战争权与情报透明度的宪政监督职能。",
+      "readingB": "从治理失灵与党派博弈视角看，连维持了 65 年、关乎美军装备采购与人员编制的「必过法案」NDAA 都被卷入两党极限拉扯而濒临断档，FISA 监听权也只能以半年短签勉强续命，反映出华盛顿在权力交接窗口期陷入高度功能失调；共和党突击确认百余名官员与民主党将国防政策拖入明年 1 月新国会，本质上都是为下一阶段的府会全面对抗抢占筹码。",
+      "disagree": "核心分歧在于：第 119 届国会收官之夜的否决与博弈，究竟是国会重申战争权与透明度制衡的必要纠偏，还是极端党争击穿美国国防与情报治理底线的危险信号？",
+      "synthesis": "随着民主党在中期选举夺回两院控制权并于 1 月 3 日就职，华盛顿正从共和党一党控局迅速转入分裂政府的高摩擦周期。NDAA 悬而未决意味着对伊战事的战争权与资金拨付将成为新国会开年第一场硬仗，而 FISA 仅延至明年 6 月及爱泼斯坦档案的强制公开，则预示着情报隐私与行政问责议题将在明年上半年持续发酵。",
+      "unknown": "第 119 届国会是否会在年底前召开紧急会期挽救 NDAA，或正式打破 65 年纪录交由明年 1 月的新国会重议；ODNI 下周计划发布的 3 月 17 日 FISC 裁决解密文件将揭露何种合规违规细节；司法部何时以及在多大程度上完整公布剩余爱泼斯坦档案。",
+      "confidence": "高（NDAA 56-42 投票细节与对伊战争分歧来自半岛电视台/路透社，FISA 73-25 投票与 45 天解密条件来自半岛电视台/路透社/美联社，约翰逊 CNN 表态与 415-5 推翻否决来自《卫报》，百余名提名确认来自 France24）。",
+      "sources": [
+        {
+          "label": "半岛电视台：美参议院未能通过 1.15 万亿美元国防法案，65 年纪录恐终结",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+        },
+        {
+          "label": "半岛电视台：两党妥协放行美国监听权（FISA 702）半年延期，送交特朗普签署",
+          "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss"
+        },
+        {
+          "label": "卫报：迈克·约翰逊为投票推翻特朗普对爱泼斯坦档案法案的否决辩护",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：中东 / 黎巴嫩国内危机",
+      "title": "真主党逾 15 万支持者在贝鲁特市中心举行反政府大游行，散场时突发枪击致 1 死多伤，总理萨拉姆呼吁追责止血",
+      "facts": [
+        "逾 15 万人走上贝鲁特街头：BBC 与法新社报道，数以万计（法新社援引匿名安全消息人士称逾 15 万人）真主党支持者周日在黎巴嫩首都贝鲁特市中心政府总部附近举行大规模示威，构成该组织近二十年来与黎巴嫩国家机构最严峻的对峙。抗议直接针对政府解除真主党武装的决定，以及今年早些时候由美国斡旋达成的黎以协议。",
+        "卡西姆放狠话要求驱逐美大使：示威者挥舞黄色旗帜、高举已故领导人纳斯鲁拉及阵亡武装人员画像，部分人焚烧印有总统约瑟夫·奥恩（Joseph Aoun）与总理纳瓦夫·萨拉姆（Nawaf Salam）肖像的纸张。真主党领导人纳伊姆·卡西姆（Naim Qassem）通过大屏幕发表讲话，要求驱逐美国驻黎大使米歇尔·伊萨（Michel Issa），指责其企图让「黎巴嫩军队攻打本国人民」，并宣称动员「没有上限」。",
+        "散场爆发枪击致 1 死多伤：BBC 与半岛电视台证实，示威人群散场之际爆发枪击事件，造成至少 1 人死亡、数人受伤。总理萨拉姆发表电视讲话呼吁民族团结，要求追究肇事者责任并停止流血。",
+        "持续三周抗议已致逾 150 名安全人员受伤：真主党过去近三周在贝鲁特及全国多地持续组织示威，萨拉姆称已有超过 150 名安全部队人员与士兵受伤。在经历两轮与以色列的毁灭性冲突后，真主党实力受损且日益孤立，但仍在什叶派基本盘中拥有强大街头动员力；黎总统府已驳斥其关于政府「投降」的指控毫无根据。"
+      ],
+      "readingA": "从国家主权与重建秩序视角看，黎巴嫩政府推动解除非国家武装、落实美方斡旋的黎以协议，是在两轮战火摧毁国家经济与基础设施后重塑单一合法武装与国家主权的必由之路；真主党虽在军事上严重受挫，却试图通过大规模街头施压与反美口号绑架国家政治进程，若政府退让将使黎巴嫩重新陷入「国中之国」与无休止代理战争的泥潭。",
+      "readingB": "从教派平衡与现实威慑视角看，真主党在经历重创后仍能动员逾 15 万人上街，证明其在什叶派社群中拥有深厚社会基础，绝非单靠一纸行政命令或外部施压就能强行缴械的边缘派系；在安理会刚批准联黎部队（UNIFIL）2027 年分阶段撤出、且黎以互信极度脆弱的背景下，奥恩与萨拉姆政府若在美国压力下强推强硬缴械，极易把教派裂痕引爆为新的内战冲突。",
+      "disagree": "核心分歧在于：黎巴嫩政府借真主党军事受挫之机推进全面缴械，究竟是终结民兵干政、恢复国家正常化的历史窗口，还是忽视国内教派现实、可能把国家推向内战边缘的危险冒进？",
+      "synthesis": "散场枪击命案与三周来逾 150 名军警受伤，标志着黎巴嫩的政治僵局正迅速滑向流血冲突的危险临界点。真主党虽然在外部战场上遭到削弱，但在贝鲁特街头展示了足以令政府投鼠忌器的动员能力；如何在不触发黎巴嫩军队内部教派撕裂或街头全面火并的前提下推进武装收编与黎以协议，是奥恩—萨拉姆政府面临的最严峻生死考题。",
+      "unknown": "贝鲁特散场枪击事件的开枪者身份、动机及是否引发报复性教派冲突；黎巴嫩军队在后续更大规模示威中能否保持凝聚力与中立克制；法国总统马克龙周一探访驻黎维和部队期间是否会提出新的外交斡旋方案。",
+      "confidence": "高（逾 15 万人规模引自法新社/BBC，卡西姆讲话内容、焚烧总统总理肖像、三周逾 150 名军警受伤来自 BBC，枪击致 1 死多伤及总理萨拉姆电视讲话来自 BBC 与半岛电视台）。",
+      "sources": [
+        {
+          "label": "BBC：数万名真主党支持者在贝鲁特市中心举行大规模抗议",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "半岛电视台：贝鲁特真主党集会后突发枪击致一人死亡",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
+        },
+        {
+          "label": "半岛电视台：真主党抗议发生枪击命案后，黎巴嫩总理发表讲话回应",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报：俄乌冲突 / 关键基础设施与战局",
+      "title": "乌军再度大规模袭击克里米亚大桥称铁路与交通「完全中断」，俄称拦截逾 200 架无人机与导弹并公布打击扎波罗热大桥画面",
+      "facts": [
+        "乌军宣称「多阶段」打击彻底切断刻赤大桥交通：BBC 与德国之声（援引法新社、路透社）报道，乌克兰总参谋部周日宣布，乌军夜间对连接俄罗斯本土与俄占克里米亚的 19 公里克里米亚大桥（刻赤大桥）拱桥与铁路段实施「多阶段」袭击，在铁路段录得 20 余次命中，其中「数枚」FP-5「火烈鸟」（Flamingo）导弹直接击中拱柱与桥体连接处这一最脆弱部位，宣称通往克里米亚的「所有交通联系与铁路运输已完全中断」。",
+        "此前公路桥段已受损，乌防长强硬表态：此前数周乌军袭击已切断该桥部分公路桥段。乌克兰国防部长叶夫根尼·赫马拉（Yevhenii Khmara）周日宣称，刻赤大桥「唯一真正的归宿是黑海海底，我们正稳步朝这一目标迈进」。",
+        "俄方证实遇袭并暂停通行排查结构损伤：俄罗斯任命的克里米亚行政长官谢尔盖·阿克肖诺夫（Sergei Aksyonov）在通信软件 Max 上证实大桥再次遇袭，称乌军动用了超过 200 架无人机和导弹；目前桥面交通已暂停，待官员与专家检查结构受损情况。",
+        "俄国防部公布打击乌南大桥画面作为回应：同日晚些时候，俄罗斯国防部发布影像，宣称俄军成功打击了乌克兰南部扎波罗热市横跨第聂伯河的一座主要桥梁；乌克兰方面尚未就该次俄军打击置评。"
+      ],
+      "readingA": "从军事后勤与谈判筹码视角看，在年底停火传闻与欧美外交博弈升温之际，乌军密集动用国产 FP-5 远程导弹与大规模无人机饱和攻击刻赤大桥，旨在实质性绞断俄军南部战线经克里米亚获取武器、能源与补给的动脉，证明基辅仍具备深度打击高价值战略目标的能力，从而避免在任何潜在停火谈判中被迫接受不利现状。",
+      "readingB": "从局势升级与防御韧性视角看，俄方已多次在克里米亚大桥遇袭后迅速修复并依托陆路走廊维系补给，且此次乌方单方面宣称「完全切断」尚缺乏独立卫星影像与第三方结构评估佐证；在年底停火倡议浮现的节点猛烈轰击俄方高度象征化的基础设施，反而招致俄军对第聂伯河大桥等乌方关键交通枢纽的对等报复，加剧全面升级风险。",
+      "disagree": "核心分歧在于：乌军再度饱和打击刻赤大桥，究竟能实质性孤立克里米亚、为基辅赢得战场与谈判主动权，还是在停火窗口临近之际触发俄方针对乌境内交通动脉的更猛烈报复？",
+      "synthesis": "连续两日对克里米亚大桥实施高强度打击，加上乌方公开强调 FP-5 导弹命中拱柱连接处，显示基辅正把「使克里米亚失去军事价值」作为岁末核心战役目标。不过，大桥结构究竟是短期停运检修还是面临长期瘫痪，以及俄军打击扎波罗热大桥是否开启新一轮「桥梁对桥梁」的交通基础设施消耗战，仍有待独立影像与未来数日通行情况验证。",
+      "unknown": "克里米亚大桥铁路段与拱柱连接处的实际结构损毁程度及俄方修复所需时间（尚无独立第三方核实）；俄军宣称打击扎波罗热第聂伯河大桥造成的具体损毁与人员伤亡；此次打击对教皇所提及的年底圣诞停火倡议及俄乌外交接触的实际冲击。",
+      "confidence": "高（乌总参谋部战报、FP-5 导弹细节、阿克肖诺夫称逾 200 架无人机和导弹及暂停通行检修、乌防长赫马拉表态及俄国防部发布扎波罗热大桥打击影像，均获 BBC 与德国之声交叉印证；具体毁伤程度为双方单方宣称）。",
+      "sources": [
+        {
+          "label": "BBC：乌克兰称对普京克里米亚大桥的新一轮打击已使铁路交通完全中断",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "德国之声：乌克兰称对克里米亚大桥的新袭击已彻底切断交通",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "续报：中东 / 以色列内政与加沙战局",
+      "title": "以色列反埃森科特政府抗议暴力升级致 43 名警察受伤，安全部长戈兰指控内塔尼亚胡「煽动内战」，路透披露以方资助加沙反哈马斯民兵",
+      "facts": [
+        "特拉维夫抗议暴力升级，伤警升至 43 人：《卫报》报道，以色列前总理内塔尼亚胡支持者周六晚在特拉维夫举行的反新政府右翼大规模抗议演变为严重暴力冲突，受伤警察人数升至 43 人、数十名骚乱者被捕。内塔尼亚胡此前号召支持者「在街头和所有地方」抗争以「推翻」依靠阿拉伯政党拉阿姆党（Ra'am）支持上台的埃森科特政府，并无根据地指责选举被巴勒斯坦选民「窃取」。",
+        "埃森科特誓言不屈服，安全部长点名批内塔尼亚胡煽动内战：新任总理加迪·埃森科特（Gadi Eisenkot）周日在内阁会议上谴责暴力并誓言「绝不向暴力屈服」，呼吁反对派「负责任地行事」，称「言辞自有分量，从昨天抗议中的受伤人数即可见一斑」。新任公共安全部长亚伊尔·戈兰（Yair Golan）则在 X 上直接点名指控内塔尼亚胡煽动针对警方的仇恨、制造暴力与混乱，称「不会让他仅仅因为无法接受败选和失权就把以色列拖入内战」。",
+        "路透调查披露以色列武装加沙反哈马斯巴勒斯坦民兵：同日，半岛电视台援引路透社基于对 70 名平民、分析人士与指挥官采访的深度调查报道，披露以色列涉嫌向加沙地带的反哈马斯巴勒斯坦民兵提供资金、情报、武器与无人机，以在当地对抗哈马斯。"
+      ],
+      "readingA": "从民主制度防卫与安全现实视角看，内塔尼亚胡在败选后拒绝承认依靠阿拉伯政党支持的合法执政联盟、动员街头对抗并致 43 名警察受伤，已触及以色列宪政秩序的红线，埃森科特与戈兰的强硬表态是维护法治与防止政治暴力常态化的必要止损；而在加沙问题上，扶持当地反哈马斯力量则被安全部门视为减少以军直接伤亡、填补战后治理真空的务实代理策略。",
+      "readingB": "从社会撕裂与战后治理风险视角看，埃森科特政府在高度极化的政治气候下将反对派街头抗议定性为「内战煽动」，恐进一步激化右翼基本盘与世俗/中左阵营的对立；与此同时，新政府在加沙仍延续强硬安全政策并秘密武装地方民兵，历史上中东多国「以民兵制民兵」的做法往往导致武装割据、武器失控与平民遭殃，反而令加沙长期稳定更加遥不可及。",
+      "disagree": "核心分歧在于：以色列新政府一面强硬压制前总理支持者的街头抗议、一面在加沙借助武装地方民兵对抗哈马斯，究竟是在内外高压下稳住法治与安全底线的务实之举，还是同时加剧国内宪政撕裂与加沙军阀化风险的双重隐患？",
+      "synthesis": "埃森科特新政府正同时面对「国内合法性保卫战」与「加沙长期安全泥潭」两线夹击。43 名警察受伤与公共安全部长公开抛出「内战」警告，说明以色列政坛的信任裂痕已从议会辩论外溢至街头暴力；而路透社关于以色列武装加沙反哈马斯民兵的披露，则表明即便特拉维夫完成政权更迭，以方在加沙采取的秘密安全手段依然高度延续且充满不可控外溢风险。",
+      "unknown": "以色列警方与检方是否会就「煽动针对警察的暴力」对内塔尼亚胡或其核心盟友启动正式调查；未来数周右翼抗议是否会在全国范围内进一步扩大；路透社披露的加沙反哈马斯民兵具体规模、派系归属及埃森科特政府是否会调整该项秘密资助政策。",
+      "confidence": "高（43 名警察受伤、埃森科特内阁讲话、戈兰 X 帖文及内塔尼亚胡动员表述来自《卫报》；路透社 70 人采访调查披露以方资助加沙民兵资金、情报、武器与无人机来自半岛电视台转引路透社）。",
+      "sources": [
+        {
+          "label": "卫报：以色列右翼抗议致 43 名警察受伤，总理埃森科特谴责暴力并誓言不屈服",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+        },
+        {
+          "label": "半岛电视台（援引路透社）：调查披露以色列资助并武装加沙巴勒斯坦民兵以对抗哈马斯",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "n": 1,
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss"
+    },
+    {
+      "n": 2,
+      "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
+    },
+    {
+      "n": 3,
+      "title": "The year AI got better, and the backlash got worse",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+      "n": 4,
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss"
+    },
+    {
+      "n": 5,
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "outlet": "Hacker News",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages"
+    },
+    {
+      "n": 6,
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+    },
+    {
+      "n": 7,
+      "title": "Unexpected goal drift during use of an internal model",
+      "outlet": "Hacker News",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
+      "n": 8,
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss"
+    },
+    {
+      "n": 9,
+      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks"
+    },
+    {
+      "n": 10,
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss"
+    },
+    {
+      "n": 11,
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 12,
+      "title": "Investigation reveals French students sent to help Israeli army",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army"
+    },
+    {
+      "n": 13,
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss"
+    },
+    {
+      "n": 14,
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets"
+    },
+    {
+      "n": 15,
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
+    },
+    {
+      "n": 16,
+      "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday"
+    },
+    {
+      "n": 17,
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c"
+    },
+    {
+      "n": 18,
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "outlet": "Hacker News",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+      "n": 19,
+      "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe"
+    },
+    {
+      "n": 20,
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed"
+    },
+    {
+      "n": 21,
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
+    },
+    {
+      "n": 22,
+      "title": "3FS: High Performance Distributed Filesystem",
+      "outlet": "Hacker News",
+      "url": "https://github.com/deepseek-ai/3fs"
+    },
+    {
+      "n": 23,
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
+    },
+    {
+      "n": 24,
+      "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+    },
+    {
+      "n": 25,
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss"
+    },
+    {
+      "n": 26,
+      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
+    },
+    {
+      "n": 27,
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "n": 28,
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 29,
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+    },
+    {
+      "n": 30,
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss"
+    },
+    {
+      "n": 31,
+      "title": "Trump claims US report on election fraud and foreign interference submitted",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference"
+    },
+    {
+      "n": 32,
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
+    },
+    {
+      "n": 33,
+      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss"
+    },
+    {
+      "n": 34,
+      "title": "France holds teens on terror charges over suspected plot against hard-left",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left"
+    },
+    {
+      "n": 35,
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 36,
+      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+    },
+    {
+      "n": 37,
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats"
+    },
+    {
+      "n": 38,
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+    },
+    {
+      "n": 39,
+      "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends"
+    },
+    {
+      "n": 40,
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
+    },
+    {
+      "n": 41,
+      "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
+    },
+    {
+      "n": 42,
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 43,
+      "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach"
+    },
+    {
+      "n": 44,
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "outlet": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+    },
+    {
+      "n": 45,
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "outlet": "Hacker News",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+    },
+    {
+      "n": 46,
+      "title": "Police probe human trafficking after more than 120 migrants found on uninhabited Thai island",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island"
+    },
+    {
+      "n": 47,
+      "title": "Bangladesh deploys thousands of security personnel after protest deaths",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+    },
+    {
+      "n": 48,
+      "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt"
+    },
+    {
+      "n": 49,
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+    },
+    {
+      "n": 50,
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+    },
+    {
+      "n": 51,
+      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html"
+    }
+  ]
+}
