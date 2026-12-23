@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-23",
+  "title": "早间简报",
+  "windowNote": "自上一期（北京时间 12/22 约 08:07，即 UTC 12/22 00:07）至本期（12/23 约 08:05，UTC 12/23 00:05），约 24 小时，覆盖欧美周二（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。索引条目取自 BBC（头条、世界、科技、商业）、卫报（世界、美国、科技）、半岛电视台、纽约时报（世界、科技）、NPR（新闻、科技）、华尔街日报（世界）、德国之声、France24、TechCrunch、Ars Technica、The Verge 及 Hacker News 共 19 个全部成功抓取的 RSS 频道。窗口内去重后共 290 条标题（近 6 小时 126 条），略去本期 7 条头条及其同事件重复报道、与 12/22 简报重合条目、以及体育、娱乐、节日消费指南与个案犯罪后，余 58 条构成完整标题索引。正文事实均直接抓取自原媒体页面。",
+  "thinDay": false,
+  "vsYesterday": "续报：半导体出口管制线——继昨日美众议院 331-0 全票通过 AI 芯片出口管制法案、中方誓言反制后，欧盟周二正式表达强烈反对，批评法案域外管辖条款迫使盟友选边，欧委会贸易委员谢夫乔维奇拟明年 1 月赴美交涉；英伟达亦宣布在丑闻后首次设立合规官职位。中东与美伊线——以色列新总理埃森科特就任 12 天后首次外访，周二在海湖庄园会晤特朗普，美方称「暂无立即对伊朗行动计划」，前总理内塔尼亚胡则登上福克斯新闻呼吁动武；与此同时，伊朗就周一伊拉克公路遭美军空袭致 3 名伊朗人及 1 名伊拉克武装人员身亡誓言「痛苦报复」，并于周二以地对地导弹袭击科威特阿里·萨利姆美军基地，美国务院另批准向沙特出售 120 亿美元弹道导弹预警与卫星通信系统。俄乌战事线——在周三晚启动的首轮 48 小时圣诞停火前夕双方互袭升级，乌方宣称首次 100% 有效实战使用国产 FP-7 弹道导弹，俄军则连续三小时轰炸扎波罗热致至少 6 死 9 伤并袭击基辅基础设施，克里米亚通往大陆的桥梁亦遭无人机命中。新话题：SpaceX 星舰第 16 飞在成功回收超重型助推器后，于周二首次用发射塔机械臂成功回收重返大气层的星舰上面级，完成人类航天史上首次同任务「双回收」；美国 FTC 首次联合多州（犹他、宾夕法尼亚）起诉 Roblox 及其 CEO 欺骗家长并忽视儿童安全；英国税务海关总署（HMRC）因 2023 年未修补 6 年前已知漏洞致 850 万纳税人联络信息遭窃且未通知当事人而遭 ICO 正式谴责，官方否认「掩盖」；特朗普证实政府同意以 2500 万美元低价将白宫旁估值 1.118 亿美元的美国红十字会百年总部售予特朗普总统图书馆基金会，红十字会称从未获协商并质疑合法性。另列入索引：谷歌删文承认 AI 搜索令网站访客「大幅减少」、美国宣布对华汽车实施 15 年禁令、塞尔维亚军工厂爆炸致死升至 20 人、8 年历史 Linux 内核提权漏洞与 Forgejo 源码库遭入侵、NASA 因热控故障安排国际空间站紧急太空行走、美通过法案禁止预测市场押注战争与死亡、黄金迈向 2013 年来最差年度表现等。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新话题：航天科技 / 商业航天",
+      "title": "SpaceX 星舰第 16 飞首次实现助推器与飞船「双回收」，达成完全可复用重型火箭里程碑",
+      "facts": [
+        "人类航天史上首次同任务「双回收」：BBC、《卫报》与 Ars Technica 报道，美国东部时间周二下午（UTC 19:45），SpaceX 在得州星舰基地（Starbase）用发射塔「筷子」机械臂成功捕获重返大气层的星舰（Starship）上面级飞船。加上周一发射后数分钟内已成功回收的超重型助推器（Super Heavy），第 16 次飞行（Flight 16）成为史上首次在同一发射任务中同时完整回收轨道级火箭两级箭体的里程碑。",
+        "22.5 小时轨道任务并部署 24 颗星链卫星：Ars Technica 披露，这枚高约 17 层楼的不锈钢星舰飞船在轨飞行约 22.5 小时、绕地球 14 圈，期间成功部署了 24 颗星链（Starlink）互联网卫星，随后经墨西哥北部上空高超音速再入大气层、飞越得州南部并完成空中翻转与垂直悬停着陆。",
+        "突破此前单级独立回收局限：BBC 与 Ars Technica 指出，SpaceX 此前曾分别在独立测试中捕获过超重型助推器与星舰上面级（上一次捕获飞船为今年 11 月 14 日），但从未在单次发射中先后完成两级全部塔架回收。"
+      ],
+      "readingA": "从航天工程与太空经济视角看，同任务「双回收」意味着完全可复用超重型轨道运载系统的核心技术闭环已基本打通；一旦复用周转率提升，单位入轨成本将迎来数量级下降，不仅会大幅加速星链扩容与深空探测，也将进一步拉大 SpaceX 相对于传统航天巨头及各国国家队的代差。",
+      "readingB": "从商业化落地与产业格局视角看，单次「完美捕获」仍不等同于高频、低维护成本的航班化运营——热防护瓦检修、发动机复用寿命与监管审批仍是硬骨头；同时，单一私营企业在超重型运载与近地轨道部署上形成近乎垄断的绝对优势，也会加剧各国在太空基础设施自主权与轨道资源分配上的战略焦虑。",
+      "disagree": "核心分歧在于：这次「双回收」究竟标志着廉价航班化航天时代的实质性开启，还是仍需数年检修与周转率验证才能兑现商业承诺的工程展示？",
+      "synthesis": "无论周转成本还需多久压低，Flight 16 在同一任务中完成入轨布星与两级塔架回收，已从工程上证明「完全可复用轨道火箭」不再停留在概念层面。接下来真正决定行业洗牌速度的，是这枚已回收的飞船与助推器需要多长时间、多少成本才能再次点火升空。",
+      "unknown": "本次回收的星舰飞船隔热瓦与机体结构受损及检修耗时情况；SpaceX 计划何时对同一对助推器与飞船进行二次复飞；FAA 对高频次星舰发射与回收许可的审批节奏。",
+      "confidence": "高（Flight 16 发射与回收时间、14 圈轨道、24 颗星链部署及首次同任务双回收事实均由 BBC、《卫报》与 Ars Technica 12 月 22 日报道交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：SpaceX 首次完成星舰火箭历史性「双回收」",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：SpaceX 星舰再入地球后首次完整回收，实现全复用突破",
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+        },
+        {
+          "label": "Ars Technica：SpaceX 在南得州摘得火箭工程「圣杯」",
+          "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+        },
+        {
+          "label": "德国之声：SpaceX 达成完全可复用火箭历史性里程碑",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：中东外交 / 美以关系与伊朗危机",
+      "title": "以色列新总理埃森科特海湖庄园首会特朗普，美方称「暂无立即对伊朗行动计划」，伊朗导弹袭科威特美军基地并誓言报复",
+      "facts": [
+        "埃森科特就任 12 天首次外访，美方淡化立即对伊动武：BBC 与《卫报》报道，就任仅 12 天的以色列新总理加迪·埃森科特（Gadi Eisenkot）周二在佛州海湖庄园首次会晤美国总统特朗普。闭门会谈后，特朗普在埃森科特身旁对记者表示，美方在伊朗问题上「没有立即行动计划（no immediate plan）」。BBC 指出，与前总理内塔尼亚胡相比，埃森科特与特朗普目前似乎都较不急于迅速重启对伊打击，但埃森科特仍强调「绝不允许伊朗拥有核武器」。",
+        "加沙停火方案存分歧，内塔尼亚胡借美媒施压：BBC 称两人还讨论了特朗普的加沙 20 点和平计划，但埃森科特此前坚持在哈马斯解除武装前不会启动加沙重建，并排除了可预见未来撤军的可能，这与特朗普计划的核心条款存在张力。半岛电视台报道，就在埃森科特抵美同日，前总理内塔尼亚胡登上特朗普偏爱的福克斯新闻早间节目，公开呼吁对伊朗采取军事行动。",
+        "伊朗誓言「痛苦报复」并导弹袭击科威特美军基地：《卫报》报道，针对美军周一在伊拉克巴士拉—巴格达公路发动空袭、炸死 3 名伊朗人与 1 名伊拉克武装分子（伊拉克总理斥其为「公然违反国际法」），伊朗周二誓言展开「痛苦报复」。同日，伊朗向驻科威特美军阿里·萨利姆（Ali Al Salem）空军基地发射地对地导弹，称此举系回应美方在霍尔木兹海峡附近贾斯克（Jask）地区的另一起侵犯领空行为，且海峡油轮攻防战几乎每日上演。",
+        "美批准对沙特 120 亿美元反导预警军售：半岛电视台报道，美国国务院周一批准向沙特出售价值 120 亿美元的弹道导弹预警与卫星通信系统。自今年 7 月冲突重燃以来，伊朗支持的也门胡塞武装持续以导弹和无人机袭击沙特能源与民用目标，华盛顿借军售强化沙特防务，但尚未直接介入沙特对胡塞的战事。"
+      ],
+      "readingA": "从危机管控与外交校准视角看，特朗普释放「暂无立即对伊计划」信号、与更务实的埃森科特建立直接沟通，同时通过对沙特军售强化区域威慑而非直接下场，显示美以新班子试图在持续的美伊低烈度摩擦中避免滑向全面升级，为地区停火与政治交易留出窗口。",
+      "readingB": "从现实威慑与失控风险视角看，海湖庄园的克制表态与一线战场高度脱节——美军刚在伊拉克定点清除伊朗人员，伊朗随即导弹打击科威特美军基地并在霍尔木兹海峡持续袭船，加之以色列国内内塔尼亚胡阵营借美媒强力施压、加沙撤军与重建陷入僵局，任何一次高伤亡误判都可能瞬间推翻外交克制。",
+      "disagree": "核心分歧在于：特朗普与埃森科特的首次会晤究竟是在为美伊冲突和加沙局势建立可控的「降级护栏」，还是在持续升级的实地交火与以色列内政撕裂面前的短暂战术缓冲？",
+      "synthesis": "美以首脑会晤呈现出明显的「高层求稳、前线升温、内政掣肘」三重张力：埃森科特刚上任就面临前任跨洋向特朗普喊话与国内右翼抗议的双重夹击，而美伊之间在伊拉克、科威特与霍尔木兹海峡的以牙还牙已形成危险循环。短期内能否避免全面开火，取决于科威特美军基地遇袭是否造成美方重大伤亡以及伊朗后续报复的烈度。",
+      "unknown": "伊朗周二导弹袭击科威特阿里·萨利姆美军基地是否造成人员伤亡或设施损毁；特朗普与埃森科特闭门会谈是否在加沙 20 点计划上达成具体妥协；美对沙特 120 亿美元军售案在国会的审议前景。",
+      "confidence": "高（海湖庄园会晤表态、加沙计划分歧、内塔尼亚胡受访、伊朗袭科威特美军基地及对沙特 120 亿美元军售均由 BBC、《卫报》与半岛电视台 12 月 22 日报道交叉印证）。",
+      "sources": [
+        {
+          "label": "卫报：特朗普会晤以色列新总理埃森科特后称「暂无立即对伊计划」",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+        },
+        {
+          "label": "BBC：以色列新总理埃森科特首次会晤特朗普，伊朗居议程首位",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：伊朗誓言就伊拉克遭美空袭「痛苦报复」，并导弹打击科威特美军基地",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+        },
+        {
+          "label": "半岛电视台：美国批准向沙特出售 120 亿美元弹道导弹预警系统",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
+        },
+        {
+          "label": "半岛电视台：埃森科特抵佛州会晤特朗普之际，内塔尼亚胡上福克斯呼吁打击伊朗",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：科技与AI / 半导体出口管制与多边博弈",
+      "title": "美 AI 芯片出口管制法案引发欧盟与中方双重反弹，欧委会拟赴美交涉域外管辖条款",
+      "facts": [
+        "欧盟正式反对法案域外管辖条款：德国之声与 BBC 报道，继美国国会两院压倒性通过收紧 AI 芯片出口管制的立法（含要求盟友与美方出口管制对齐的 MATCH Act 相关条款）后，欧盟周二公开表达强烈不满。欧委会发言人奥洛夫·吉尔（Olof Gill）表示，欧盟对包含域外管辖效应的条款「深表遗憾」，已准备好采取「必要措施」维护自身利益。",
+        "欧委会贸易委员拟明年 1 月赴华盛顿交涉：德国之声披露，欧盟官员正准备与美国国会及行政部门紧急接洽，力图阻止强制第三国与美方管制对齐的条款落地；欧盟贸易委员马罗什·谢夫乔维奇（Maroš Šefčovič）预计将于明年 1 月赴华盛顿就此展开谈判，欧美贸易关系面临新裂痕。",
+        "中美贸易休战承压，特朗普面临两难：BBC 与 Ars Technica 指出，中方周一斥责美方新规「性质恶劣」并誓言坚决反制。Ars Technica 援引彭博社梳理称，特朗普与中国国家主席习近平今年已四度会晤以维持脆弱的贸易休战（美方承诺暂不新增对华技术限制，换取中方保持关键矿产对美供应）；如今国会以足以推翻否决的压倒性票数通过法案，使特朗普维系对华贸易休战的难度骤增。",
+        "英伟达丑闻余波延续：多家媒体再次指出，本轮强硬立法的直接导火索是英伟达 CEO 黄仁勋卷入的丑闻及芯片非法转运披露；另据 NPR 科技频道同日报道，英伟达已决定在丑闻后设立公司史上首个合规官职位。"
+      ],
+      "readingA": "从美国国会跨党派安全共识视角看，单靠美国单边管制难以封堵通过第三国转运的高端算力走私通道，因此必须借由具域外效力的立法倒逼盟友与美方对齐标准；尽管短期内会引发欧盟抗议与中美摩擦，但在战略技术防扩散上这是填补漏洞的唯一有效手段。",
+      "readingB": "从跨大西洋同盟与全球产业链视角看，美国以国内丑闻为契机强推域外管辖，既无视欧洲等盟友的产业主权（上月欧美刚因产能过剩关税关系紧张），又可能迫使中方以收紧稀土等关键矿产出口作为对等报复，最终令美国芯片商、欧洲设备与下游企业以及中美贸易休战协议同时受损。",
+      "disagree": "核心分歧在于：以域外立法强行绑定盟友收紧 AI 芯片出口，究竟是筑牢西方技术护城河的必要升级，还是同时激怒对手与盟友、动摇多边经贸秩序的单边豪赌？",
+      "synthesis": "短短 24 小时内，美 AI 芯片出口管制法案的冲击波已从「中美双边对抗」迅速外溢为「美、中、欧三方博弈」。由于两院投票已达抗否决多数，特朗普几乎无法直接挡下法案，接下来的真正博弈焦点将转向行政执行豁免空间——包括白宫能否在 1 月与欧盟的谈判中软化盟友条款，以及中方反制是否会直击关键矿产供应链。",
+      "unknown": "特朗普将在何时签署或回应法案；欧盟 1 月赴美交涉能否争取到域外条款豁免；日本等其他半导体盟友会否跟进正式外交抗议；中方具体反制清单及对中美关键矿产协议的影响。",
+      "confidence": "高（欧委会发言人吉尔表态、谢夫乔维奇 1 月访美计划、中方反制警告及中美贸易休战背景均由德国之声、BBC、《卫报》与 Ars Technica 12 月 22 日报道交叉印证）。",
+      "sources": [
+        {
+          "label": "德国之声：欧盟反击美国新 AI 芯片出口管制法案",
+          "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "label": "BBC：中国与欧盟批评美国限制 AI 芯片出口新立法",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：为何中欧对美芯片出口管制法不满？特朗普会否否决？",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+        },
+        {
+          "label": "Ars Technica：国会令特朗普维系对华贸易休战难上加难",
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：俄乌战争 / 首次圣诞停火前夕",
+      "title": "俄乌首次 48 小时圣诞停火前夕互袭升级：乌宣称首次实战使用国产弹道导弹 FP-7，俄轰炸扎波罗热致至少 6 死",
+      "facts": [
+        "乌宣称国产弹道导弹首次 100% 有效实战：德国之声报道，乌克兰总统泽连斯基周二在 X 平台宣布，乌军首次使用国产 FP-7 弹道导弹成功打击一处俄军目标并称「100% 有效」，附带了疑似导弹击中目标的画面。制造商 Fire Point 称 FP-7 射程 250 公里，且该公司正研发射程可覆盖莫斯科的更大型 FP-9 导弹。德国之声注明，乌方说法目前尚未获得独立核实，俄方亦未立即回应。",
+        "俄军猛烈轰炸扎波罗热与基辅：BBC 与《卫报》报道，周二俄军对乌克兰东南部前线重镇扎波罗热发动持续近三小时的空袭，造成至少 6 人死亡、9 人受伤（含一名儿童）；基辅市长克利奇科亦证实，俄军周二晚间向基辅发射弹道导弹并击中一处基础设施目标。",
+        "首次 48 小时圣诞停火前夕双方猛攻桥梁：BBC 报道，俄乌双方即将于周三晚间启动三轮 48 小时节日停火中的第一轮。在停火生效前夕，双方密集打击对方交通桥梁：莫斯科任命的当地官员萨尔多称，10 架无人机袭击了连接俄控乌大陆地区与克里米亚的一座桥梁，导致交通中断；此前克里米亚大桥（刻赤大桥）已因乌军反复导弹袭击而部分中断。泽连斯基则指责俄军加强轰炸扎波罗热旨在炸毁桥梁将该市一分为二。"
+      ],
+      "readingA": "从战场筹码与停火博弈视角看，双方赶在首轮 48 小时圣诞停火前猛攻桥梁并亮出新型国产弹道导弹，符合停火前「抢占有利态势、削弱对方后勤补给并最大化威慑」的典型逻辑；若乌军真具备自主量产弹道导弹能力，将显著降低其对美欧远程武器放行限制的依赖。",
+      "readingB": "从局势脆弱性与外交前景视角看，在即将进入罕见圣诞停火的最后 24 小时仍爆发致平民死伤的三小时轰炸与首都导弹袭击，说明俄乌之间缺乏最起码的互信；即便 48 小时停火名义上生效，前线桥梁断交、高频无人机袭扰与核实机制缺失都可能让短暂休战迅速破局，难以自然延伸为长期停火。",
+      "disagree": "核心分歧在于：停火前夕的高强度互袭究竟是双方为随后 48 小时停火及谈判「攒筹码」的收尾冲刺，还是预示圣诞停火本身极难真正落地并转化为持久和平的危险信号？",
+      "synthesis": "圣诞停火尚未正式敲钟，战场的烈度反而先推至高点。乌克兰高调展示国产 FP-7 弹道导弹与持续切断克里米亚陆桥，旨在向华盛顿和莫斯科证明自身具备自主纵深打击能力；而俄军重创扎波罗热与基辅，则意在维持对乌民用与后勤体系的持续高压。周三晚间首轮 48 小时停火的实际执行度，将成为检验后续两轮停火及 2027 年谈判空间的直接试金石。",
+      "unknown": "乌军 FP-7 国产弹道导弹打击目标的具体位置、战果及独立核实情况；周三晚间首轮 48 小时圣诞停火能否实际生效并维持；基辅遭导弹击中的基础设施受损程度。",
+      "confidence": "高（扎波罗热至少 6 死 9 伤、基辅遇袭、克里米亚陆桥遭 10 架无人机袭击、圣诞 48 小时停火时间及泽连斯基宣布 FP-7 首战均由德国之声、BBC 与《卫报》12 月 22 日报道交叉印证；FP-7 实战效果为乌方单方声明，尚未独立核实）。",
+      "sources": [
+        {
+          "label": "德国之声：乌克兰宣称首次成功使用国产弹道导弹 FP-7",
+          "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "label": "卫报：俄军袭击扎波罗热致至少 6 死，基辅同遭导弹打击",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "label": "BBC：首次圣诞停火前夕，俄乌升级对桥梁目标的打击",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：科技与平台监管 / 儿童安全",
+      "title": "美国 FTC 首次联合多州起诉 Roblox 及其 CEO，指控其在儿童安全上作出「空洞承诺」",
+      "facts": [
+        "联邦监管机构首次下场起诉 Roblox：BBC 与《卫报》报道，美国联邦贸易委员会（FTC）联合犹他州与宾夕法尼亚州，于周一在犹他州联邦法院正式起诉知名在线游戏平台 Roblox 及其 CEO 大卫·巴斯祖基（David Baszucki）。这是美国联邦政府首次加入各州针对该平台的诉讼阵列，目前起诉 Roblox 的州已达 13 个。",
+        "指控「刻意将营收置于儿童安全之上」：BBC 梳理部分删节的起诉书内容指出，FTC 指控 Roblox 作出「刻意」的产品设计选择，将营收和用户互动置于儿童安全之上，并在儿童保护能力上向家长作出「空洞承诺（empty promises）」，导致儿童与青少年暴露于色情露骨内容及成年掠夺者的侵害之下，造成「毁灭性后果」。",
+        "Roblox 强硬否认并援引年龄核验与认证记录：BBC 报道，Roblox 发言人回应称不同意 FTC「存在缺陷的指控」，强调平台已获得 FTC 批准的儿童在线隐私保护项目认证，并称自己是业内首批在聊天前强制要求真实年龄核验的平台之一，采用的技术也曾获 FTC 赞扬，未来将继续加强对未成年用户的保护。"
+      ],
+      "readingA": "从消费者保护与未成年人安全视角看，FTC 直接将 CEO 列为共同被告并联合多州起诉，标志着监管层不再容忍大型 UGC 游戏平台以「合规认证」和免责条款掩盖长期存在的系统性儿童侵害风险，有望倒逼整个互动娱乐与社交行业重塑默认安全架构。",
+      "readingB": "从平台治理边界与合规确定性视角看，Roblox 拥有庞大的用户生成内容生态，且已部署真实年龄核验与 FTC 认可的隐私认证；若联邦监管在缺乏统一立法标准的情况下通过个案诉讼直接追责高管并否定既有认证体系，可能给整个数字平台行业带来高昂的合规不确定性。",
+      "disagree": "核心分歧在于：Roblox 的儿童安全危机究竟源于管理层为追求增长而刻意放纵的结构性设计缺陷，还是超大规模 UGC 平台在现有技术与合规框架下难以根除的行业共性难题？",
+      "synthesis": "随着 FTC 与第 13 个州联手将 Roblox 及其掌门人告上联邦法庭，科技平台儿童安全监管已从舆论施压和地方诉讼升级为联邦级执法重锤。此案不仅关乎 Roblox 的商业模式与高管个人责任，也将为整个 UGC 平台、社交应用乃至 AI 陪伴产品划定「事前安全设计」的法律红线。",
+      "unknown": "起诉书中被删节的具体证据细节与索赔金额；犹他州联邦法院对将 CEO 巴斯祖基列为个人被告的受理态度；诉讼会否促使 Roblox 进一步收紧未成年人社交与变现功能。",
+      "confidence": "高（FTC 联合犹他与宾夕法尼亚州在犹他联邦法院起诉 Roblox 及 CEO、13 个州累计起诉及 Roblox 回应均由 BBC 与《卫报》12 月 22 日报道交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：美国 FTC 起诉 Roblox 及其 CEO 在儿童安全问题上作出「空洞承诺」",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：美联邦政府首次联合各州起诉 Roblox",
+          "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit"
+        },
+        {
+          "label": "TechCrunch：FTC 起诉 Roblox 涉嫌在儿童安全上欺骗家长",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+        },
+        {
+          "label": "The Verge：FTC 指控 Roblox 误导家长并忽视儿童保护",
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：网安与公共治理 / 英国税务数据泄露",
+      "title": "英国税务海关总署（HMRC）被曝未通知 850 万纳税人 2023 年数据遭窃，遭监管谴责但否认「掩盖」",
+      "facts": [
+        "850 万纳税人信息遭窃三年后才公开：BBC 与《卫报》报道，英国信息专员办公室（ICO）上周五对英国税务海关总署（HMRC）发出正式谴责，并在报告发布后才使一起发生在 2023 年的大规模数据泄露公之于众——黑客当时非法访问了略超 850 万人的客户联络记录，包括姓名、住址及联系时间；另有 1 名受害者被窃取了邮编、性别、出生日期、国民保险号与电话等更敏感信息。",
+        "漏洞补丁早在袭击前近六年就已发布：《卫报》援引 ICO 调查结果指出，黑客利用的是 HMRC 服务器上一处「高风险」未修补漏洞，而该漏洞的官方安全补丁早在 2017 年 10 月（即遭袭前近六年）便已发布。ICO 谴责 HMRC 未能确保个人数据获得「适当安全保障」。",
+        "未通知当事人引发「掩盖」指控，HMRC 否认：BBC 称，由于 ICO 当时判定绝大多数被窃信息属于已在公共领域可得的「低敏感、低风险」数据，因此并未强制要求 HMRC 通知这 850 万纳税人。英国改革党（Reform UK）议员罗伯特·詹里克周一致信财政大臣约翰·希利，怒斥此事系「掩盖（cover up）」；HMRC 则坚决否认，称一经察觉便立即向 ICO 进行了报告。"
+      ],
+      "readingA": "从公民知情权与公共机构问责视角看，掌管全国纳税人核心数据的国家机关竟放任一个已有近六年现成补丁的「高风险」漏洞被黑客攻破，事后又以「低风险」为由长达三年未向 850 万受影响民众披露，严重侵蚀公众对政府数字化基础设施与数据监管透明度的信任。",
+      "readingB": "从合规程序与风险分级视角看，HMRC 在发现入侵后按规第一时间向独立监管机构 ICO 通报，且不向公众发通知系遵循 ICO 依据数据敏感度作出的专业风险评估，而非机构私下瞒报；将符合法定程序的分级处置定性为政治「掩盖」，可能迫使公共部门在低风险事件中陷入过度通报与行政内耗。",
+      "disagree": "核心分歧在于：针对涉及 850 万人的政府数据泄露，按监管「低风险」标准免于通知当事人究竟是合乎比例原则的合规操作，还是纵容公共机构逃避公众监督的制度漏洞？",
+      "synthesis": "即便 HMRC 在事后上报程序上「合乎规矩」，一个 2017 年就已有补丁的服务器漏洞拖到 2023 年才被打穿、直到 2026 年底才因监管谴责曝光，仍暴露出英国公共部门老旧 IT 运维与透明机制的双重短板。此案也将进一步放大英国政界关于强制修订数据泄露通知门槛的呼声。",
+      "unknown": "发动 2023 年入侵的黑客组织身份及被窃 850 万人联络数据是否已流入暗网或被用于精准钓鱼诈骗；英国财政部及议会会否就 HMRC 安全运维展开进一步听证或问责。",
+      "confidence": "高（850 万受影响人数、2017 年 10 月漏洞补丁时间、ICO 谴责与免通知评估、詹里克指控及 HMRC 否认均由 BBC 与《卫报》12 月 22 日报道交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：HMRC 否认「掩盖」导致 850 万人数据遭窃的黑客攻击",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：英国税务局未告知 850 万纳税人其数据遭黑客窃取，遭 ICO 谴责",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：美国政治 / 公共资产与利益冲突",
+      "title": "特朗普证实 2500 万美元向其图书馆基金会出售美国红十字会百年总部，红十字会称从未获协商并质疑合法性",
+      "facts": [
+        "不到估值四分之一的价格售予总统图书馆基金会：《卫报》、BBC 与半岛电视台报道，美国总统特朗普周二证实，其政府已同意将位于华盛顿特区白宫附近的美国红十字会百年全国总部建筑群（「红十字广场」，含三栋历史建筑）出售给由特朗普家族监管的「唐纳德·J·特朗普总统图书馆基金会」。该交易最早由《华盛顿邮报》披露，成交价仅 2500 万美元，不到该地块 1.118 亿美元评估价值的四分之一。",
+        "特朗普称旨在「扩建白宫」：《卫报》与 BBC 称，特朗普周二发表声明辩称，这笔交易的「主要目的」是扩建白宫（此前他已拆除白宫东翼并开工兴建大型宴会厅）。",
+        "美国红十字会称毫不知情，民主党与监督机构痛批：半岛电视台报道，美国红十字会总裁兼 CEO 克利夫·霍尔茨（Cliff Holtz）周二表示，该人道主义组织在交易签署前「从未获得协商」，并公开质疑这笔交易的合法性，要求与政府会面。民主党高层及政府道德监督机构严厉谴责这笔无竞标、大幅折价将联邦关联历史资产转入总统家族基金会的交易构成赤裸裸的「腐败」与严重利益冲突。"
+      ],
+      "readingA": "从宪政监督与公共伦理视角看，现任总统领导的行政当局在未公开竞标、未与长期入驻的人道主义机构协商的情况下，将紧邻白宫、估值超 1.1 亿美元的历史公共建筑群以不足四分之一的跳楼价转卖给自家掌控的私人基金会，涉嫌公权私用与贱卖国有资产，触碰美国政治利益冲突的底线。",
+      "readingB": "从特朗普支持者与行政主导视角看，白宫周边空间长期紧张，将总统图书馆及白宫扩建项目整合在核心政务区既有历史先例与象征意义，也能以较低前期成本盘活联邦地产；支持者认为反对派的「腐败」指控带有强烈党派色彩，具体产权与法律权限仍应交由法院和国会程序裁断。",
+      "disagree": "核心分歧在于：以 2500 万美元将红十字会百年总部划转至特朗普图书馆基金会，究竟是服务于白宫扩建与总统遗产建设的行政裁量，还是突破法定程序与利益回避红线的公产私授？",
+      "synthesis": "这笔低价无竞标交易不仅在价格与程序上引发轩然大波，更因直接绕开美国红十字会这一百年人道主义机构而迅速激起跨界反弹。由于涉及联邦不动产处置权限、国会授权及历史建筑保护等多重法律门槛，该交易大概率将很快面临司法禁令挑战与国会听证审查。",
+      "unknown": "美国红十字会对该历史建筑群的具体法定使用权与契约条款；交易是否需要国会批准或将面临联邦法院诉讼叫停；该建筑群未来在「扩建白宫」与「总统图书馆」之间的具体权属与用途划分。",
+      "confidence": "高（2500 万美元成交价、1.118 亿美元评估值、特朗普「扩建白宫」表态及红十字会 CEO 霍尔茨称未获协商并质疑合法性均由《卫报》、半岛电视台与 BBC 12 月 22 日报道交叉印证）。",
+      "sources": [
+        {
+          "label": "卫报：特朗普称低价出售美国红十字会总部将用于扩建白宫",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale"
+        },
+        {
+          "label": "半岛电视台：美国红十字会谴责以 2500 万美元将其百年总部售予特朗普家族基金会",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss"
+        },
+        {
+          "label": "BBC：解析特朗普 2500 万美元购入美国红十字会大楼交易",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "headlineIndex": [
+    {
+      "n": 1,
+      "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers"
+    },
+    {
+      "n": 2,
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "outlet": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+    },
+    {
+      "n": 3,
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "n": 4,
+      "title": "An update on OpenAI's approach to safety cases",
+      "outlet": "Hacker News",
+      "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+      "n": 5,
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "outlet": "Hacker News",
+      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730"
+    },
+    {
+      "n": 6,
+      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss"
+    },
+    {
+      "n": 7,
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss"
+    },
+    {
+      "n": 8,
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "outlet": "Hacker News",
+      "url": "https://mistral.ai/pricing/"
+    },
+    {
+      "n": 9,
+      "title": "Nigeria partially shuts Niger border over refugee influx",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx"
+    },
+    {
+      "n": 10,
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 11,
+      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss"
+    },
+    {
+      "n": 12,
+      "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management"
+    },
+    {
+      "n": 13,
+      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss"
+    },
+    {
+      "n": 14,
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+    },
+    {
+      "n": 15,
+      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss"
+    },
+    {
+      "n": 16,
+      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss"
+    },
+    {
+      "n": 17,
+      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "n": 18,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "outlet": "Hacker News",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+    },
+    {
+      "n": 19,
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "outlet": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+    },
+    {
+      "n": 20,
+      "title": "France faces drug 'crisis' amid record cocaine seizures",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures"
+    },
+    {
+      "n": 21,
+      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss"
+    },
+    {
+      "n": 22,
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "outlet": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
+    },
+    {
+      "n": 23,
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "n": 24,
+      "title": "UK grid operator says it may need more cash as balancing costs rise",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise"
+    },
+    {
+      "n": 25,
+      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
+    },
+    {
+      "n": 26,
+      "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss"
+    },
+    {
+      "n": 27,
+      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss"
+    },
+    {
+      "n": 28,
+      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss"
+    },
+    {
+      "n": 29,
+      "title": "France’s Macron proposes new multinational force in Lebanon",
+      "outlet": "半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss"
+    },
+    {
+      "n": 30,
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children"
+    },
+    {
+      "n": 31,
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told"
+    },
+    {
+      "n": 32,
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
+    },
+    {
+      "n": 33,
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+    },
+    {
+      "n": 34,
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 35,
+      "title": "Maradona's personal doctor sentenced to 10 years in prison",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "n": 36,
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "n": 37,
+      "title": "Knesset to probe claims of Iran strike",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike"
+    },
+    {
+      "n": 38,
+      "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html"
+    },
+    {
+      "n": 39,
+      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands"
+    },
+    {
+      "n": 40,
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+    },
+    {
+      "n": 41,
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "outlet": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "n": 42,
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "outlet": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+      "n": 43,
+      "title": "Chinese spies thought to have targeted US news site reporting on national security",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network"
+    },
+    {
+      "n": 44,
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+    },
+    {
+      "n": 45,
+      "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts"
+    },
+    {
+      "n": 46,
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 47,
+      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years"
+    },
+    {
+      "n": 48,
+      "title": "Record-breaking El Nino to peak in January and continue driving 'extreme weather'",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months"
+    },
+    {
+      "n": 49,
+      "title": "Germany: Two arrested over plot to attack weapons factory",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "n": 50,
+      "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
+      "outlet": "France24",
+      "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties"
+    },
+    {
+      "n": 51,
+      "title": "UK government borrows less than expected in November",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "n": 52,
+      "title": "Nvidia to hire first-ever compliance officer after scandal",
+      "outlet": "NPR",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal"
+    },
+    {
+      "n": 53,
+      "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe"
+    },
+    {
+      "n": 54,
+      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+      "outlet": "纽约时报",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
+    },
+    {
+      "n": 55,
+      "title": "Germany news: Merz rejects joint working group on AfD ban",
+      "outlet": "德国之声",
+      "url": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "n": 56,
+      "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report"
+    },
+    {
+      "n": 57,
+      "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+      "outlet": "卫报",
+      "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers"
+    },
+    {
+      "n": 58,
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
