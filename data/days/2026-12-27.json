@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-27",
+  "title": "早间简报",
+  "windowNote": "自上一期（北京时间 12/26 约 08:07，即 UTC 12/26 00:07）至本期（12/27 约 08:07，UTC 12/27 00:07），约 24 小时，覆盖欧美周六（节礼日；默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。共抓取 18 个英文主流及科技 RSS 源、按链接去重后得 194 条头条，并交叉核验 BBC、半岛电视台、France 24、DW、CBC 等报道，以下索引精选 57 条。虽逢欧美节礼日假期，但圣诞停火结束后俄军持续打击乌克兰、以色列空袭贝鲁特以南真主党目标、伊拉克民兵威胁美国使馆、哈西娜回国日期推迟并引发边境动荡、芬兰与波兰再报俄方空域事件、利雅得遭导弹残骸袭击，以及朝鲜加密盗窃被指使用 AI 工具等消息落地，不属清淡日。",
+  "thinDay": false,
+  "vsYesterday": "续报：俄乌战事线——昨日已报圣诞停火到期后俄军袭击基辅；本期补充基辅 1 人死亡及大范围断水、至少 3000 栋公寓楼失去供暖，泽连斯基称俄方对基辅电厂使用朝鲜弹道导弹，并警告新年前或有「大规模」打击，节礼日袭击还波及斯拉维扬斯克、扎波罗热等地。芬兰空域线——昨日已报芬兰击落疑似俄制 Kh-101 导弹；本期新增芬兰称周五有俄军机疑似侵犯芬兰湾领空，波兰周六称一架俄无人机进入其领空。哈西娜归国线——此前报道她誓言周六陆路回国；人民联盟周五晚改称她将于 12 月 28 日周一返回，周六支持者在法里德布尔等地集会并封锁道路，贝纳波尔口岸进出口暂停。新话题：以色列空袭贝鲁特以南，称打击真主党军事负责人比拉勒·阿布·伊萨，真主党支持者封锁机场道路后贝鲁特宣布暂停航班；伊拉克亲伊朗民兵「真主党旅」威胁美国驻巴格达大使馆及总理商业利益，安全部队进入最高戒备；被拦截导弹残骸在利雅得造成两名女性死亡；《华尔街日报》报道称朝鲜加密盗窃行动在几乎每个环节使用美国 AI 工具。跳过已报且无重大新增的巴基斯坦查封半岛电视台、日本驻军经费分摊、纽约数据中心暂停令、韩国海关数据泄露、伊朗威胁美国中东 AI 基础设施、荷兰禁售 Meta 智能眼镜及 OpenAI EIM-1 等旧簇；美古紧张局势本期有美军舰现身古巴近海及美国议员警告勿动武等后续，列入索引但未单列头条。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：俄乌战事",
+      "title": "圣诞停火结束后俄军持续打击乌克兰多地，泽连斯基称俄方对基辅电厂使用朝鲜弹道导弹并警告新年前或有「大规模」袭击",
+      "facts": [
+        "基辅遇袭伤亡与断水断电：BBC、France 24 与半岛电视台报道，美方斡旋的首轮 48 小时圣诞停火于格林尼治时间周五 21:01（基辅时间 23:01）结束后，俄军随即以弹道导弹和无人机打击基辅。乌克兰紧急部门称基辅遇袭造成 1 人死亡、13 人需住院治疗；基辅市长克利奇科（Vitali Klitschko）向 BBC 确认 1 人死亡、另有 14 人受伤（其中 7 人伤势严重），并称一处基础设施被击中，导致第聂伯河左岸全部及右岸部分地区断水。泽连斯基称基辅至少 3000 栋公寓楼因俄方袭击失去供暖；《卫报》援引他的说法称，发电厂、输电系统及一座为基辅供水的泵站遭击中。俄国防部称其打击了基辅一座热电厂，并称该设施为乌军供电。",
+        "泽连斯基指俄方使用朝鲜弹道导弹，并警告新年前或有大规模袭击：半岛电视台援引美联社报道，泽连斯基周六在 X 上发帖称「今天，俄罗斯人使用来自朝鲜的弹道导弹攻击了基辅的一座发电厂」，并称俄方从其伙伴处获取弹道导弹「毫无困难」，而乌克兰在反弹道导弹拦截弹供应上仍有困难。他援引乌克兰情报称，「俄罗斯人正在准备新一轮大规模打击：他们正在为本年最后几天囤积导弹」，并表示「这需要作出回应」，同时呼吁美方「更积极地」维护外交努力、防止局势进一步升级（半岛电视台、France 24）。",
+        "节礼日袭击蔓延多地，后两轮假日停火仍待落地：半岛电视台与 France 24 报道，周六俄军航空炸弹袭击东部城市斯拉维扬斯克（Sloviansk），造成 2 人死亡，市长称仍有人可能被困废墟；扎波罗热一栋九层公寓楼遇袭，造成 1 名男子死亡、至少 4 人受伤；捷尔诺波尔、文尼察也有住宅受损。乌克兰空军称俄方夜间发射弹道导弹及 73 架无人机，其中 56 架被击落。后两轮 48 小时停火计划分别在新年与东正教圣诞节前后举行；半岛电视台称其起始时间为基辅时间 12 月 30 日和 1 月 5 日晚 23:01。"
+      ],
+      "readingA": "从「停火机制仍在、升级可控」视角看，首轮圣诞停火虽以基辅遇袭告终，但美方斡旋的后两轮假日停火仍按计划排期，说明华盛顿主导的分阶段降温框架并未因一次袭击而破裂；泽连斯基公开点名朝鲜导弹并呼吁美方更积极介入，意在把战场压力转化为对华盛顿的外交施压，而非宣告谈判终结。",
+      "readingB": "从「俄方以打击能源与民生施压」视角看，停火结束仅约一小时基辅即遭弹道导弹打击，随后断水、断电、断暖波及大片城区，节礼日袭击又扩散到斯拉维扬斯克、扎波罗热等地，显示莫斯科把冬季基础设施打击作为谈判筹码；若泽连斯基关于朝鲜弹道导弹的说法属实，俄方远程打击的外部弹药来源也在延续，乌方拦截能力的缺口会被进一步放大。",
+      "disagree": "核心分歧在于：停火结束后的连续打击，究竟是假日停火间歇中的可预期反复、仍可由后两轮停火与美方斡旋约束，还是表明俄方正借冬季能源打击和外部导弹供应，在新年前主动升级施压？",
+      "synthesis": "昨日已报停火到期与基辅遇袭本身；本期新增的是伤亡与断水断电细节、泽连斯基关于朝鲜弹道导弹的指认，以及他对新年前「大规模」袭击的预警。后两轮假日停火能否如期开始，将取决于未来数日俄军远程打击的规模，以及美方是否回应乌方要求更积极介入的呼吁。",
+      "unknown": "泽连斯基所称朝鲜弹道导弹是否经残骸鉴定或第三方证实；基辅断水断电的具体影响范围与恢复时间；俄方是否会在新年停火开始前发动泽连斯基所警告的大规模打击；各方对后两轮停火日期的表述存在差异（半岛电视台称 12 月 30 日与 1 月 5 日晚开始，France 24 称 12 月 31 日至 1 月 2 日及 1 月 6 日至 8 日）。",
+      "confidence": "中高（基辅 1 死及断水、俄国防部称打击热电厂、节礼日多地遇袭由 BBC、France 24、半岛电视台与《卫报》交叉印证；「朝鲜弹道导弹」为泽连斯基单方指认，目前仅见半岛电视台援引美联社报道，伤亡人数各家表述略有差异）。",
+      "sources": [
+        {
+          "label": "BBC：泽连斯基警告下一轮停火前俄方或发动「大规模」打击",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "半岛电视台：乌克兰指责俄罗斯用朝鲜导弹打击基辅发电厂",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+        },
+        {
+          "label": "France 24：圣诞停火结束后俄军打击基辅致 1 死 13 伤",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        },
+        {
+          "label": "卫报：市长称圣诞停火结束后不久基辅遭导弹袭击",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：中东 / 黎巴嫩",
+      "title": "以色列空袭贝鲁特以南目标，称打击真主党军事负责人比拉勒·阿布·伊萨；真主党支持者封锁机场道路，贝鲁特宣布暂停航班",
+      "facts": [
+        "以色列称在贝鲁特以南打击真主党军事负责人：BBC 与《卫报》报道，以色列军方周六晚对贝鲁特以南发动空袭。以军发言人埃拉·瓦维亚（Ella Waweya）上校称，以军在黎巴嫩山区（Mount Lebanon）打击了真主党军事翼的一名「重要恐怖分子」，以「消除紧迫威胁」。《卫报》援引以色列军方电台称，目标是真主党军事翼负责人比拉勒·阿布·伊萨（Bilal Abu Issa），他在一处安全屋内遇袭，但当时尚不清楚其是否伤亡；BBC 援引以色列媒体报道称，以军认为阿布·伊萨已被击毙。",
+        "《卫报》称这是六月停火以来最严重的升级：据《卫报》，这是六月停火签署后以色列首次在黎巴嫩首都附近发动空袭，也是六月停火以来双方最严重的一次升级；空袭地点位于贝鲁特机场以南约 10 公里的 Dohat al-Hoss 镇。BBC 称，若阿布·伊萨死亡得到确认，他将是 2023 年 10 月以来第三名被以色列打死的真主党军事负责人；此次打击也是本月早些时候加迪·艾森科特（Gadi Eisenkot）取代内塔尼亚胡出任总理以来，以色列对真主党最重大的一次攻击。",
+        "真主党支持者封锁机场道路，贝鲁特宣布暂停所有航班：BBC 报道，真主党支持者的反政府抗议在圣诞暂停两天后于周六恢复，再次封锁通往贝鲁特机场的道路，乘客被迫拖着行李步行前往机场。机场方面周六表示，自周日 06:00（格林尼治时间 04:00）至周一中午，所有进出贝鲁特的航班将暂停，原因是机组、航空公司及机场工作人员因道路被封无法上班。France 24 报道，真主党议员阿里·阿马尔（Ali Ammar）要求当局尽快释放因爆炸物案被拘人员，否则抗议将「从一个阶段升级到下一个阶段」。抗议起因是政府将查获的半吨真主党爆炸物移交国家安全法院审理。"
+      ],
+      "readingA": "从「以色列延续既定目标、黎巴嫩内部矛盾主导」视角看，以军将打击限定为针对真主党军事翼「紧迫威胁」的定点行动，且艾森科特政府此前已表示要瓦解真主党军事能力；与此同时，贝鲁特机场停航直接源于真主党支持者与黎巴嫩政府围绕解除武装的对峙，黎巴嫩危机的主要驱动力仍是国内权力与武器归属之争。",
+      "readingB": "从「内外压力叠加、停火红线被突破」视角看，六月停火后首次打击贝鲁特附近目标，打破了《卫报》所称战后贝鲁特一度被视为以色列攻击红线的状态；空袭恰逢真主党与政府对抗激烈、首都交通被长期封锁之际，可能进一步激化支持者的不满，使黎巴嫩同时承受以色列军事压力与内部对抗升级的双重风险。",
+      "disagree": "核心分歧在于：此次贝鲁特以南空袭是以色列针对真主党军事领导层的有限定点打击，还是六月停火框架下一次可能引爆黎巴嫩内外冲突升级的严重越线？",
+      "synthesis": "以色列的定点打击与真主党支持者封锁机场发生在同一天，使黎巴嫩政府同时面对外部军事压力和内部解除武装僵局。阿布·伊萨是否身亡、真主党是否作出军事回应，以及机场停航能否按计划在周一中午结束，将决定局势是停留在高压对峙还是进一步升级。",
+      "unknown": "比拉勒·阿布·伊萨是否在空袭中身亡或受伤；真主党对空袭的正式回应及是否采取报复；黎巴嫩政府与真主党围绕爆炸物案和解除武装的对峙是否出现转机；贝鲁特机场航班暂停是否会延长。",
+      "confidence": "中高（空袭地点、以军声明、机场道路封锁与航班暂停由 BBC、《卫报》与 France 24 交叉印证；目标身份来自以色列军方电台及以色列媒体，阿布·伊萨是否身亡尚未得到独立确认）。",
+      "sources": [
+        {
+          "label": "BBC：以色列称空袭瞄准真主党最高军事指挥官",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：以色列打击贝鲁特附近「军事目标」，为六月停火以来最严重破坏",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        },
+        {
+          "label": "BBC：抗议再次封锁道路后，贝鲁特暂停所有航班",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "France 24：真主党支持者继续封锁贝鲁特机场道路",
+          "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新话题：中东 / 伊拉克安全",
+      "title": "伊拉克亲伊朗民兵「真主党旅」威胁美国驻巴格达大使馆并针对总理商业利益，伊拉克安全部队进入最高戒备",
+      "facts": [
+        "民兵警告使馆周边居民撤离并威胁总理相关企业：DW 与 CBC 援引路透社、法新社报道，伊朗支持的武装组织「真主党旅」（Kataib Hezbollah）周六警告巴格达美国大使馆附近居民，自当地时间 18:00（格林尼治时间 15:00）起与使馆保持至少 250 米距离。该组织安全负责人阿布·穆贾希德·阿萨夫（Abu Mujahid al-Assaf）指责政府逮捕其成员、越过「红线」，并要求其称为与总理阿里·扎伊迪（Ali al-Zaidi）有关联的 Al-Janoub Bank 储户在三天内取款，同时要求相关公司员工在同一期限内永久停止上班。",
+        "伊拉克誓言「铁拳」回应，安全部队进入最高戒备：伊拉克反恐部门周六发表声明，称将以「铁拳」回应其所谓「某些不法之徒」的威胁，并表示「任何一方都不能凌驾于法律之上」。CBC 援引路透社报道，伊拉克周六将安全与军事力量提升至最高戒备；内政部长亚西尔·马利基（Yasser al-Maliki）当天早些时候下令在首都部署安全部队。一名伊拉克安全消息人士告诉法新社，政府周六已展开针对真主党旅领导人的逮捕行动，并将持续「直到所有领导人被捕」。",
+        "伊朗呼吁克制，背景是政府收缴民兵武器：DW 报道，伊朗外长阿巴斯·阿拉格齐周六与伊拉克外长通话，对局势表示担忧，并呼吁各方保持克制、通过对话解决分歧。扎伊迪本月早些时候曾命令真主党旅武装人员撤出巴格达西南约 60 公里的据点 Jurf al-Sakhar，并要求该组织解除武装、解散；DW 称该民兵在期限过后态度强硬，是否已执行撤离令尚不清楚。CBC 称，真主党旅一天前表示，为回应其所谓美国近来对伊拉克的侵略，该组织周四打击了科威特一处美军基地。"
+      ],
+      "readingA": "从「国家权威强化、民兵受压反击」视角看，扎伊迪政府推动武装派别交出武器，逮捕行动触及真主党旅核心利益；民兵以威胁使馆和总理商业利益回应，显示其仍有施压手段，但伊拉克反恐部门的强硬表态和最高戒备表明中央政府准备以安全手段维护国家权威。",
+      "readingB": "从「伊拉克再度成为美伊角力场」视角看，对美国使馆的撤离警告把伊拉克内部的武器收缴之争与美伊对抗直接挂钩；真主党旅此前宣称打击科威特美军基地，加上伊朗方面呼吁克制，说明巴格达既要应对亲伊朗武装，又要避免冲突外溢为更大规模的地区对抗。",
+      "disagree": "核心分歧在于：真主党旅对美国使馆和总理商业利益的威胁，是民兵在政府收缴武器压力下的威慑姿态，还是伊拉克政府与亲伊朗武装之间可能滑向武装对抗的升级信号？",
+      "synthesis": "事件的核心是伊拉克中央政府收缴民兵武器的努力与真主党旅的反弹。短期内，政府逮捕行动能否推进、民兵是否把威胁付诸行动，以及伊朗的劝和能否约束其盟友，将决定巴格达安全局势是否失控。",
+      "unknown": "真主党旅是否会对使馆或总理相关企业采取实际行动；针对该组织领导人的逮捕行动进展；该组织是否已从 Jurf al-Sakhar 撤离；美国政府对使馆威胁的正式回应。",
+      "confidence": "高（使馆撤离警告、对总理相关银行与企业的威胁、反恐部门「铁拳」表态、最高戒备及伊朗呼吁克制，由 DW 与 CBC 分别援引法新社、路透社交叉印证）。",
+      "sources": [
+        {
+          "label": "DW：民兵威胁美国大使馆，伊拉克誓言「铁拳」回应",
+          "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "label": "CBC：民兵发出威胁后，伊拉克全国安全部队进入最高戒备",
+          "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss"
+        },
+        {
+          "label": "金融时报：什叶派民兵威胁巴格达美国大使馆及伊拉克总理的商业利益",
+          "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：南亚政治",
+      "title": "哈西娜未在周六回国，人民联盟称其将于 12 月 28 日经贝纳波尔口岸返孟加拉；支持者封锁道路，边境口岸进出口暂停",
+      "facts": [
+        "回国日期推迟至 12 月 28 日周一：DW 报道，被罢黜的孟加拉国前总理谢赫·哈西娜（Sheikh Hasina）的人民联盟周五晚在 X 上宣布，她将把从印度回国的计划推迟至 12 月 28 日周一，并呼吁支持者前往西南部杰索尔（Jashore）地区迎接。此前一名支持者曾对媒体表示她计划在 12 月 26 日夜间前返回；更早的 12 月 16 日回国日期也已过去。DW 称，其回国日期一再变动，且她的助手本月早些时候曾表示，为避免破坏，哈西娜不再提前公布抵达日期。",
+        "支持者周六大规模集会并封锁道路：France 24 援引法新社报道，警方称约 1.5 万名人民联盟支持者周六聚集在南部法里德布尔（Faridpur）地区，部分人手持砍刀、投掷燃烧瓶，并纵火焚烧收费站等设施。BBC 报道，人民联盟活动人士在法里德布尔设置路障，导致南部和西南部 20 多个地区与首都的交通被切断；孟加拉国边防部队称其在法里德布尔的三辆车被纵火，警方称暴力中有两人遭枪击受伤。",
+        "贝纳波尔口岸加强戒备并暂停进出口：BBC 报道，人民联盟周五宣布哈西娜计划经贝纳波尔（Benapole）口岸回国后，当地局势紧张。边防部队加强巡逻、架设强光灯和铁丝网；贝纳波尔港口警方称在通往该镇的公路上设置了 43 个检查站，并要求酒店腾空。经该陆路口岸的所有进出口活动已暂停两天。哈西娜周六发表声明称「死刑判决吓不倒我」。孟加拉国驻新德里高级专员公署新闻部长赛义杜尔·拉赫曼（Saidur Rahman）称，哈西娜没有「合法回国」所需的证件（DW）。"
+      ],
+      "readingA": "从「政治回归与支持者动员」视角看，哈西娜虽推迟日期，但人民联盟已明确周一经贝纳波尔陆路回国，并号召大规模迎接；她公开表示不惧死刑判决，显示其试图以回国本身挑战缺席判决和流亡状态，支持者的道路封锁则是为这一政治行动制造声势。",
+      "readingB": "从「安全风险与执政当局阻拦」视角看，当局已在边境部署检查站、特种部队并暂停口岸贸易，执政党民族主义者党地方人士扬言阻止其支持者集结；支持者与安全部队的冲突已造成车辆被焚、人员受伤，若周一真的跨境，边境对峙可能演变为更大规模暴力。",
+      "disagree": "核心分歧在于：哈西娜将回国推迟至 12 月 28 日，是为大规模动员争取时间的既定回归安排，还是在当局严密封锁和证件争议下，其回国计划仍充满不确定性？",
+      "synthesis": "此前简报记录的是哈西娜誓言周六陆路回国；实际结果是她没有在周六回国，人民联盟改称 12 月 28 日周一抵达。日期再度后移，但边境戒备和支持者冲突已经升级，周一前后贝纳波尔口岸将成为观察焦点。",
+      "unknown": "哈西娜是否会在 12 月 28 日实际经贝纳波尔入境；印度方面是否会配合或限制其离境；若她入境，当局是否立即执行逮捕；支持者与安全部队的冲突是否会继续扩大。",
+      "confidence": "高（回国日期推迟至 12 月 28 日、支持者集会与道路封锁、口岸戒备及进出口暂停，由 DW、BBC 与 France 24 交叉印证）。",
+      "sources": [
+        {
+          "label": "DW：谢赫·哈西娜计划 12 月 28 日返回孟加拉国",
+          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "label": "BBC：哈西娜计划回国前，孟加拉国边境城镇动荡加剧",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "France 24：被罢黜总理哈西娜准备从流亡地返回，孟加拉国数千人抗议",
+          "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：欧洲安全 / 北约东翼",
+      "title": "芬兰称俄军机疑似再次侵犯其领空，波兰称一架俄无人机进入领空；北约东翼空域紧张在芬兰击落疑似导弹后延续",
+      "facts": [
+        "芬兰报告俄军机疑似侵犯领空：BBC 与半岛电视台报道，芬兰国防部称，周五在芬兰湾、南部城市波尔沃（Porvoo）附近监测到一架俄罗斯军用飞机，涉嫌侵犯芬兰领空。国防部长安蒂·海凯宁（Antti Häkkänen）表示，芬兰「严肃对待这起涉嫌领土侵犯事件，并已立即展开调查」。BBC 称，此事发生在芬兰宣布本周早些时候被击落的物体极可能是俄制导弹之后数小时。",
+        "波兰称俄无人机进入领空，初步判断或受电子干扰偏航：半岛电视台援引路透社报道，波兰军方周六在 X 上表示，一架俄罗斯无人机进入波兰领空；初步调查结果表明，乌克兰方面干扰电子信号的努力很可能使该无人机偏离航线。军方已派队伍前往波兰东南部赫鲁别舒夫（Hrubieszów）以南搜寻，认为无人机在那里坠落。波兰总理唐纳德·图斯克称他已与国防部长和内政部长保持联系。",
+        "芬兰官员称无证据表明最新事件是蓄意的：BBC 报道，芬兰国防委员会主席海基·奥托（Heikki Autto）表示，没有证据表明最新这起涉嫌领空侵犯是蓄意的，政府也未看到「任何直接威胁」。BBC 同时援引防务情报公司 Sibylline 首席执行官贾斯廷·克伦普（Justin Crump）的看法，认为此前导弹进入芬兰领空更可能是蓄意挑衅，用以测试防御与反应。BBC 称，俄罗斯尚未就这两起事件置评，但其大使已被赫尔辛基召见。"
+      ],
+      "readingA": "从「偶发与技术因素、危机仍可控」视角看，波兰军方初步认为无人机可能因乌方电子干扰而偏航，芬兰官员也称没有证据表明最新飞机事件是蓄意的；两国均迅速启动调查并公开说明，显示东翼国家在加强监控的同时，仍避免把每一事件直接定性为对北约的攻击。",
+      "readingB": "从「灰色地带压力持续累积」视角看，芬兰在击落疑似武装巡航导弹仅数日后又报告军机疑似入侵，波兰同日报告无人机入境，说明北约东翼空域事件正在密集出现；即便单次事件可被解释为偏航或误入，连续发生本身也会压缩盟友的判断空间，并强化提前拦截的呼声。",
+      "disagree": "核心分歧在于：芬兰与波兰接连报告的新空域事件，是俄乌战争外溢中的偶发偏航与误入，还是对北约东翼防御反应的持续试探？",
+      "synthesis": "昨日已报芬兰击落疑似俄制 Kh-101 导弹并召见俄大使。本期新增的是芬兰关于俄军机疑似侵犯领空的指控，以及波兰关于俄无人机入境的报告。调查结论、俄方是否回应，以及北约东翼是否公布具体增援安排，将决定这些事件是被当作孤立个案还是升级趋势。",
+      "unknown": "芬兰调查是否确认俄军机进入其领空及入侵时长；波兰搜寻是否找到坠落无人机并确认其来源与偏航原因；俄罗斯对这两起新事件的正式回应；北约东翼防空增援的具体安排。",
+      "confidence": "中高（芬兰涉嫌领空侵犯、国防部长表态及波兰无人机入境与初步判断，由 BBC 与半岛电视台援引路透社交叉印证；事件是否蓄意尚无定论）。",
+      "sources": [
+        {
+          "label": "BBC：芬兰指责俄罗斯再次侵犯领空，距击落疑似导弹仅数日",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "半岛电视台：波兰和芬兰报告新的俄罗斯军事空域侵犯",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+        },
+        {
+          "label": "CBC：停火结束后基辅遭俄打击，芬兰调查涉嫌俄罗斯侵犯领空",
+          "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：中东 / 也门与沙特",
+      "title": "被拦截导弹残骸在利雅得造成两名女性死亡、24 人受伤，沙特指责胡塞武装；也门塔伊兹冲突同步升级",
+      "facts": [
+        "利雅得导弹残骸造成平民伤亡：半岛电视台援引美联社与路透社报道，沙特当局称，一枚被拦截导弹的残骸周六在首都利雅得造成两名女性死亡、24 人受伤，并指责也门亲伊朗的胡塞武装发动了这次袭击。这是自 10 月以来利雅得首次报告此类袭击造成的死亡。沙特民防部门称，两名遇难者分别为埃及和叙利亚籍，平民建筑受损；伤者中 8 人为沙特人，其余来自七个国家。",
+        "胡塞称袭击利雅得两座电站并警告进一步升级：胡塞武装周六另行表示，他们袭击了利雅得的两座电站。该组织军方发言人叶海亚·萨雷亚（Yahya Saree）警告，除非沙特停止在也门的攻击并解除对胡塞控制港口的限制，否则局势将进一步升级。支持也门政府的沙特领导联军周六称，已对四艘被指为胡塞武装提供补给的船只采取行动，但未说明具体行动；胡塞方面媒体此前报道两个也门港口遭空袭。",
+        "塔伊兹一处安置流离失所者的学校遇袭：半岛电视台报道，也门政府军方发言人马吉德·阿卜杜拉·纳齐利（Majed Abdullah al-Nazili）周六在 X 上称，胡塞武装袭击西南部城市塔伊兹一所安置流离失所者的学校，造成 7 人死亡、60 人受伤。《卫报》标题亦称胡塞无人机袭击据报在塔伊兹一所学校造成 7 人死亡。联合国机构称，战事再起已导致也门约 44 万人流离失所。"
+      ],
+      "readingA": "从「胡塞升级跨境打击、沙特承压」视角看，利雅得出现 10 月以来首次此类袭击致死，且胡塞公开宣称打击电站并威胁继续升级，显示其正把对沙特本土的打击作为迫使利雅得停止军事行动、放松港口限制的筹码；塔伊兹学校遇袭则表明也门内部战线同样在恶化。",
+      "readingB": "从「地区冲突相互牵动」视角看，胡塞与沙特支持的也门政府战事再起后，双方都在扩大打击范围：胡塞打击沙特城市与能源设施，联军则称对补给船只采取行动。平民伤亡集中在外国居民和流离失所者身上，说明冲突升级的代价主要由非战斗人员承担，也使海湾能源与航运安全的外溢风险上升。",
+      "disagree": "核心分歧在于：利雅得遇袭是胡塞为迫使沙特让步而进行的有限威慑，还是也门战事再起后向沙特本土和地区安全外溢的持续升级？",
+      "synthesis": "利雅得平民死亡把也门内战重新推回沙特首都的安全议程。胡塞已把停火条件与沙特停止攻击、解除港口限制挂钩，而联军则针对补给船只采取行动。短期内，双方是否继续打击对方城市与基础设施，将决定这轮升级是否会进一步扩大。",
+      "unknown": "被拦截导弹的型号与发射来源是否由沙特公布进一步证据；胡塞所称袭击利雅得两座电站是否造成实际损坏；联军对四艘船只采取了何种行动；国际社会是否推动新的停火安排。",
+      "confidence": "高（利雅得 2 死 24 伤、遇难者国籍、胡塞宣称袭击电站及塔伊兹学校伤亡，由半岛电视台援引美联社与路透社报道，塔伊兹死亡人数并见《卫报》标题）。",
+      "sources": [
+        {
+          "label": "半岛电视台：也门战事升级，导弹残骸在利雅得造成两名女性死亡",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+        },
+        {
+          "label": "DW：也门战事升级，利雅得两名女性遇难",
+          "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "label": "卫报：胡塞无人机袭击据报在也门塔伊兹一所学校造成 7 人死亡",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：网络安全 / AI 滥用",
+      "title": "《华尔街日报》报道称朝鲜加密货币盗窃行动在几乎每个环节使用美国 AI 工具，FBI 称相关行动已致逾 4 亿美元加密资产被盗",
+      "facts": [
+        "报道指朝鲜黑客入侵币安员工电脑：TechCrunch 报道，据《华尔街日报》一项新调查，在今年秋季一起 63 亿美元黑客事件导致币安暂停提现数日之前，朝鲜黑客已入侵该交易所至少五名员工的电脑。币安告诉《华尔街日报》，其当时已知悉这些入侵并已处理。",
+        "FBI 称为「FaceStealer」的行动波及逾 1400 名受害者：《华尔街日报》称其查阅了与该行动相关服务器上的数据，美国联邦调查局将这一朝鲜行动称为「FaceStealer」。数据显示该行动远不止币安员工，据报包含从 1400 多名受害者处窃取的信息；FBI 称 FaceStealer 已导致逾 4 亿美元加密资产被盗。",
+        "AI 工具与社会工程并用：报道称，黑客使用了多家美国公司开发的 AI 工具，包括谷歌 Gemini、Anthropic 的 Claude、OpenAI 的 ChatGPT 和 xAI 的 Grok。虽然 AI 参与了黑客活动的「几乎每一个阶段」，作案者仍依赖传统社会工程手段。例如，一名加密行业创始人描述自己被骗参加视频会议，期间电脑被入侵、面部被录制；随后他的联系人称曾与「他」进行视频通话，这些通话同样导致电脑被入侵和加密资产被盗。"
+      ],
+      "readingA": "从「AI 降低攻击门槛、平台责任上升」视角看，若报道属实，前沿模型被用于盗窃链条的多个阶段，说明通用 AI 工具正在被国家级黑客用于规模化欺诈；交易所员工被入侵也表明，防护重点不能只放在链上资产，还要覆盖人员身份与视频沟通环节。",
+      "readingB": "从「社会工程仍是核心、AI 并非唯一变量」视角看，报道同时强调作案者依赖经典社会工程，受害者是在被骗进入视频会议后遭入侵；把事件主要归因于 AI，可能淡化身份核验、会议安全和内部人员防护等更基础的漏洞，而这些环节并不因是否使用 AI 而消失。",
+      "disagree": "核心分歧在于：朝鲜相关加密盗窃中 AI 工具的作用，究竟标志着国家级黑客已把商用 AI 变成规模化攻击基础设施，还是 AI 主要是辅助手段、决定成败的仍是社会工程与人员安全漏洞？",
+      "synthesis": "这是本期窗口内最明确的科技与 AI 安全新闻。报道把朝鲜加密盗窃、交易所人员入侵和多家美国 AI 工具联系在一起，但细节来自《华尔街日报》对相关服务器数据的查阅，经 TechCrunch 转述。后续需要看 AI 公司是否说明其工具如何被滥用，以及交易所是否披露更完整的入侵范围。",
+      "unknown": "各 AI 工具在攻击链条中的具体用途；相关 AI 公司是否已封禁涉事账户或作出回应；FaceStealer 与今年秋季币安 63 亿美元事件之间的具体关联；受害者与被盗金额是否会有官方更新。",
+      "confidence": "中（核心事实来自 TechCrunch 对《华尔街日报》调查的转述，并引述 FBI 对 FaceStealer 的说法；本期未能直接读取《华尔街日报》原文，金额与受害者数量以该转述为准）。",
+      "sources": [
+        {
+          "label": "TechCrunch：报道称朝鲜加密货币黑客行动由 AI 与社会工程驱动",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "outlet": "Guardian World"
+    },
+    {
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "outlet": "NPR World"
+    },
+    {
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+      "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+      "outlet": "FT"
+    },
+    {
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "outlet": "Guardian World"
+    },
+    {
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+      "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+      "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss",
+      "outlet": "CBC World"
+    },
+    {
+      "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
+      "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
+      "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+      "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Ex PM Hasina to return to Bangladesh on Monday",
+      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+      "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss",
+      "outlet": "CBC World"
+    },
+    {
+      "title": "Polish army says airspace breached by Russian drone",
+      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "2 women killed in Riyadh as Yemen fighting escalates",
+      "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "outlet": "Guardian World"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "outlet": "Guardian Business"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "outlet": "Guardian Business"
+    },
+    {
+      "title": "Amazon falls further behind Starlink in satellite internet race",
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "Mexico’s drive to build a chip sector on back of AI boom",
+      "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "outlet": "Guardian World"
+    },
+    {
+      "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
+      "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss",
+      "outlet": "CBC World"
+    },
+    {
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+      "outlet": "Guardian World"
+    },
+    {
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Israeli strikes on Gaza kill at least 11, including child",
+      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "outlet": "Guardian World"
+    },
+    {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+      "outlet": "NPR World"
+    },
+    {
+      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "outlet": "Guardian World"
+    }
+  ]
+}
