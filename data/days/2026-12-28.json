@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-28",
+  "title": "早间简报",
+  "windowNote": "自上一期（北京时间 12/27 约 08:07，即 UTC 12/27 00:07）至本期（12/28 约 08:05，UTC 12/28 00:05），约 24 小时，覆盖欧美周日及亚太周一早间（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。共抓取 19 个英文主流及科技 RSS 源（18 个成功）、按链接去重后得 177 条头条，并交叉核验 BBC、CNBC、France 24、卫报、半岛电视台、DW、NPR 与 TechCrunch 等报道，以下索引精选 70 条。本期重磅密集：特朗普宣布拒签 AI 芯片出口管制法案但放任其无签生效并警告恐令中国攻台「不可避免」、塞尔维亚学生运动候选人赛契奇宣布赢得总统大选、真主党证实军事负责人身亡且以军再袭黎东贝卡谷地、美军在古巴周边演训且两党议员警告勿开战、泽连斯基称乌军首次纯用国产巡航与弹道导弹打击俄境内目标、哈西娜预计周一陆路回国前夕孟加拉国爆发致命骚乱，以及谷歌宣布为 Gemini 增设防破解主流密码学护栏，不属清淡日。",
+  "thinDay": false,
+  "vsYesterday": "续报：黎以局势线——昨日真主党军事负责人阿布·伊萨生死未卜且贝鲁特停航；本期真主党正式证实其（本名穆罕默德·阿里·沙拉夫）身亡并举行葬礼、警告将引发「危险后果」，以军周日再对黎东贝卡谷地发动多轮空袭，贝鲁特航班恢复。俄乌战事线——昨日报基辅遇袭及朝鲜弹道导弹指认；本期泽连斯基宣布乌军首次仅使用国产巡航与弹道导弹（FP-5、海王星、萨普桑、FP-7）打击俄布良斯克州卡拉切夫电子厂，同时俄军空袭再致乌全国至少 12–13 人遇难，摩尔多瓦与波兰均报告无人机坠落或越境。哈西娜归国线——昨日报其推迟至周一 12/28 经贝纳波尔口岸回国；本期前夜孟加拉国爆发致命骚乱，杰索尔一名警员遭枪杀、吉大港另有一名警员重伤，首席检察官警告其入境即刻逮捕。新话题：特朗普宣布拒签国会全票通过的《2026年出口管制现代化法案》但放任其无签自动生效，并被曝私下警告共和党人该法恐引发三战且令中国攻台「不可避免」；塞尔维亚学生运动候选人赛契奇以超八成初步得票宣布赢得总统大选（投票率创 33.2% 新低）；美军在古巴周边集结演训、特朗普称「有机会解放古巴」、两党议员警告勿动武且加共体提出斡旋（昨日仅列索引，本期升格头条）；谷歌宣布更新 Gemini（Carbon、Neon 等）以防其被用于削弱或破解主流密码学。另，以色列特拉维夫亲内塔尼亚胡示威爆发暴力冲突致 123 人受伤（含 37 名警察）、苏丹宣布埃塞俄比亚为「侵略国」、刚果（金）埃博拉确诊破 1.4 万例、喀麦隆演唱会前踩踏致至少 21 死、特朗普称拟禁对索马里汇款及中国完成对美贸易壁垒调查暂未公布结果等列入索引；跳过昨日已报且无重大新增的伊拉克真主党旅威胁使馆、利雅得导弹残骸及朝鲜加密盗窃用 AI 等旧簇。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "新话题：AI芯片出口管制",
+      "title": "特朗普拒签《2026年出口管制现代化法案》但放任其无签生效，警告共和党人该法恐令中国攻台「不可避免」",
+      "facts": [
+        "特朗普周日反转立场、拒签但不否决：BBC、CNBC 与 France 24 报道，美国总统特朗普周日在 Truth Social 发文称，他不会签署国会于 12 月通过的《2026年出口管制现代化法案》（Export Controls Modernization Act of 2026），称其「没有必要」，并对美中关系造成「严重损害」，形容该法「对我国和国家安全极其糟糕且危险」。但他同时表示将「放任这部被误导的立法推进」——按美国宪法规定，总统在收到法案后 10 天内既不签署也不否决，法案将自动生效。这一表态推翻了他本周早些时候称会签署该法的说法。",
+        "法案核心内容与国会全票通过：BBC 与 CNBC 报道，参议院于 12 月 20 日一致通过该一揽子法案，众议院于 12 月 21 日以 331 票赞成、0 票反对的压倒性防否决多数通过。该法整合五项法案，收紧对华及其他对手国家的先进 AI 芯片及半导体制造设备出口，禁止向中国出售英伟达更先进的 Blackwell 芯片，要求出口芯片内置位置验证或追踪技术防走私，加重违规处罚，并要求盟友配合限制出口。BBC 与 CNBC 指出，该法快速通关的背景是国会两党对英伟达 CEO 黄仁勋丑闻及芯片流入中国问题的强烈不满。",
+        "私下警告台湾风险及中欧日强烈反弹：TechCrunch 援引 Axios 报道，节日期间以特朗普名义发给国会共和党人的消息警告，该法案「字面上可能演变为第三次世界大战」，称美中关系在几分钟内从「前所未有的和平与友谊」滑向「准战争状态」，并称此前只要他在任中国绝不会考虑攻台，「现在这种攻击已不可避免」。特朗普在公开发文中还警告中方可能停止采购美国大豆和玉米，令美国农民付出沉重代价。中方斥该法「性质极其恶劣」，称将「坚决采取反制措施」；欧盟理事会主席科斯塔批评其干涉欧洲出口管制自主权，ASML 警告将加剧全球芯片供应链中断，日本经济产业大臣赤泽亮正亦表达担忧。"
+      ],
+      "readingA": "从「务实止损、避免对华与盟友同时失控」视角看，该法案在国会以 331-0 防否决多数通过，特朗普即便行使否决权也会被轻易推翻；选择「不签字但放任生效」既可向北京和美国农业州切割政治责任、为后续外交留出缓颊空间，也反映其团队确实担忧将芯片管制与盟友设备维修全面锁死会倒逼中国加速自主研发并在台海与经贸领域采取激烈反制。",
+      "readingB": "从「国会两党封堵漏洞、行政与立法罕见决裂」视角看，331-0 的全票结果说明美国国会对行政部门过去在先进芯片审批与走私监管上的宽松深感不信任；特朗普先称愿签、在中方放出反制警告后骤然改口甚至抛出「三战」「攻台不可避免」的极端措辞，反而暴露出白宫在对华科技竞争与经贸交易之间的摇摆，而法案自动生效意味着更硬性的芯片位置追踪与盟友施压条款已成定局。",
+      "disagree": "核心分歧在于：这部硬性收紧 AI 芯片与设备出口的法律，究竟是堵住对华技术外泄漏洞的必要国家安全防线，还是会适得其反——既刺激中国加速国产替代与经贸/地缘反制，又在 ASML 等关键节点上撕裂美欧日同盟？",
+      "synthesis": "无论特朗普签字与否，法案大概率将在 10 天期限届满后自动成为法律，成为 2026 年底美中科技博弈与跨大西洋供应链的新分水岭。接下来的关键看点在于：行政部门将如何执行（或拖延执行）芯片位置追踪及涉盟友条款、中方「坚决反制」的具体落点（包括刚完成但暂未公布的对美贸易壁垒调查），以及欧盟与日本是否会拒绝美方长臂管辖。",
+      "unknown": "法案在 10 天期限届满自动生效的确切日期；美国商务部落实「芯片位置验证技术」的细则与时间表；中方反制措施是否涉及美国农产品、关键矿产或美企清单；欧盟与日本是否会针对 ASML 旧设备维护限制采取法律或外交抵制。",
+      "confidence": "高（特朗普 Truth Social 声明、331-0 投票结果、法案核心条款及中欧日与 ASML 反应获 BBC、CNBC、France 24 与 FT 交叉印证；「三战」「攻台不可避免」系 TechCrunch 转引 Axios 对假期内部消息的报道，尚未见白宫全文公开）。",
+      "sources": [
+        {
+          "label": "BBC：特朗普称拒签严格限制 AI 芯片出口的法案",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "CNBC：特朗普称将放任出口管制法案无签自动生效",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "label": "TechCrunch：特朗普警告共和党人芯片法案将使攻台「不可避免」",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "label": "France 24：特朗普称不会签署收紧 AI 芯片出口限制的法案",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：塞尔维亚大选",
+      "title": "塞尔维亚学生运动候选人赛契奇宣布赢得总统大选，初步得票超八成但投票率创新低",
+      "facts": [
+        "压倒性初步得票与胜选宣言：BBC、DW、卫报与半岛电视台报道，塞尔维亚周日（12 月 27 日）举行总统选举，投票于当地时间晚 8 时结束。由大规模学生运动推出的「学生名单」（Student List）候选人、65 岁化学教授拉多米尔·赛契奇（Radomir Saičić）宣布胜选。学生名单自测数据显示其得票率达 86.6%，独立选举监督与民调机构 CRTA 初步统计为 83.7%，大幅领先前总理伊维察·达契奇（Ivica Dačić）及商人博戈柳布·卡里奇（Bogoljub Karić）。赛契奇在胜选演说中称，愿将塞尔维亚建设成「公民能够自由选择并更迭政府」的国家。",
+        "接棒后武契奇时代，学生运动完成府院双赢：BBC 与 DW 报道，本次选举旨在选出接替长期执政的民族主义领导人亚历山大·武契奇（Aleksandar Vučić）的新总统——武契奇此前辞去总统职务转战今年 10 月议会选举，但其政党在 10 月大选中被学生运动击败。如今赛契奇当选总统，意味着学生运动继掌控议会后再拿下国家元首职位。",
+        "创纪录低投票率与军工厂爆炸阴影：CRTA 数据显示，本次总统选举投票率跌至创纪录的 33.2%，与 10 月议会选举 69% 的历史高投票率形成鲜明对比。DW、BBC 与纽约时报指出，选前竞选活动笼罩在巴里奇（Barić）军工厂致命爆炸事件的阴影下——报道称美国情报机构将该爆炸与俄罗斯关联，欧盟邻国正协助塞尔维亚清理现场并展开调查。"
+      ],
+      "readingA": "从「塞尔维亚完成历史性政治转向」视角看，学生运动在短短数月内连赢议会与总统两场选举，彻底终结武契奇时代，且赛契奇在三方竞选中拿下逾八成选票，显示新执政阵营在当前政治版图中几乎没有能与之抗衡的传统对手；伴随欧盟邻国协助调查巴里奇爆炸案，贝尔格莱德向欧洲靠拢、重塑对俄关系的窗口已经打开。",
+      "readingB": "从「低投票率与外部安全压力隐忧」视角看，投票率从 10 月的 69% 腰斩至 33.2%，意味着大量选民（包括失势的传统建制与民族主义阵营支持者）选择缺席而非转向支持学生名单，新总统的民意广度远不如 83.7% 的数字表面那般稳固；若美方所指巴里奇军工厂爆炸确与俄方有关，新政府一上台就面临如何在欧美与俄罗斯之间稳住国家安全的棘手考验。",
+      "disagree": "核心分歧在于：逾八成得票叠加 33.2% 的历史最低投票率，究竟标志着塞尔维亚社会对后武契奇改革路线的决定性授权，还是说明选举缺乏有效竞争、社会深层裂痕只是暂时退场？",
+      "synthesis": "学生运动已实现从街头抗议到全面执掌议会与总统府的跨越，但超低投票率提醒外界其执政蜜月期未必稳固。未来数月，巴里奇爆炸案的最终调查结论以及新政府在对俄制裁和入盟谈判上的表态，将是检验塞尔维亚外交是否真正转向的试金石。",
+      "unknown": "塞尔维亚选举委员会正式最终计票结果与另外两名候选人的确切得票率；低投票率在各地区与群体中的具体分布；巴里奇军工厂爆炸案调查是否会出具公开指向俄罗斯的官方结论。",
+      "confidence": "高（赛契奇宣布胜选、CRTA 初步得票 83.7% 及投票率 33.2%、10 月议会选举背景与巴里奇军工厂爆炸均获 BBC、DW、卫报、半岛电视台与 France 24 交叉印证；美情报将爆炸关联俄罗斯系媒体援引报道，尚未见官方调查定论）。",
+      "sources": [
+        {
+          "label": "BBC：塞尔维亚学生主导运动宣布赢得总统选举",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "DW：塞尔维亚学生运动宣布在总统选举中胜出",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "label": "卫报：政治新人赛契奇宣布赢得塞尔维亚总统大选",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        },
+        {
+          "label": "半岛电视台：塞尔维亚学生运动支持的赛契奇预计赢得总统大选",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：黎以局势",
+      "title": "真主党证实军事负责人阿布·伊萨身亡并警告「危险后果」，以军再袭黎东贝卡谷地，贝鲁特航班恢复",
+      "facts": [
+        "真主党证实最高军事指挥官身亡并举行葬礼：France 24、卫报与 BBC 报道，真主党周日证实其高级军事指挥官穆罕默德·阿里·沙拉夫（Mohammad Ali Sharaf，化名阿布·伊萨 Abu Issa）于周六以军针对贝鲁特以南其住所的空袭中身亡。真主党周日在贝鲁特南郊为其举行葬礼，大批支持者走上街头。真主党执行委员会主席阿里·达穆什（Ali Damoush）警告，此次暗杀将对黎巴嫩及整个地区产生「危险后果」，并誓言继续推进反对黎巴嫩政府解除其武装计划的抗议。",
+        "以军周日扩大打击至黎东贝卡谷地：CNBC、卫报与 DW 报道，周日以军对黎巴嫩东部真主党大本营贝卡谷地发动新一轮空袭。卫报指出，以军在空袭纳比希特（Nabi Chit）一栋建筑前发布了自今年 9 月初以来在黎巴嫩的首次疏散警告，要求居民撤离至少 300 米。以军称打击目标包括武器储存设施及曾用于导弹生产的真主党军事据点组件。这是以色列新总理加迪·埃森科特（Gadi Eisenkot）本月初接替内塔尼亚胡上任以来的首次高层定点清除与连续升级；新任国防部长利伯曼（Avigdor Lieberman）称，以军将在所有战线行动以防敌人恢复实力。",
+        "贝鲁特机场航班恢复运行：BBC 报道，周六因真主党支持者焚烧轮胎、倾倒土石封锁机场道路抗议政府解除武装，贝鲁特机场一度宣布停航并原计划持续至周一中午；机场当局随后宣布航班于周日恢复运行。"
+      ],
+      "readingA": "从「以色列新政府以硬姿态立威、防止真主党重组」视角看，埃森科特与利伯曼刚上台即面临国内亲内塔尼亚胡阵营猛烈抨击，对真主党军事负责人实施定点清除并连击贝卡谷地导弹相关设施，意在表明新政府在安全问题上绝不手软、趁真主党深陷与黎政府解除武装矛盾之际压缩其军事恢复空间，且提前发布疏散警告显示以方仍试图控制外溢规模。",
+      "readingB": "从「6 月停火承压、黎巴嫩内外夹击升级」视角看，周六空袭是 6 月停火协议生效以来距贝鲁特最近的一次打击，周日又重启 9 月以来首次疏散警告与贝卡谷地连环空袭，叠加真主党高层公开警告「危险后果」及国内围绕解除武装的街头对峙，黎巴嫩正同时承受外部以军升级与内部教派/政军冲突的双重撕裂。",
+      "disagree": "核心分歧在于：以军连续两天的定点清除与贝卡谷地空袭，究竟能有效威慑真主党并将其压制在 6 月停火框架内，还是会迫使真主党作出越线报复、引爆新一轮全面黎以冲突？",
+      "synthesis": "昨日阿布·伊萨生死尚无定论、机场仍处停航状态；本期死讯获证实、葬礼成示威动员场，以军趁势将打击延伸至贝卡谷地，航班虽暂时恢复但政治引信未除。接下来真主党是否发动实质性跨境报复，以及黎巴嫩政府能否顶住街头压力继续推进解除武装，是决定局势是否失控的关键。",
+      "unknown": "周日贝卡谷地多轮空袭的具体伤亡人数；真主党所称「危险后果」是否会转化为对以色列北部的直接火箭/导弹报复；黎巴嫩政府与真主党就解除武装问题是否仍有幕后谈判渠道。",
+      "confidence": "高（真主党证实沙拉夫/阿布·伊萨身亡与达穆什表态、以军周日空袭纳比希特与贝卡谷地、9 月以来首次疏散警告及贝鲁特航班恢复，均获 France 24、卫报、CNBC、DW 与 BBC 多源交叉印证）。",
+      "sources": [
+        {
+          "label": "France 24：真主党称以军击毙指挥官将对地区带来「危险后果」",
+          "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences"
+        },
+        {
+          "label": "卫报：以色列升级在黎军事行动，空袭瞄准真主党",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+        },
+        {
+          "label": "CNBC：击毙真主党军事指挥官次日，以色列对黎东发动多轮空袭",
+          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+        },
+        {
+          "label": "BBC：街头抗议致停航后，贝鲁特机场航班恢复",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：美古紧张局势",
+      "title": "美军在古巴周边集结演训，特朗普称「有机会解放古巴」，美两党议员警告勿开战、加共体提出斡旋",
+      "facts": [
+        "特朗普最新强硬表态与美军动向：卫报、FT、NPR 与 France 24 报道，美国近期将军事力量调往南佛罗里达及古巴东南端美租关塔那摩湾基地开展演训，周四还有邮轮乘客拍到一艘美国海军军舰现身古巴北海岸（经路透社核实）。卫报援引福克斯新闻记者特雷·英斯特（Trey Yingst）称，特朗普周日在与他的 20 分钟通话中指责古巴正在制造更多无人机和导弹，将其定性为对美国的直接威胁，并称「我们有机会解放古巴」。NPR 报道，在佛罗里达休假的特朗普被问及是否会军事干预时再度重复「我们拭目以待」。古巴总统迪亚斯-卡内尔（Miguel Díaz-Canel）则誓言古巴绝不投降。",
+        "美国两党议员反弹，新国会下周易主：CNBC 与 NPR 报道，面对对古动武猜测升温，美国两党议员纷纷发出警告。CNBC 指出，随着美国与伊朗的战事临近一周年，下周即将正式接掌参众两院多数席位的民主党人已表态，将强力抵制任何新的海外军事冲突。",
+        "加勒比共同体（CARICOM）提出斡旋：半岛电视台与卫报报道，由区域内 15 个成员国（及 23 个区域国家和地区参与机制）组成的加勒比共同体（CARICOM）多数领导人周日发表声明，警告美国任何军事进攻不仅危及古巴民众与在古工作学习的加勒比公民，也将对「整个地区的社会和经济稳定」造成负面冲击，并表示「随时准备」介入美古之间担任斡旋方，推动局势降温与和平正常化。"
+      ],
+      "readingA": "从「极限施压与政治博弈、未必真正开战」视角看，特朗普持续使用「拭目以待」「有机会解放古巴」等模糊强硬措辞并配合近海演训与能源制裁，核心目的可能是借古巴经济与能源危机内部瓦解哈瓦那政权，而非在美伊战事缠身、民主党下周接管国会之际再开辟一场未经国会授权的新战线；加共体主动提出斡旋也给了双方下台阶的外交选项。",
+      "readingB": "从「动武窗口与误判风险骤升」视角看，特朗普已开始以「古巴制造无人机与导弹构成直接威胁」为由铺垫安全叙事，美军舰艇现身近海且关塔那摩与南佛罗里达集结兵力，恰好落在民主党接掌新国会前夕的敏感时间窗；若白宫试图在国会换届前制造既成事实，或双方近海对峙发生擦枪走火，加勒比地区可能迅速滑向军事冲突。",
+      "disagree": "核心分歧在于：白宫近期的兵力调动与「解放古巴」言论，究竟是旨在不战而屈人之兵的心理威慑与谈判筹码，还是在为新国会履职前发动实际军事打击铺路？",
+      "synthesis": "昨日美军舰现身古巴近海尚属索引追踪，本期随特朗普「无人机与导弹威胁」「解放古巴」表态、两党议员密集警告及加共体正式提出斡旋，美古危机已升格为西半球焦点。下周美国新一届国会履职前后的这几天，将是检验白宫是继续极限施压还是付诸武力的最敏感窗口。",
+      "unknown": "特朗普关于「古巴正在制造更多无人机和导弹」的说法有无公开情报依据；美军在关塔那摩与南佛罗里达演训的具体兵力规模与结束时间；美古双方是否已对加共体的斡旋提议作出正式回应。",
+      "confidence": "中高（美军在南佛州与关塔那摩演训、邮轮所拍美军舰经路透社核实、两党议员警告及加共体周日声明均获卫报、CNBC、NPR、FT 与半岛电视台交叉印证；「有机会解放古巴」系福克斯记者转述与特朗普的 20 分钟通话，尚未见白宫官方文字稿）。",
+      "sources": [
+        {
+          "label": "卫报：美议员警告声中，特朗普称「我们有机会解放古巴」",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+        },
+        {
+          "label": "CNBC：特朗普升级威胁之际，两党议员对潜在对古战争表示抵制",
+          "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+        },
+        {
+          "label": "NPR：美军秀肌肉之际，议员警告特朗普勿攻击古巴",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+        },
+        {
+          "label": "半岛电视台：紧张升温之际，加共体提出斡旋美古关系",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：俄乌战事",
+      "title": "泽连斯基称乌军首次纯用国产巡航与弹道导弹打击俄布良斯克电子厂，俄军空袭再致乌全国至少 12–13 死",
+      "facts": [
+        "乌军宣布首次纯国产导弹打击俄境内目标：BBC 与纽约时报报道，乌克兰总统泽连斯基周日宣布，乌军首次「仅使用乌克兰自身的巡航与弹道导弹能力」成功打击俄罗斯境内目标——位于俄布良斯克州卡拉切夫（Karachev，距乌边境约 120 公里）的 Elektrodetal 电子厂，乌方称该厂为俄制导弹供应电子元器件。泽连斯基表示，此次行动动用了国产 FP-5 与「海王星」（Neptune）巡航导弹，以及「萨普桑」（Sapsan）和新研制的 FP-7 弹道导弹，实现了年底前将国产弹道导弹投入实战的目标。布良斯克州州长科瓦尔丘克（Egor Kovalchuk）证实导弹击中卡拉切夫，造成 3 人受伤及建筑与民用基础设施受损，但未提及工厂。",
+        "俄军周日持续猛攻乌克兰 18 个地区：France 24、半岛电视台与 BBC 报道，自周日凌晨起乌克兰全国 18 个地区遭俄军袭击，官方统计造成至少 12 至 13 人死亡，其中包括顿涅茨克州 4 死、哈尔科夫州 4 死、基辅一栋五层公寓遭无人机击中致 1 死、尼古拉耶夫一孕妇遇难，以及克列缅丘格、沃伦、扎波罗热、伊万诺-弗兰科夫斯克等地均有伤亡；敖德萨一处红十字会仓库亦部分被毁。泽连斯基称，过去一周（含 48 小时圣诞停火）俄军共发射逾 1750 架攻击无人机和近 1000 枚制导航空炸弹。",
+        "战火持续外溢至邻国空域：France 24 报道，随着俄乌双方在前线僵持下愈发依赖远程空袭，邻国摩尔多瓦与波兰周日均报告有无人机越境或坠落在其境内。"
+      ],
+      "readingA": "从「乌克兰突破西方远程武器掣肘、形成自主纵深威慑」视角看，纯用国产 FP-5、海王星、萨普桑与 FP-7 混合突防并击中距边境 120 公里的俄军工电子厂，意味着基辅不再完全受制于美欧远程导弹的供应数量与使用限制；即便短期产能远不及俄罗斯，拥有自主弹道导弹实战能力也将在新一轮假日停火与外交博弈中抬高乌方筹码。",
+      "readingB": "从「战力悬殊与消耗战升级」视角看，乌方单次国产导弹打击虽具象征与战术里程碑意义，但 BBC 亦指出乌克兰目前远不具备与俄罗斯匹敌的远程导弹工业产能；反观俄军一周内倾泻逾 1750 架无人机与近千枚制导滑翔炸弹，仅周日就袭击 18 个地区并造成至少 12–13 人遇难，前线僵局下的远程互袭只会让乌克兰冬季民生和邻国空域安全承受更大风险。",
+      "disagree": "核心分歧在于：乌克兰国产弹道导弹投入实战，究竟是足以改变俄乌远程打击不对称格局的实质转折点，还是在俄军压倒性火力消耗与产能优势面前的有限突破？",
+      "synthesis": "继昨日俄军结束圣诞停火后猛击基辅并被指使用朝鲜弹道导弹，今日乌方以纯国产巡航+弹道导弹打击俄军工电子厂作出回应，俄军则以覆盖 18 州的致命空袭施压，双方均在下一轮新年 48 小时停火（预计 12 月 30/31 日前后启动）前抢占心理与战术主动。",
+      "unknown": "卡拉切夫 Elektrodetal 工厂的实际受损程度及是否停产（目前仅见乌方宣称与俄州长证实当地遇袭 3 伤）；乌克兰国产 FP-7 与萨普桑弹道导弹的月产规模与后续可持续打击能力；摩尔多瓦与波兰周日坠落/越境无人机的最终归属鉴定。",
+      "confidence": "中高（泽连斯基声明、动用导弹型号、布良斯克州长证实卡拉切夫遇袭 3 伤，以及周日乌多地至少 12–13 死与邻国无人机事件，获 BBC、France 24、半岛电视台与纽约时报交叉印证；工厂实际损毁情况尚无独立影像核实）。",
+      "sources": [
+        {
+          "label": "BBC：泽连斯基赞扬乌军首次仅用国产弹道与巡航导弹打击俄罗斯",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "France 24：俄军空袭致乌克兰至少 12 死，邻国报告空域遭侵犯",
+          "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+        },
+        {
+          "label": "半岛电视台：俄军袭击在乌克兰全境造成至少 13 人死亡",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+        },
+        {
+          "label": "纽约时报：乌克兰称动用国产弹道导弹实施打击是里程碑",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "续报：孟加拉国局势",
+      "title": "哈西娜预计周一自印度陆路回国前夕孟加拉国爆发致命骚乱致 1 警员身亡，首席检察官警告入境即捕",
+      "facts": [
+        "回国前夜爆发致命骚乱与多地纵火：半岛电视台援引法新社与路透社报道，在前总理谢赫·哈西娜（Sheikh Hasina）预计周一（12 月 28 日）结束在印流亡、经印孟边境贝纳波尔（Benapole）口岸陆路回国前夕，孟加拉国周日爆发致命骚乱。警方称，被禁的人民联盟（Awami League）支持者在接壤印度的杰索尔（Jessore）地区投掷燃烧瓶并开枪，导致 1 名警员中弹身亡；在吉大港（Chittagong），支持者袭击警车致另一名警员重伤；迈门辛、苏纳姆甘杰与诺阿卡利等地亦发生砸车与纵火事件。",
+        "孟方警告入境即刻逮捕，哈西娜称不惧死刑令：卫报与半岛电视台报道，2024 年因大规模学生起义倒台并流亡印度的哈西娜目前在孟加拉国因反人类罪面临死刑判决。孟加拉国首席检察官阿米努尔·伊斯兰（Aminul Islam）周日在杰索尔警告，若任何涉案者在边境现身，将依法「立即逮捕」。哈西娜方面则坚称「死刑令吓不倒我」，执意推动周一归国。",
+        "印方边境挂横幅并承诺提供安保：半岛电视台报道，在边境另一侧的印度西孟加拉邦，沿 2 公里路段已挂起多幅欢迎哈西娜的大型横幅；西孟加拉邦首席部长苏文杜·阿迪卡里（Suvendu Adhikari）承诺为这位「备受尊敬」的领导人提供全面安保。与此同时，孟加拉国边防警卫队（BGB）已在贝纳波尔陆路口岸加设路障。"
+      ],
+      "readingA": "从「哈西娜借高风险归国重塑政治动员、倒逼内外表态」视角看，人民联盟被禁后长期处于被动，高调宣布经贝纳波尔陆路强行闯关并配合国内多地街头动员与印度地方高官的公开背书，意在向国内外展示其基层动员力未灭，并迫使孟加拉国当局在「边境强硬执法引发流血」与「妥协退让」之间陷入两难。",
+      "readingB": "从「孟加拉国国内安全失控与印孟关系进一步恶化」视角看，尚未入境即已造成警员遇害、多地纵火与对立示威，一旦哈西娜周一真的现身贝纳波尔口岸，极易在边境引发大规模流血冲突；而印度西孟加拉邦高官公开为背负孟方死刑判决的前领导人承诺护送与安保，也将令本已紧绷的达卡—新德里双边关系雪上加霜。",
+      "disagree": "核心分歧在于：哈西娜此番「周一陆路回国」究竟是孤注一掷的真实闯关行动，还是一场旨在重燃支持者士气、测试达卡政权底线并牵动印度介入的高烈度政治博弈？",
+      "synthesis": "昨日哈西娜归期刚从周六推迟至周一，今日前夜即出现警员遭枪杀的流血升级，双方在贝纳波尔口岸两侧已呈针锋相对之势。北京时间周一白天起，哈西娜是否真的抵达口岸、印方是否放行其过境以及孟方边防如何处置，将直接决定南亚这一危机是否演变为全面骚乱。",
+      "unknown": "哈西娜周一是否会如期现身贝纳波尔口岸并实际尝试越境；印度中央政府（新德里）对西孟加拉邦官员高调护送表态的正式立场；除警方通报外，周日冲突中示威者或平民是否有伤亡。",
+      "confidence": "高（杰索尔 1 名警员被枪杀、吉大港 1 名警员重伤、首席检察官伊斯兰「立即逮捕」警告、贝纳波尔口岸设障及西孟加拉邦欢迎横幅与安保表态，获半岛电视台、卫报与 France 24 交叉印证）。",
+      "sources": [
+        {
+          "label": "半岛电视台：哈西娜预计回国前夕，孟加拉国爆发致命骚乱",
+          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+        },
+        {
+          "label": "卫报：检察官警告，孟加拉国被黜总理哈西娜若周一归国将面临「立即」逮捕",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+        },
+        {
+          "label": "France 24：孟加拉国被黜总理哈西娜不顾死刑判决计划结束流亡回国",
+          "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：AI安全与密码学",
+      "title": "谷歌宣布为最新 Gemini 模型（Carbon、Neon 等）增设护栏，防止被用于削弱或破解主流密码学体系",
+      "facts": [
+        "谷歌更新最新模型增设密码学安全护栏：TechCrunch 报道，谷歌周日（12 月 27 日）宣布正采取措施更新其最新 Gemini 模型（从 Carbon 与 Neon 开始），防止模型被用于「破解广泛使用的密码学方案、削弱密码学底层的困难性假设，或以影响密码学的方式缩小计算复杂度类之间的差距」。",
+        "背景源于美政府预警、科技巨头联合声明及加密市场抛售：TechCrunch 指出，本月早些时候美国国家安全局（NSA）等政府机构发布措辞模糊的声明，呼吁科技公司与政府合作「迅速升级数字基础设施和网络安全能力」；随后亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 与甲骨文联合发声，称正「加速向后量子密码学过渡」。报道称，外界对风险严重程度的困惑与猜测曾引发比特币及其他加密货币大幅抛售，而担忧源头似乎来自 Anthropic 与 OpenAI 声称在部分加密机制中发现弱点的研究。",
+        "尽量降低误拒、但已引发「过度阉割」争议：谷歌强调，新护栏只会影响「有限数量的非常特定请求」，开发者与研究人员仍可正常使用 Gemini 将代码迁移至后量子密码学或使用密码学库加固软件，并承认初期可能出现部分「不必要的拒绝」，将持续优化以减少误报。不过 TechCrunch 指出，此前 Anthropic 因限制 Claude 用于 AI 研究而遭广泛批评，社交媒体上已有声音质疑谷歌正在走上同一条过度限制模型能力的道路。"
+      ],
+      "readingA": "从「负责任防范前沿 AI 击穿互联网安全底座」视角看，在 NSA 发出预警、九大科技巨头罕见联手推进后量子迁移且已有实验室报告加密弱点的背景下，对高阶数学/复杂度推导相关的密码学攻击请求加装护栏，属于审慎的风险缓释举措，能为全球金融与互联网基础设施争取向后量子密码迁移的缓冲时间。",
+      "readingB": "从「安全护栏可能误伤正当科研、且透明度不足」视角看，政府与大模型厂商迄今对真实加密威胁的细节语焉不详，已引发加密资产市场剧烈恐慌；如今谷歌效仿 Anthropic 直接在模型层封锁涉及密码学困难性假设与计算复杂度类的探索，既可能因误拒拖累防御性安全与学术研究，也难免让开发者担忧大厂正以「安全」为名收紧前沿推理能力的开放边界。",
+      "disagree": "核心分歧在于：针对最新 Gemini 模型增设密码学护栏，究竟是面对真实加密安全威胁的必要「刹车片」，还是在信息不透明背景下对科研与开发者自由的过度限制？",
+      "synthesis": "从 NSA 预警、九巨头联合推进后量子迁移，到 Anthropic 限制 AI 研究与谷歌为 Gemini Carbon/Neon 加装密码学护栏，2026 年底前沿 AI 能力与既有密码学体系的碰撞已从理论走向产品级限制。短期内，市场与安全社区最需要的是更清晰的技术披露——究竟哪些加密方案面临实质性 AI 辅助破解风险，以及迁移时间表有多紧迫。",
+      "unknown": "Anthropic 与 OpenAI 此前所称发现弱点的具体密码学算法与攻击成本细节；Gemini Carbon 与 Neon 在未加护栏前在密码学与计算复杂度任务上的实测能力边界；新护栏上线后在实际安全研究与开发场景中的误拒率。",
+      "confidence": "中高（谷歌周日声明、Carbon/Neon 型号、具体限制表述及此前 NSA 与九大科技巨头联合声明均见于 TechCrunch 报道；目前主要为单源科技媒体整合报道，尚未见独立学术界对相关密码学弱点的公开复现）。",
+      "sources": [
+        {
+          "label": "TechCrunch：谷歌称正增设护栏以防 Gemini 被用于削弱密码学",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "title": "Trump says China export controls bill will become law without his signature",
+      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC Top"
+    },
+    {
+      "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+      "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Serbia's student movement declares victory in presidential election",
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
+      "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "US builds up military presence near Cuba as speculation of strike mounts",
+      "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "outlet": "NPR"
+    },
+    {
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+      "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+      "outlet": "France 24"
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC Top"
+    },
+    {
+      "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+      "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Kremlin’s war against Ukraine spills across borders",
+      "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "Russian attacks kill at least 13 across Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Hasina faces arrest threat from Bangladeshi government",
+      "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "outlet": "NYT Tech"
+    },
+    {
+      "title": "China completes U.S. trade barrier probes, holds back findings",
+      "url": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC Top"
+    },
+    {
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "outlet": "CNBC World"
+    },
+    {
+      "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+      "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+      "outlet": "NYT World"
+    },
+    {
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC World"
+    },
+    {
+      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "outlet": "FT"
+    },
+    {
+      "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+      "outlet": "FT"
+    }
+  ]
+}
