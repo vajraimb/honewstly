@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-29",
+  "title": "早间简报",
+  "windowNote": "自上一期（北京时间 12/28 约 08:05，即 UTC 12/28 00:05）至本期（12/29 约 08:10，UTC 12/29 00:10），约 24 小时，覆盖欧美周一及亚太周二早间（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。共抓取 20 个英文主流及科技 RSS 源（18 个成功，CNBC 2 源返回 403）、按链接去重后得 230 条头条，并交叉核验 BBC、卫报、半岛电视台、France 24、DW、NPR、TechCrunch、The Verge、Ars Technica、台北时报与 Taiwan News 等报道，以下索引精选 72 条。本期重大突发密集：美军 F-35 战机空袭哈瓦那港设施且古巴宣布断交、特朗普在芯片法案风波中称「台湾是中国一部分」遭台北严词驳斥、新加坡全球率先刑事起诉 Megaspeed 涉 1.62 亿美元英伟达芯片走私案、哈西娜陆路返孟遭拒并誓言再试、普京罕见致歉俄军 Kh-101 导弹越境芬兰同时俄军空袭乌多地致 8 死、施普林格·自然遭网攻瘫痪五天，以及伊朗斥美方泄露高层促谈信系「下一次攻击前的造势」，不属清淡日。",
+  "thinDay": false,
+  "vsYesterday": "续报：美古局势线——昨日仅报美军在古巴周边集结演训与两党议员警告；本期升级为 1961 年猪湾事件以来美军最直接打击，4 架 F-35 空袭哈瓦那港设施与海军船厂致 1 伤，古巴正式断交并停飞遣返航班，多家航司停飞，特朗普放话「可能走到底」，但专家普遍质疑其无人机威胁说。孟加拉国/哈西娜线——昨日报其回国前夜爆发致命骚乱；本期哈西娜现身印孟陆路边境口岸遭孟方锁门加集装箱拦阻、誓言再试，孟方重申入境即执行死刑，新德里外交押注承压。俄乌与北欧安全线——继 12/27 报芬兰击落疑似俄巡航导弹后，本期普京罕见主动致电芬兰总统斯图布认责并致歉，确认系 Kh-101 导弹因技术故障越境；同日俄军空袭致乌至少 8 死、基辅停电，乌军则出动近 200 架无人机反击俄境内多地。新话题：特朗普在涉华芯片法案风波中接连在私下短信与公开贴文称「台湾是中国一部分」，台外事部门严词驳斥并警告损害美台 AI 供应链合作，纽约时报称或暗示重大政策转向；新加坡成为全球首个刑事起诉 Megaspeed 的国家，控其串谋非法转移价值约 1.62 亿美元的 576 台英伟达芯片服务器；全球学术出版巨头施普林格·自然（Springer Nature）自 12/24 遭网攻已瘫痪五天，论文查阅与同行评审全线停摆；伊朗证实收到美副总统万斯与财长贝森特 12/5 促谈信息但斥美方泄露系「下一次攻击前的认知战造势」，并借美袭古巴抨击美方藐视国际法。另，泰国最高法院暂停 25 名涉舞弊参议员职务、德国 2026 年武器出口创历史新高、日本处决相模原福利院 19 死案凶手、尼日利亚西北部选前集会枪击致至少 21 死、美国加州锡克教寺庙「针对性」枪击致 1 死 5 伤、印度多家银行遭网攻及克什米尔暴雪致 9 死等列入索引；跳过昨日已报且无重大新增的塞尔维亚大选初步胜选、黎巴嫩真主党证实阿布·伊萨身亡及谷歌 Gemini 密码学护栏等旧簇。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：美古军事冲突",
+      "title": "美军 F-35 空袭哈瓦那港军事设施与船厂，古巴宣布与美断交；特朗普称「尚未结束」，专家质疑无人机威胁说",
+      "facts": [
+        "美军发动 1961 年猪湾事件以来最直接打击：BBC 与卫报报道，美东时间周一（12 月 28 日）凌晨 2 时（UTC 07:00），美国南方司令部出动 4 架 F-35 战机对古巴首都哈瓦那港的军事设施及海军船厂发动空袭；特朗普向福克斯新闻称美军投下 32 枚炸弹并「全部命中目标」，国防部长赫格塞思称打击摧毁了古巴「秘密研发与测试」的空中和海上攻击无人机项目。",
+        "古巴断交、航班停飞与特朗普再发警告：古巴总统迪亚斯-卡内尔称此次空袭「有限但完全毫无正当性」、造成 1 人受伤，称古巴将尽一切努力避免军事升级，同时指责美方企图「消灭」古巴人民；半岛电视台报道，古巴外长罗德里格斯宣布古巴正式断绝与美国的外交关系并暂停遣返移民航班，多家主要航空公司停飞赴古航线。特朗普周一晚些时候称美方「可能走到底」「如果我们得不到正确答案，我们就还没有结束」「古巴将获得自由」。",
+        "全球多国谴责与无人机威胁说遭质疑：卫报、NPR 与半岛电视台报道，多国领导人谴责美方单边动武，澳大利亚总理阿尔巴尼斯明确表示不支持美军空袭，英国表示「关切」但未予谴责，美国国会多名议员迅速批评白宫未经授权动武，多地爆发反美示威。针对特朗普在 Truth Social 发布古巴无人机照片并称其构成「直接威胁」、国家情报总监克莱顿称其「改变地区威胁格局」的说法，前美国国防威胁降低局战略主任、现大西洋理事会专家鲍勃·彼得斯向 BBC 表示，照片中的无人机近似粗糙版伊朗「沙希德」无人机，技术相对落后，对美国本土构成的实际威胁「微乎其微」。"
+      ],
+      "readingA": "从「门罗主义回归与先发制人遏制」视角看，白宫将古巴距离佛罗里达仅 90 英里、且附近分布包括南方司令部总部在内多处美军要地视为不可容忍的安全红线；在过去一年相继对委内瑞拉和伊朗采取强硬军事行动后，有限精确打击既能清除潜在无人机/导弹节点，也能向哈瓦那施压迫其让步或促成政权更迭，同时向西半球释放强硬威慑信号。",
+      "readingB": "从「单边越权与借口存疑的危险升级」视角看，美方公布的无人机证据被多位独立防务专家与媒体视觉分析质疑不足以构成迫在眉睫的本土威胁，空袭绕过国会授权且违反国际法动武原则；此举不仅令美古彻底断交、切断移民遣返合作，还引发拉美与欧洲盟友广泛疏离，而特朗普「尚未结束」的表态让华盛顿陷入缺乏清晰收场路径的新一轮政权更迭冒险。",
+      "disagree": "核心分歧在于：此次空袭究竟是消除家门口新兴无人机/导弹威胁的有限精准威慑，还是以站不住脚的安全借口发动、意在推翻古巴政权并破坏国际法与美国国会战争权的危险升级？",
+      "synthesis": "美军自 1961 年以来首次直接空袭古巴本土，标志着美古关系跌入冷战后最低谷，并迅速冲击加勒比航运、移民遣返与西方盟友共识。古巴军力薄弱且表态避免升级，短期内全面对称报复概率较低，但后续走向完全取决于白宫是否继续升级打击或寻找谈判对象，以及美国新国会会否就战争权展开实质性反制。",
+      "unknown": "哈瓦那港遭袭设施内究竟存放何种具体型号的无人机或导弹及其真实射程；美方所谓「正确答案」或推动古巴领导层流亡的具体条件；美军是否会发动第二轮空袭；美国国会两党会否提出并推进限制对古动武的《战争权力决议》。",
+      "confidence": "高（空袭时间、目标、古巴伤亡与断交、特朗普与赫格塞思表态、多国反应及防务专家评估均获 BBC、卫报、半岛电视台、France 24 与 NPR 交叉印证；具体武器来源与美方后续军事计划仍待核实）。",
+      "sources": [
+        {
+          "label": "BBC：美军为何空袭古巴以及目前已知情况",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：多国谴责空袭之际，特朗普称美方「可能走到底」",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "label": "BBC：特朗普称古巴无人机与武器构成威胁——分析人士怎么看",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "半岛电视台：「卑鄙袭击」——古巴宣布与美国断交",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：台海与对台政策",
+      "title": "特朗普在芯片法案风波中称「台湾是中国一部分」，台外事部门严词驳斥，美媒指其或暗示重大政策转向",
+      "facts": [
+        "特朗普在私下短信与公开贴文中接连将台湾归为中国：台北时报与 Taiwan News 综合 Axios 报道，特朗普在圣诞假期发给国会共和党人的短信中反对收紧对华芯片出口法案，称「记住，制造全球几乎所有芯片的台湾就是中国」，并称「无论你喜不喜欢，所有人都认为台湾是中国的一部分」。周日晚些时候，他在社交媒体贴文中再次写道「记住，几乎所有芯片都产自中国（台湾！）」。",
+        "台外事部门迅速驳斥并强调 AI 供应链合作受损：台湾外事部门周一发表声明重申台湾绝非中华人民共和国一部分、两岸互不隶属，直言「台湾就是台湾，『台湾制造』就是字面意思」。声明指出，相关错误言论无助于台美共同维护全球人工智能供应链安全，并强调台湾近期通过关税谈判与投资备忘录持续扩大对美投资、协助美国再工业化。",
+        "触及美国数十年「一中政策」核心表述：Taiwan News 与纽约时报报道指出，美国长期奉行的「一个中国政策」仅「认知」（acknowledge）而非「背书」（endorse）中方关于台湾属于中国的立场；纽约时报刊文称，特朗普的最新言论暗示美国对台政策可能出现重大转向，而 NPR 周一另援引民调指出，厌战情绪上升正令美国民众在台海冲突中出兵协防台湾的意愿下降。"
+      ],
+      "readingA": "从「交易型总统口无遮拦而非正式改政策」视角看，特朗普是在猛烈抨击国会 331-0 通过的芯片出口管制法案、试图吓阻共和党议员并安抚北京时顺口抛出的夸张修辞，未必代表国务院或五角大楼已正式修改《与台湾关系法》及「六项保证」下的对台政策框架；台北迅速表态并绑定美台 AI 供应链投资，正是为了把议题拉回务实经贸合作。",
+      "readingB": "从「战略模糊被主动掏空、台海威慑受损」视角看，美国总统在私下短信和公开社媒中接连两次明确将台湾称作「中国」，实质上突破了美方数十年来只「认知」不「承认」中方主权主张的红线；结合他同日警告芯片法案将令中国攻台「不可避免」，这种表态极易被北京解读为华盛顿协防意愿动摇，显著放大印太盟友与台湾的安全焦虑。",
+      "disagree": "核心分歧在于：特朗普称「台湾是中国一部分」究竟是围绕芯片法案对内施压、对外降温的即兴政治修辞，还是美国对台政策从「战略模糊」滑向「战略退缩」的实质信号？",
+      "synthesis": "即便白宫与国务院尚未发布正式政策变更文件，美国总统本人反复在公开与半公开场合背离「认知而非背书」的传统口径，本身就已在台北、北京和印太盟友之间产生外溢效应。短期内，美方官僚体系会否出面「灭火」重申既有对台政策，以及台北如何在对美半导体投资与安全承诺之间争取更明确保障，将成为关键风向标。",
+      "unknown": "白宫或美国国务院是否会就特朗普「台湾是中国一部分」的表述发表澄清声明；国会共和党对华鹰派会否就此公开反驳特朗普；北京方面是否会借此在外交或军事层面测试美方底线。",
+      "confidence": "高（特朗普公开社媒原文「China (Taiwan!)」、台外事部门正式声明及 Axios 披露的短信引文获台北时报、Taiwan News 与纽约时报交叉报道；短信全文未由白宫官方公布）。",
+      "sources": [
+        {
+          "label": "台北时报：台外事部门驳斥特朗普称台湾属于中国",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870251"
+        },
+        {
+          "label": "Taiwan News：台湾驳斥特朗普关于台湾是中国一部分的说法",
+          "url": "https://www.taiwannews.com.tw/news/6493649"
+        },
+        {
+          "label": "纽约时报：台湾驳斥特朗普称该岛属于中国（标题索引）",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+        },
+        {
+          "label": "纽约时报：特朗普涉台言论暗示重大政策变化（标题索引）",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新话题：AI芯片走私",
+      "title": "新加坡刑事起诉 Megaspeed 涉非法转移 576 台英伟达芯片服务器（约 1.62 亿美元），成全球首例",
+      "facts": [
+        "全球首宗针对 Megaspeed 的刑事起诉：BBC、NPR、卫报与 TechCrunch 报道，新加坡周一（12 月 28 日）正式对处于英伟达丑闻风口浪尖的新加坡科技公司 Megaspeed 提起两项刑事指控，使其成为全球首个起诉该公司的国家。",
+        "涉案金额约 1.62 亿美元、指向多层转运网络：法庭文件与新加坡警方信息显示，Megaspeed 被控依据反腐败与犯罪所得相关法律，于 2024 年与新加坡科技公司 Aperia International 串谋，非法转移 576 台搭载英伟达 AI 芯片的计算机服务器（总价值约 1.62 亿美元 / 1.26 亿英镑）至另一家在新加坡注册的公司 Superphi；Superphi 已于今年 11 月遭新加坡起诉，而美国政府指控 Aperia 将芯片转运至中国。",
+        "英伟达丑闻与美中芯片执法风暴延续：BBC 与 TechCrunch 指出，Megaspeed 自 2025 年初起就因涉嫌虚假申报服务器采购在新加坡接受调查，并于今年 10 月因英伟达 CEO 黄仁勋被曝曾与 Megaspeed 前高管 Alice Huang（美方情报机构指认其为疑似中国间谍，中方予以否认）有染而震惊科技界。该丑闻一度导致黄仁勋上月短暂离职 11 天，在其复职后美国商务部已将 Megaspeed 列入贸易黑名单，美国目前仍在就其是否违反美国出口管制展开调查。"
+      ],
+      "readingA": "从「新加坡维护金融与贸易枢纽信誉、堵死转运灰产」视角看，新加坡此前屡被美方点名为高端 AI 芯片流向中国的转口节点，此次率先动用本国反腐与犯罪所得法对 Megaspeed、Superphi 等整条链条提起刑事检控，既是向华盛顿证明其具备独立严格执法能力、避免自身遭美方二级制裁，也标志着全球对 AI 算力走私的打击从行政黑名单迈向刑事追责阶段。",
+      "readingB": "从「地缘政治合规外溢与英伟达治理阴影难消」视角看，新加坡指控的是虚假申报与犯罪所得转移而非直接执行美国出口管制，但时间点恰逢美国国会全票通过《2026年出口管制现代化法案》并严查英伟达供应链之际；这表明围绕高端 GPU 跨境流通的法律风险正急剧升级，即便黄仁勋已官复原职，英伟达的渠道审计与合规压力仍远未落幕。",
+      "disagree": "核心分歧在于：新加坡率先起诉 Megaspeed，究竟意味着东南亚芯片转口漏洞开始被有效封堵，还是仅揭开了跨国空壳公司多层倒卖高端 AI 算力网络的冰山一角？",
+      "synthesis": "1.62 亿美元、576 台英伟达服务器的刑事案件落地，将此前停留在情报传闻与行政拉黑层面的 AI 芯片走私案推入公开司法程序。随着美国调查继续推进以及新加坡庭审逐步披露证据，更多上游分销商、云租赁中介乃至芯片厂商自身的客户尽职调查责任都可能被推上台面。",
+      "unknown": "Megaspeed 及其高管是否认罪以及案件后续开庭时间表；这 576 台服务器的最终物理去向是否已被司法文件确认流向中国；美国司法部或商务部是否会在近期对 Megaspeed 或 Aperia 提出平行刑事指控。",
+      "confidence": "高（指控罪名性质、576 台服务器与 1.62 亿美元估值、Aperia 与 Superphi 涉案关系及背景时间线均获 BBC、TechCrunch、NPR 与卫报交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：新加坡成为全球首个在英伟达芯片丑闻中起诉 Megaspeed 的国家",
+          "url": "https://www.bbc.co.uk/news/articles/c27vvv78p5l1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "TechCrunch：Megaspeed 如今在新加坡面临刑事指控",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        },
+        {
+          "label": "卫报：新加坡就涉英伟达 AI 芯片走私案起诉 Megaspeed",
+          "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-nvidia-ai-chip-smuggling"
+        },
+        {
+          "label": "NPR：新加坡因涉嫌非法转移英伟达 AI 芯片起诉 Megaspeed",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-5659496/singapore-charges-megaspeed-nvidia-ai-chips"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：孟加拉国局势",
+      "title": "流亡前总理哈西娜经印孟陆路边境回国遭拒，誓言再次尝试，印度对孟外交押注面临严峻考验",
+      "facts": [
+        "现身印孟边境受阻、两年多来首次公开露面：BBC、卫报与 DW 报道，79 岁的孟加拉国流亡前总理谢赫·哈西娜周一（12 月 28 日）现身印度西孟加拉邦佩特拉波尔—贝纳波尔（Petrapole-Benapole）陆路边境口岸，这是她自 2024 年 8 月因大规模抗议辞职流亡印度以来首次公开露面。但孟方在口岸用重锁链锁住大门并以集装箱阻挡通道，拒绝其入境。",
+        "哈西娜誓言再试，孟方重申入境即执行死刑：哈西娜在印方一侧两次向媒体喊话「为什么不让我进入自己的国家」，否认 2025 年 11 月孟加拉国国际罪行法庭判处其死刑的合法性（该案涉 2024 年镇压抗议，联合国估计约 1,400 人丧生），称自己从未收到案件文件并誓言再次尝试回国。同日，国际罪行法庭首席检察官阿米努尔·伊斯兰向路透社表示，只要哈西娜踏入孟加拉国境内，当局就将「执行其死刑判决」。",
+        "印孟关系重启进程再受冲击：BBC 驻印度记者分析指出，就在新德里与达卡刚出现关系缓和与重启迹象之际，哈西娜在印度境内边境口岸大张旗鼓召开记者会并将原本涉及引渡与司法问责的议题演变为高调政治秀，令印度再度陷入尴尬——孟方强烈不满印方允许其公开政治活动，而印方在庇护老盟友与修复对孟关系之间进退维谷。"
+      ],
+      "readingA": "从「孟加拉国当局稳控局势、化解国内爆发风险」视角看，哈西娜高调闯关意在动员人民联盟残余支持者制造政治危机，昨日杰索尔与吉大港已出现警员死伤的流血冲突；达卡果断封锁口岸拒其入境，虽看似与「入境即逮捕处决」的强硬表态略有温差，实则避免了将其逮捕或处决可能触发的全国性大规模骚乱，保住了短期治安稳定。",
+      "readingB": "从「双边外交裂痕加深与司法威信受损」视角看，孟方此前一再要求印度引渡哈西娜，如今人已走到边境却被集装箱挡在门外，暴露出达卡当局对国内安全承压的忌惮；而新德里任由流亡前政要赴边境发表政治讲话，不仅重创刚有起色的印孟外交修复，也让哈西娜得以在国际镜头前重新塑造「被迫害流亡者」叙事。",
+      "disagree": "核心分歧在于：达卡将哈西娜挡在边境之外，究竟是防止国内陷入更严重流血动荡的理性止损，还是暴露了现政权既不敢真正接手执行死刑、又无力阻止哈西娜借印度舞台持续搅局的政治脆弱？",
+      "synthesis": "哈西娜「闯关回国」虽未能跨过国境线，却成功打破两年多来的沉寂，将孟加拉国内部清算分歧与印孟结构性摩擦同时推回聚光灯下。她已放话将「再次尝试」，这意味着新德里是否会收紧对她在印政治活动的限制，以及达卡能否平息边境和地方警民冲突，将直接决定南亚这对邻国 2027 年初的稳定度。",
+      "unknown": "印度政府在哈西娜前往佩特拉波尔口岸前是否知情或默许，后续会否限制其公开露面与媒体接触；孟加拉国国内人民联盟支持者会否发起新一轮抗议或暴力活动；孟方会否就此次边境事件向印度提出正式外交抗议。",
+      "confidence": "高（边境封锁细节、哈西娜现场表态、首席检察官路透社回应及印孟关系评估均获 BBC、卫报、DW 与半岛电视台交叉报道）。",
+      "sources": [
+        {
+          "label": "BBC：流亡前总理哈西娜回国失败后誓言再次尝试",
+          "url": "https://www.bbc.co.uk/news/articles/cp91167505l1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "BBC：哈西娜受挫的返乡记考验印度对孟加拉国的押注",
+          "url": "https://www.bbc.co.uk/news/articles/c1l996j94213o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：被罢免总理谢赫·哈西娜遭拒绝入境孟加拉国",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        },
+        {
+          "label": "DW：被罢免总理谢赫·哈西娜未能越境进入孟加拉国",
+          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-75313942?maca=en-rss-en-top-1022-rdf"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：俄乌战事与北欧安全",
+      "title": "普京罕见致电芬兰总统承认俄军 Kh-101 巡航导弹因「故障」越境并致歉，俄军再袭乌多地致 8 死、基辅停电",
+      "facts": [
+        "普京主动致电芬兰总统认责并致歉：BBC、DW、France 24 与半岛电视台报道，俄罗斯总统普京周一（12 月 28 日）主动致电芬兰总统亚历山大·斯图布，正式承认俄方对 12 月 23 日一枚俄军 Kh-101 空射巡航导弹闯入芬兰领空并被芬军击落一事负有「责任」。普京称事件系「技术故障」所致且「非故意」，承诺展开彻底调查并竭尽所能防止重演；斯图布在记者会上表示普京已就此事「道歉」，并称俄方作出此类道歉「相当罕见」。",
+        "普京亲口确认导弹规格但强调无核弹头：普京向俄罗斯国家电视台「俄罗斯 24」证实，被击落的是一枚射程达 2,800 公里、携带 400 公斤常规弹头的 Kh-101 巡航导弹，并特意补充称「众所周知该导弹也可搭载特种（核）弹头，但此次绝无此类情况」。芬兰总统府称，斯图布在通话中要求俄方提供事件完整经过并与芬方调查合作。",
+        "俄乌战场火力未歇、假期停火再成泡影：半岛电视台与 France 24 报道，周一俄军空袭再致乌克兰至少 8 名平民死亡（含哈尔科夫州巴尔文科韦无人机袭民用车辆致 4 死、扎波罗热州民宅遇袭致 3 死、日托米尔州交通设施遇袭致 1 死）并造成基辅部分地区停电；泽连斯基警告情报显示俄军本周正筹备「新一轮大规模打击」，斥其「公然嘲弄外交」。与此同时，俄国防部称防空部队一夜击落 198 架乌军无人机，顿河畔罗斯托夫与斯塔夫罗波尔边疆区共 9 人受伤，斯摩棱斯克一处工业设施受损。"
+      ],
+      "readingA": "从「莫斯科极力避免与北约直接擦枪走火」视角看，芬兰作为 2023 年新入约的北约前线国家、击落一枚可携核弹头的俄军远程巡航导弹极具触发北约集体防卫磋商的风险；普京打破常规主动致电道歉并承诺调查，说明克里姆林宫在俄乌战事高强度消耗之下，仍刻意划清对乌作战与同北约正面冲突的红线。",
+      "readingB": "从「核威慑暗示与对乌持续高压并行」视角看，普京虽口头道歉，但在国家电视台受访时特意点明 Kh-101「射程 2,800 公里、可搭载特种弹头」，本身就是面向北欧与欧洲的隐晦核威慑提醒；而俄军同日继续炸死乌克兰平民并被指酝酿新一轮大规模空袭，说明莫斯科对芬兰的「姿态性降温」丝毫未改变其对乌战场的升级节奏。",
+      "disagree": "核心分歧在于：普京罕见向芬兰致歉，究竟体现了俄方对与北约发生直接军事摩擦的真实忌惮，还是在维持对乌高强度打击的同时以最低外交成本安抚北欧的战术操作？",
+      "synthesis": "俄军远程打击武器频繁擦边或闯入北约领空，已使欧洲东翼与北欧防空常态化承压。普京此次罕见认错暂时化解了芬俄之间的急性外交危机，但只要俄乌双方互袭纵深目标（俄用 Kh-101 导弹、乌用近 200 架远程无人机）的烈度不减，所谓「技术故障」外溢至北约领空的风险就只会反复出现。",
+      "unknown": "俄方是否会向芬兰提交实质性的技术故障调查数据；泽连斯基所称俄军本周筹备的「新一轮大规模打击」是否会落地，以及原计划中的年末假期停火是否还有重启可能。",
+      "confidence": "高（普京与斯图布通话内容、Kh-101 导弹确认与俄乌双方当日伤亡/战报均获 BBC、半岛电视台、DW 与 France 24 交叉印证；双方关于前次圣诞停火谁先违约的指控互有出入）。",
+      "sources": [
+        {
+          "label": "BBC：普京承认俄军巡航导弹闯入芬兰领空",
+          "url": "https://www.bbc.co.uk/news/articles/cp266n0dnp4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "半岛电视台：普京证实导弹闯入芬兰之际，俄军空袭在乌克兰致 8 人遇难",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+        },
+        {
+          "label": "France 24：普京将俄导弹闯入芬兰归咎于「故障」并承担「责任」",
+          "url": "https://www.france24.com/en/europe/20261228-putin-blames-malfunction-accepts-responsibility-for-russian-missile-incursion-into-finland"
+        },
+        {
+          "label": "DW：普京就俄军导弹越境向芬兰「致歉」",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-75325780?maca=en-rss-en-top-1022-rdf"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：科研出版网络安全",
+      "title": "施普林格·自然（Springer Nature）遭网络攻击瘫痪五天，论文检索、投稿与同行评审全线中断",
+      "facts": [
+        "《自然》等核心科研平台自平安夜起停摆五天：The Verge 与 Ars Technica 报道，全球最大科学出版机构之一施普林格·自然（Springer Nature）自 12 月 24 日检测到网络攻击以来，旗下《自然》（Nature）、Springer 以及开放获取平台 BioMed Central 等网站已连续瘫痪多日，截至周一（12 月 28 日）已进入第五天仍未全面恢复。",
+        "波及投稿、同行评审与媒体禁运系统：Ars Technica 指出，该公司在 LinkedIn 发布声明称正与外部网络安全专家紧急排查事件范围，并出于安全原因「主动暂停了部分系统」。但实际受影响范围涵盖几乎所有对外网页服务——不仅全球科研人员无法在线查阅文献，论文投稿系统、同行评审流程以及面向科技媒体的论文禁运提前阅览平台也一并中断。",
+        "尚无明确恢复时间表与攻击归因：The Verge 援引该公司表示计划「分阶段恢复平台上线」，但截至发稿尚未公布具体的系统恢复时间表、攻击者身份，也未说明是否存在作者、审稿人或订阅机构数据泄露。"
+      ],
+      "readingA": "从「主动断网止损、防范勒索软件横向扩散」视角看，大型出版商在圣诞假期遭遇网络入侵后第一时间主动下线核心 Web 与投稿系统，并引入外部安全团队全面排查，虽然造成了长达数天的学术检索不便，但相比仓促上线导致勒索软件加密数据库或大规模泄露未发表手稿，这种保守隔离策略是标准的危机响应。",
+      "readingB": "从「全球科研知识基础设施过度集中与透明度不足」视角看，施普林格·自然一家停摆就令全球数百万研究者在年末冲刺期无法访问《自然》等顶刊、卡死同行评审并中断科学新闻通道，暴露出高度垄断的商业学术出版体系在单点故障与网络安全防护上的脆弱性；而长达五天仅靠简短社媒声明回应、缺乏时间表与数据泄露通报，也加剧了学术界对未公开手稿安全的担忧。",
+      "disagree": "核心分歧在于：长达五天的全线停摆，究竟是大型机构面对高危网络攻击时稳妥负责的隔离处置，还是商业学术出版巨头在安全韧性与危机透明度上的严重失职？",
+      "synthesis": "作为承载全球顶尖科研成果发布与同行评审的关键枢纽，施普林格·自然此次跨圣诞假期的长时间宕机，再次凸显了科研基础设施（包括高校、期刊库与审稿系统）已成为网络攻击的高价值目标。随着各平台分阶段恢复，学术界与出版业更关注的是未发表论文手稿、审稿人匿名信息是否遭到窃取或勒索。",
+      "unknown": "此次网络攻击的具体类型（是否为勒索软件或数据窃取）及幕后组织；作者与审稿人数据或未发表手稿是否外泄；Nature、Springer 与 BioMed Central 各项服务的具体恢复上线时间表。",
+      "confidence": "高（12 月 24 日事发时间、瘫痪范围、公司 LinkedIn 声明及分阶段恢复意向获 The Verge、Ars Technica 与 Bleeping Computer 交叉报道；攻击细节与数据泄露情况官方尚未披露）。",
+      "sources": [
+        {
+          "label": "The Verge：施普林格·自然遭网络攻击后网站已离线数日",
+          "url": "https://www.theverge.com/news/850763/springer-nature-cyberattack-outage"
+        },
+        {
+          "label": "Ars Technica：大型科学出版商因网络安全事件宕机五天",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：美伊博弈",
+      "title": "伊朗驳斥泄露的万斯与贝森特促谈信函，斥其为「下一次攻击前的认知战造势」并抨击美袭古巴",
+      "facts": [
+        "美方泄露 12 月 5 日高层促谈信函：卫报外交主编帕特里克·温图尔报道，美国媒体近日获知，美国副总统万斯（JD Vance）与财政部长贝森特（Scott Bessent）曾于 12 月 5 日通过多渠道向伊朗领导层发出书面信息，提议在数日内绕开巴基斯坦、卡塔尔等斡旋方直接对话，称当前僵局对双方均无益处，并称旨在「避免升级」；信息末尾甚至附上一个供伊方联系的 WhatsApp 号码。但该提议未承诺满足伊朗解除制裁和结束石油封锁的核心诉求。",
+        "伊朗证实收到信息但斥泄露为「认知战」：伊朗外交部发言人巴加埃（Esmail Baghaei）周一在例行记者会上证实确曾收到该沟通，但强调其仅是「一条信息而非正式信函」，且伊朗已回复重申既往谈判前提条件。德黑兰方面将美方把三周前的旧信泄露给媒体定性为「旨在为再次攻击伊朗铺路的宣传」与「美国认知战的一部分」。",
+        "借美军空袭古巴抨击华盛顿藐视国际法：巴加埃在记者会上将当天美军空袭古巴与今年美以对伊朗发动的军事行动相提并论，称「对古巴发动军事侵略毫无理由和依据，正如对伊朗发动军事侵略毫无依据一样」，批美方一再践踏规范武力使用的国际法；此外，卫报提到美财长贝森特上周刚在海湖庄园会见以色列总理加迪·艾森科特（Gadi Eisenkot），进一步加深德黑兰对美以协调下一步行动的戒心。"
+      ],
+      "readingA": "从「华盛顿极限施压下留出外交出口」视角看，万斯与贝森特在经济封锁和军事威慑背景下绕开中间人主动递出直连渠道，并向媒体释放「美方曾试图避免升级但遭伊朗冷遇」的信号，既是在测试承受严重经济压力的德黑兰是否愿意让步，也是在为后续可能的强硬选项预先争取国内与国际舆论正当性。",
+      "readingB": "从「缺乏诚意的单边诱降与动武前奏」视角看，美方在不承诺松绑制裁与石油封锁的前提下要求直接对话，甚至只留一个 WhatsApp 号码，在伊朗眼中既缺乏外交严肃性、又毫无妥协诚意；而在美军刚刚单边空袭古巴、贝森特又刚会见以方高层的敏感时刻突然泄露旧信，更像是把「谈判破裂」的责任提前甩给伊朗、为新一轮军事打击做舆论铺垫。",
+      "disagree": "核心分歧在于：白宫高层发出并泄露促谈信息，究竟是一次旨在避免中东战火再燃的务实试探，还是以「伊方拒谈」为由头、为美以再次动武铺路的舆论公关？",
+      "synthesis": "美军突袭古巴的冲击波正迅速传导至中东：对德黑兰而言，华盛顿在拉美展示的单边动武意愿直接削弱了任何非正式外交试探的可信度。短期内，美伊双方在「先解封还是先让步」的核心死结上毫无松动迹象，而美以高层近期互动及旧信外泄，预示 2027 年初波斯湾与美伊对抗仍处于高危窗口。",
+      "unknown": "伊朗回复重申的具体谈判条件清单；美以高层在海湖庄园会晤中是否就对伊新行动达成共识；关于俄罗斯和伊朗曾向古巴提供攻击无人机的报道是否会引发美方对伊追加打击或制裁。",
+      "confidence": "中高（美方 12 月 5 日信函泄露细节、伊朗外交部发言人巴加埃周一记者会回应及美以高层会晤照片获卫报外交主编详细报道，但目前主要依赖单一主流英媒与美媒简报，信函全文未公开）。",
+      "sources": [
+        {
+          "label": "卫报：伊朗驳斥泄露的美方会谈提案，称其为「下一次攻击前的公关造势」",
+          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-leaked-us-talks-proposal-as-spin-before-another-attack"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "outlet": "NYT"
+    },
+    {
+      "title": "What to Know About the U.S. Military Strikes on Cuba",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "World reacts to US strikes on Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "outlet": "Wired"
+    },
+    {
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Thousands rally in Europe against US strikes on Cuba",
+      "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "outlet": "France 24"
+    },
+    {
+      "title": "US launches long-threatened attack on Cuban military targets",
+      "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+      "outlet": "France 24"
+    },
+    {
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Putin &apos;apologizes&apos; to Finland for Russian missile incursion",
+      "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+      "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "outlet": "Ars Technica"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "A.I. Images Have Destroyed the Social Institution of Photography",
+      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+      "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "Can Africa build its own humanoid robots?",
+      "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "outlet": "Ars Technica"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+      "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "British couple imprisoned in Iran plead for international help",
+      "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+      "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+      "outlet": "NYT"
+    },
+    {
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+      "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Germany news: Arms exports hit record high in 2026",
+      "url": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Extreme snowfall kills at least nine in Kashmir region",
+      "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "MOFA rejects Trump claim Taiwan is China",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870251",
+      "outlet": "Taipei Times"
+    },
+    {
+      "title": "Taiwan rejects Trump's claim that it is part of China",
+      "url": "https://www.taiwannews.com.tw/news/6493649",
+      "outlet": "Taiwan News"
+    }
+  ]
+}
