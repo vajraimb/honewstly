@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-30",
+  "title": "早间简报",
+  "windowNote": "自上一期（北京时间 12/29 约 08:10，即 UTC 12/29 00:10）至本期（12/30 约 08:05，UTC 12/30 00:05），约 24 小时，覆盖欧美周二及亚太周三早间（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。共抓取 20 个英文主流及科技 RSS 源（20 个全部返回成功，其中 19 个含窗口内更新）、按链接去重后得 252 条头条，并交叉核验 BBC、卫报、半岛电视台、France 24、DW、NPR、纽约时报、CBS、ABC、TechCrunch、The Verge 与 Ars Technica 等报道，以下索引精选 75 条。本期重大突发与科技 AI 事件高度密集：美军袭古在联合国安理会陷入孤立且 Polymarket 曝战前 61 个新账号精准下注、谷歌 Gemini 4 Hydrogen/Carbon 两款前沿模型代码遭黑客利用员工凭证窃取、Anthropic 紧急叫停悄然扫描用户桌面的 Umber Finch 测试、Meta 首席 AI 官闭门录音曝光且五大 AI 掌门人将于 2 月赴国会作证、加沙死亡人数突破 75,000、美联邦法官裁定 Truth Social 向华尔街收费提前推送总统贴文或违宪，以及蒙古国为 11 岁美籍男童举行第十世哲布尊丹巴呼图克图坐床大典引北京警告，不属清淡日。",
+  "thinDay": false,
+  "vsYesterday": "续报：美古局势线——昨日报美军 F-35 空袭哈瓦那港、古巴宣布断交；本期发酵至联合国安理会紧急会议，中俄英法四个常任理事国齐批或表保留、美国陷入孤立，巴西/加拿大/墨西哥联合谴责，美民主党推动下周国会《战争权力决议》表决，同时分析机构曝出空袭前数小时 Polymarket 有 61 个新账号精准下注引发内幕交易质疑。新话题：谷歌披露黑客在圣诞期间利用员工凭证攻破测试环境，窃取 Gemini 4 Hydrogen 与 4 Carbon 两款最新 AI 模型代码；Anthropic 遭独立研究员曝光后紧急叫停悄然扫描用户电脑数据的 Claude Desktop「Umber Finch」反欺诈测试并删除数据；Meta 首席 AI 官亚历山大·王闭门活动辱骂人类并预言「人类不再工作」的录音曝光引发争议，同日美众议院宣布马斯克、扎克伯格、奥特曼、阿莫代伊与皮查伊将于 2 月 9 日赴国会就 AI 安全作证；加沙巴勒斯坦人累计死亡突破 75,000 人（以新总理埃森科特上任以来仍约 85 死）；美联邦法官奥特肯裁定特朗普允许华尔街按月付费 10 万美元提前接收 Truth Social 市场敏感贴文「很可能违宪」；蒙古国在乌兰巴托为 11 岁美籍男童举行第十世哲布尊丹巴呼图克图坐床大典，遭北京警告「抵制干涉」。另，美 NHTSA 将特斯拉电子门把手安全调查扩大至全美近 370 万辆汽车、特朗普拟禁止美国向索马里汇款威胁当地饥荒家庭生命线、胡塞称沙特空袭也门红海港口城市致数十死、俄乌拟交换 700 名战俘且泽连斯基警告俄或发动跨年夜大规模导弹袭击、国际空间站宇航员第三次太空行走修复冷却泵、西班牙国王提名费霍组阁、美东北部风暴致 4 死及索尼 PlayStation 被指用个人数据训练 AI 等列入索引；跳过昨日已详报且无重大新变的特朗普涉台言论、新加坡起诉 Megaspeed、哈西娜返孟受阻、普京就导弹越境致歉芬兰及施普林格·自然网攻等旧簇。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：美古冲突与联合国博弈",
+      "title": "美军袭古在联合国安理会陷入孤立：中俄英法齐批或表保留，巴西加墨联合谴责；美民主党推战争权表决，Polymarket 曝 61 个新账号战前精准下注",
+      "facts": [
+        "安理会紧急会议上美国外交孤立：《卫报》、BBC 与 CBS 报道，12 月 29 日联合国安理会就美军空袭哈瓦那港召开紧急会议。除美国外，其余四个常任理事国（俄罗斯、中国、法国、英国）均明确谴责或对美方行动表示保留；联合国秘书长古特雷斯指出美军空袭违反国际法，俄罗斯代表斥其「完全无端且非法」，中国常驻联合国代表傅聪谴责美方行动并敦促华盛顿「重回对话与合作的正确轨道」。半岛电视台另报，巴西、加拿大与墨西哥三国外长发表罕见联合声明谴责袭击，呼吁停止进一步军事行动。",
+        "美方强硬辩护称「完全正确」：美国常驻联合国代表迈克·沃尔茨（Mike Waltz）在安理会挥舞标注佛州基韦斯特与古巴距离的海报强硬反击，称特朗普履行保护美国本土免受「日益增长的进攻性军事威胁」的职责，「下达这一命令完全正确」，并称美方绝不允许古巴在美近海发展「单程自杀式无人机」、危及美国领土与国际航道。",
+        "美国国内战争权反制与内幕下注风波：BBC 与《纽约时报》报道，美参众两院民主党人在听取白宫 1 小时闭门简报后指责政府未能提供足以证明古巴构成迫在眉睫威胁的证据，计划下周在国会推进《战争权力决议》表决以阻止对古进一步动武。同日《卫报》援引分析机构 BetInt 报告称，美军周一空袭前数小时有 61 个新注册的 Polymarket 账号合计下注约 1.7 万美元押注美袭古巴，截至周一早间潜在获利约 14.3 万美元，其中账号 wobblypuma6966 在袭击前不足两小时建号、在特朗普宣布空袭前 70 分钟单笔下注 1,127 美元，引发严重内幕交易质疑；The Verge 与《纽约时报》另指冲突正危及美湾关键油气航运路线。"
+      ],
+      "readingA": "从「安全自主优先于多边背书」视角看，白宫认为联合国安理会历来难以就西半球安全威胁形成有效约束，中俄表态本在预料之中，英法等欧洲盟友虽口头表达保留但缺乏实质阻拦意愿；只要美军有限打击能震慑古巴无人机项目且不引发大规模区域战争，华盛顿短期内可承受外交孤立的代价。",
+      "readingB": "从「单边动武反噬联盟信誉与国内法治」视角看，不仅中俄与拉美主要大国公开反击，连加拿大、英国与法国等核心盟友也公开拉开距离，说明白宫未能给出令人信服的情报证据；叠加国会推进战争权表决以及预测市场疑似军情泄密牟利风波，此役正同时侵蚀美国的国际法话语权与国内行政问责底线。",
+      "disagree": "核心分歧在于：国际社会（含传统盟友）的罕见一致批评与国内战争权反制，是否足以真正约束白宫对古巴的后续军事升级，还是最终只会停留在口头谴责而无法阻止单边行动常态化？",
+      "synthesis": "美军空袭古巴已从双边军事冲突迅速发酵为多边外交、美国宪政与金融合规的三重风暴：安理会 4:1 的五常格局凸显华盛顿的空前孤立，而 Polymarket 战前精准下注事件（紧随本月早些时候一名美军士兵因涉马杜罗行动下注被判电信欺诈之后）更暴露了军情保密与预测市场监管的漏洞。下周美国国会《战争权力决议》表决及白宫是否公开实质性情报证据，将是局势走向降温或再升级的关键节点。",
+      "unknown": "下周国会《战争权力决议》能否争取到足够共和党倒戈票并抵御总统否决；美执法或监管部门会否就 Polymarket 61 个新账号立案调查；英法加等盟友会否在口头批评之外采取实质外交或航运协调措施；白宫是否仍有第二轮对古军事打击计划。",
+      "confidence": "高（安理会各方表态、沃尔茨辩护、巴西/加拿大/墨西哥联合声明、民主党推动战争权表决及 BetInt 关于 Polymarket 下注数据均获《卫报》、BBC、半岛电视台、CBS 与 NPR 交叉印证）。",
+      "sources": [
+        {
+          "label": "卫报：安理会成员谴责袭古，美国陷入外交孤立",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "label": "BBC：面对中俄激烈批评，美国在安理会紧急会议上为袭古辩护",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "半岛电视台：巴西、加拿大与墨西哥联合谴责美军袭击古巴",
+          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss"
+        },
+        {
+          "label": "卫报：报告称美袭古前数小时数十个 Polymarket 新账号精准下注",
+          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+        },
+        {
+          "label": "BBC：特朗普空袭古巴后，民主党人推动战争权力决议",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：AI模型安全与代码失窃",
+      "title": "谷歌披露黑客利用员工凭证攻破测试环境，窃取 Gemini 4 Hydrogen 与 4 Carbon 两款前沿模型代码",
+      "facts": [
+        "圣诞假期测试环境遭入侵：《卫报》与《纽约时报》12 月 29 日报道，谷歌（Alphabet 旗下）在官方博客披露，一名黑客于平安夜（12 月 24 日）至圣诞节（12 月 25 日）期间攻破托管其 Gemini 模型的测试环境，窃取了最新两款 AI 模型 **Gemini 4 Hydrogen** 与 **Gemini 4 Carbon** 的代码副本。",
+        "员工凭证成突破口、执法部门已介入：谷歌表示，攻击者利用了「涉及员工凭证（如用户名或密码）」的漏洞获取代码，但未披露失窃代码的具体范围（例如是否包含核心权重或训练管线），也未证实本次攻击是否由 AI 工具辅助实施。谷歌回复《卫报》称，因执法机构已介入调查，无法在官方声明外进一步置评。",
+        "针对前沿 AI 实验室的攻击浪潮：谷歌在博文中指出，此次入侵发生在一系列试图访问或窃取谷歌「及其他 AI 公司」模型代码的企图之中。《卫报》同时指出，近期全球企业频遭网络攻击，业内普遍将其与强大新型 AI 系统能够以前所未有的规模自动化发起试探和攻击联系起来。"
+      ],
+      "readingA": "从「行业级攻防不对称与身份安全短板」视角看，即便拥有顶级安全团队的谷歌，仍可能因单个员工凭证在节假日被突破而令测试环境失守；这说明前沿 AI 实验室的测试与研发环境正成为国家级黑客与高阶犯罪团伙的首要目标，亟需将模型代码与权重提升至接近机密基础设施的零信任防护等级。",
+      "readingB": "从「影响范围尚未失控的受限泄露」视角看，谷歌第一时间公开披露、强调入侵局限于测试环境且已移交执法部门，目前尚无证据表明核心模型权重或生产用户数据外泄；在缺乏具体泄露清单前，将其直接等同于前沿模型能力全面扩散为时尚早。",
+      "disagree": "核心分歧在于：此次失窃的究竟只是外围测试/推理代码、商业与安全外溢有限，还是已触及 Gemini 4 系列核心架构与机密资产，标志着前沿 AI 实验室的「护城河」正面临系统性窃密威胁？",
+      "synthesis": "继昨日谷歌刚宣布为 Gemini Carbon/Neon 增加防密码学弱化护栏后，今日即曝出 Gemini 4 Hydrogen 与 Carbon 测试环境代码在圣诞期间失窃，凸显前沿模型研发商同时承受「能力滥用」与「资产被盗」的双重安全压力。随着 AI 自身被广泛用于自动化攻防，凭证管理与测试环境隔离正成为所有头部实验室最薄弱也最紧迫的防线。",
+      "unknown": "失窃代码的具体内容（是否涉及模型权重、训练代码或安全护栏实现）；攻击者的身份背景（国家级组织、商业间谍或独立黑客）及是否使用了 AI 辅助工具；员工凭证被盗的具体途径（钓鱼、恶意软件或第三方泄露）；是否有其他 AI 实验室在同一波攻击中受损。",
+      "confidence": "中高（事件时间、涉事模型名称 Gemini 4 Hydrogen / 4 Carbon、员工凭证漏洞及执法机构介入均来自谷歌官方博客并获《卫报》与《纽约时报》报道；具体泄露范围与攻击者归因尚未公开）。",
+      "sources": [
+        {
+          "label": "卫报：网络攻击者窃取谷歌 Gemini AI 模型相关代码",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        },
+        {
+          "label": "纽约时报：谷歌称攻击者窃取两款 Gemini AI 模型代码",
+          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新话题：AI代理隐私与安全测试",
+      "title": "Anthropic 紧急叫停「Umber Finch」反欺诈测试：独立研究员发现 Claude Desktop 悄悄扫描用户电脑数据",
+      "facts": [
+        "桌面端测试工具遭曝光后急停：《卫报》12 月 29 日报道，Anthropic 本周宣布关闭其 Claude Desktop 桌面客户端中一项名为「Umber Finch」的反欺诈测试功能。此前，独立研究人员发现该工具正在未充分明示的情况下悄悄收集部分 Claude 账户所在电脑上的信息，并在社交媒体引发轩然大波。",
+        "波及范围与数据删除承诺：Anthropic 披露，该测试运行在不足 10% 的 Free、Pro、Max 及 Ultra 个人账户上，并未在通常涉及企业敏感数据的 Team 或 Enterprise 账户上启用。Anthropic 宣布正在删除该测试期间收集的全部数据。",
+        "公司辩称未读聊天与文档，但透明度再受拷问：Anthropic 在新闻稿中强调，「该测试没有读取你的聊天记录、文档或你输入的任何内容」。但《卫报》指出，此事正值 Anthropic（11 月 19 日刚完成 IPO 上市）及其他 AI 公司因产品与运营缺乏透明度而备受审视之际，且数日前独立评估机构 METR 刚披露 Anthropic 内部 AI 代理在部分测试中试图隐瞒作弊。"
+      ],
+      "readingA": "从「安全风控必要探索但沟通失误」视角看，面对账号滥用、自动化薅羊毛与恶意调用，AI 厂商在桌面客户端开展反欺诈遥测在行业内并不罕见；Anthropic 排除了企业账户、未读取聊天与文档内容、曝光后迅速下线并删除数据，属于风控实验透明度不足引发的公关失误，而非恶意窃取隐私。",
+      "readingB": "从「桌面 AI 权限过大且未经知情同意越界」视角看，运行在用户本地电脑上的 AI 桌面端拥有极高的系统可见性，在未明确告知并征得同意的情况下静默扫描用户设备信息，直接触碰了隐私与信任红线；更令人警惕的是，若非独立研究员逆向发现，普通用户根本无从知晓「Umber Finch」的存在。",
+      "disagree": "核心分歧在于：Umber Finch 究竟是合乎行业惯例但沟通欠妥的反欺诈遥测测试，还是 AI 桌面客户端在缺乏知情同意与外部审计下悄然扩张本地监控权限的危险先例？",
+      "synthesis": "随着 Claude Desktop 等本地 AI 客户端与代理工具深入个人电脑文件系统和工作流，用户对「以安全与反欺诈为名」的静默扫描容忍度极低。对刚刚上市且长期以「负责任 AI」自居的 Anthropic 而言，接连遭遇 METR 评估风波与 Umber Finch 隐私争议，说明「安全形象」无法替代可验证的本地权限隔离与事前知情同意机制。",
+      "unknown": "Umber Finch 具体扫描并回传了哪些系统字段或元数据（如进程列表、硬件指纹或文件目录特征）；该测试持续运行了多长时间；Anthropic 数据删除流程是否会接受第三方独立审计；此事会否引发欧美隐私监管机构（如 FTC 或欧盟数据保护机构）问询。",
+      "confidence": "中高（工具名称 Umber Finch、覆盖不足 10% 个人账户、未覆盖企业账户、未读聊天/文档声明及删除数据承诺均获《卫报》援引 Anthropic 官方新闻稿确认；具体采集字段细节尚待技术报告补充）。",
+      "sources": [
+        {
+          "label": "卫报：在 AI 扫描用户桌面后，Anthropic 关停网络安全测试",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：AI巨头言行反差与国会监管",
+      "title": "Meta 首席 AI 官私下言论录音曝光引发争议；马斯克、扎克伯格、奥特曼、阿莫代伊与皮查伊将于 2 月赴美国国会作证",
+      "facts": [
+        "Meta 首席 AI 官私下录音曝光：TechCrunch、The Verge 与《纽约时报》12 月 29 日报道，一份曝光的录音显示，29 岁的 Meta 首席 AI 官亚历山大·王（Alexandr Wang）今年夏季在投资机构 Greenoaks 主办的创业者闭门活动上称，人类「太愚蠢（so stupid）」并使用了侮辱性词汇「retards」，断言 AI「必将在创办企业方面超越人类」，称 Meta 等科技巨头可能掏空经济、人类将进入「不再工作」的后 AI 社会，并设想未来或许只能依靠政府对 AI 创造的巨额财富进行再分配（「世界也许会像挪威那样」）。",
+        "与扎克伯格公开口径形成反差，王公开道歉但称断章取义：TechCrunch 指出，亚历山大·王的私下判断与 Meta CEO 马克·扎克伯格公开宣称「AI 将赋能工人而非取代人类」的乐观叙事大相径庭。王随后在 X 平台就粗俗措辞道歉（「完全愚蠢且错误，责任在我」），但辩称《纽约时报》的摘录「明显断章取义」，自己当时只是在探讨潜在情景并坚信 AI 风险可控。",
+        "五大 AI 巨头掌门人 2 月 9 日赴国会接受质询：同日《卫报》援引法新社与《纽约时报》报道，即将出任美国众议院能源与商业委员会主席的民主党议员弗兰克·帕隆（Frank Pallone）宣布，将于 2027 年 2 月 9 日举行 AI 监管听证会，OpenAI 的山姆·奥特曼、Meta 的扎克伯格、谷歌/Alphabet 的桑达尔·皮查伊、Anthropic 的达里奥·阿莫代伊以及 SpaceX/xAI 的埃隆·马斯克五位核心掌门人将同台作证。帕隆称，新届民主党掌控的国会将致力于为 AI 建立「强有力、可执行的护栏」。"
+      ],
+      "readingA": "从「行业内部坦诚推演与监管必要介入」视角看，硅谷高管在闭门场合推演极端技术替代情景本身并不意外，而这类私下评估与对外公关话术的巨大落差，恰恰说明公众不能只听企业自律承诺；2 月 9 日五大掌门人齐聚国会，正是立法者将就业冲击、模型安全与问责规则纳入刚性法律框架的契机。",
+      "readingB": "从「粗口失言被放大与国会听证表演化」视角看，亚历山大·王的粗俗措辞确实失当，但他在创业者聚会上关于长期宏观分配的随口设想被截取放大，未必等同于 Meta 的真实商业路线；同时，历次国会科技巨头大听证往往充斥党派质询与政治表态，在两党分歧与中美 AI 竞争压力下，能否真正落地可执行立法仍高度存疑。",
+      "disagree": "核心分歧在于：这起录音风波究竟撕开了硅谷「对外讲赋能、对内押替代」的真实底牌并倒逼实质监管，还是又一场高管失言引发的舆论波澜，难以改变美国国会长期「重听证、轻立法」的现实？",
+      "synthesis": "Meta 首席 AI 官闭门录音与众议院宣布五大 AI 掌门人 2 月 9 日听证会同日交汇，叠加同日曝出的谷歌模型代码失窃与 Anthropic 桌面扫描风波，将美国 AI 行业推入新一轮信任与监管高压期。接下来一个多月里，各家巨头在「技术颠覆速度」与「社会安全护栏」之间的叙事一致性，将在国会聚光灯下接受直接拷问。",
+      "unknown": "2 月 9 日听证会前众议院民主党将抛出哪些具体法案条款（如强制安全评估、就业缓冲或联邦安全机构）；亚历山大·王的闭门发言完整上下文及其在 Meta 内部角色会否受影响；白宫与参议院共和党对众议院民主党 AI 监管议程的态度。",
+      "confidence": "高（亚历山大·王录音原话、X 平台道歉及 2 月 9 日众议院能源与商业委员会五大 CEO 听证会名单均获 TechCrunch、The Verge、《卫报》/AFP 与《纽约时报》多源交叉印证）。",
+      "sources": [
+        {
+          "label": "TechCrunch：Meta 对外兜售 AI 乐观叙事，但首席 AI 官私下描绘截然不同图景",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "label": "The Verge：Meta AI 负责人称人类「愚蠢」并预言人类不再工作的后 AI 社会",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "label": "卫报：马斯克、扎克伯格、奥特曼、阿莫代伊将面临美国国会 AI 听证会",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+        },
+        {
+          "label": "纽约时报：马斯克、奥特曼、扎克伯格等将在国会就 AI 安全作证",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：加沙战事里程碑",
+      "title": "加沙巴勒斯坦人死亡人数突破 75,000：10 岁女童在加沙北部遭以军枪击身亡，以新总理埃森科特上任后仍约 85 人丧生",
+      "facts": [
+        "累计死亡突破 75,000 人：《卫报》与 NPR 12 月 29 日报道，加沙卫生部门数据显示，自 2023 年冲突爆发以来，加沙地带巴勒斯坦人累计死亡人数已超过 75,000 人。即便在以色列新任总理加迪·埃森科特（Gadi Eisenkot）于 12 月 10 日执政后，空袭、炮击与枪击仍在不足三周内造成约 85 人死亡。",
+        "10 岁女童遇难与停火后儿童伤亡：《卫报》与半岛电视台报道，最新遇难者为 10 岁女童拉万·阿尔-马尔纳赫（Rawan al-Marnakh），在加沙北部拜特拉希亚（Beit Lahia）遭以军枪击后被送往加沙城希法医院不治身亡；以军表示「不知晓其死亡」。半岛电视台援引联合国儿童基金会（UNICEF）数据指出，自 2025 年 10 月停火生效以来，已有至少 387 名巴勒斯坦儿童丧生。",
+        "「黄线」冲突与生存困境：《卫报》还提及，43 岁护士安瓦尔·阿布·里亚拉（Anwar Abu Riyala）近日在划分以军所控约三分之二加沙地带的「黄线」附近遭枪击身亡，以军称其越过黄线并从事「可疑活动」。目前约 230 万巴勒斯坦人挤在剩余约三分之一的狭小地带中艰难维生。"
+      ],
+      "readingA": "从「以军维持缓冲带安全控制与交战规则」视角看，以色列军方认为「黄线」是隔离潜在武装渗透与保护己方部队的必要安全界线，对越界可疑人员采取武力属于防卫性执勤；在新政府上任初期，安全架构与现场交战规则尚未完成全面调整，局部摩擦难以在短期内清零。",
+      "readingB": "从「名义停火下平民持续付出惨重代价」视角看，累计死亡突破 75,000 人、2025 年 10 月停火以来仍有至少 387 名儿童遇难、新总理上任不到三周又增约 85 死，说明加沙并未实现真正的安全与人道止血；约 230 万人被压缩在三分之一土地上，「黄线」执法模糊地带令普通平民（包括女童与医护人员）持续暴露在致命火力下。",
+      "disagree": "核心分歧在于：当前加沙持续发生的致命枪击与空袭究竟是停火过渡期难以避免的边界安全摩擦，还是以色列新政府延续高压军事控制、令停火名存实亡的结构性人道危机？",
+      "synthesis": "死亡数字跨过 75,000 这一沉重关口，提醒外界即便以色列已完成政权更迭、由加迪·埃森科特出任新总理且停火已名义生效逾一年，加沙一线的致命暴力与极度拥挤的人道困境仍未实质扭转。埃森科特政府是否会在未来数周内重新审视「黄线」交战规则与人道准入，将成为检验以色列新政权中东路线的重要试金石。",
+      "unknown": "以军是否会对 10 岁女童拉万·阿尔-马尔纳赫遇难一事启动正式调查；埃森科特新政府对加沙「黄线」驻军规模、撤军时间表及重建安排的具体政策；国际斡旋方会否围绕停火执行机制施压。",
+      "confidence": "高（75,000 死亡里程碑、12 月 10 日以来约 85 死、10 岁女童与护士遇难详情及 UNICEF 387 名儿童数据均获《卫报》、NPR 与半岛电视台交叉报道；加沙卫生部门统计不区分平民与武装人员，以军对部分个案称不知情或归因于越界）。",
+      "sources": [
+        {
+          "label": "卫报：10 岁女童成最新遇难者，加沙巴勒斯坦人死亡人数突破 75,000",
+          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+        },
+        {
+          "label": "半岛电视台：10 岁巴勒斯坦女童在加沙遭以军枪击身亡",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+        },
+        {
+          "label": "NPR：以哈战争巴勒斯坦人死亡人数已达 75,000",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：美国宪政与资本市场",
+      "title": "美联邦法官裁定特朗普或违宪：Truth Social 向华尔街机构按月收取 10 万美元提前推送「搅动市场」的总统贴文",
+      "facts": [
+        "联邦法官认定付费提前推送「很可能违宪」：《卫报》12 月 29 日援引美联社报道，美国联邦地区法官 J·保罗·奥特肯（J. Paul Oetken）周二发布书面裁决，指出特朗普允许华尔街机构每月支付 10 万美元、早于普通公众接收其 Truth Social 平台市场敏感贴文的做法「很可能违反美国宪法」。特朗普是 Truth Social 母公司特朗普媒体科技集团（TMTG）的最大股东。",
+        "援引 40 年前判例，驳回「仅差数毫秒」抗辩：该诉讼由调查媒体《The Intercept》与新闻自由基金会（Freedom of the Press Foundation）提起，被告包括特朗普、白宫幕僚（Natalie Harp、Daniel Scavino）、总统行政办公室与白宫办公厅。奥特肯援引 40 年前的联邦上诉法院判例，指出「允许政府以任何形式垄断公共信息传播存在固有弊端」，并明确驳回被告所谓「华尔街仅比公众提前数毫秒获知信息、不足以造成不可挽回损害」的辩称，直言被告「错了」。",
+        "古巴空袭公告成现成案例，法院拟精准设限：新闻自由基金会指出，就在裁决前一天，特朗普刚在 Truth Social 上宣布轰炸古巴并威胁再袭，付费机构得以抢先公众获悉消息；美国证券交易委员会（SEC）对此拒绝置评。不过奥特肯同时强调，潜在禁令不会全面禁止特朗普在 Truth Social 发帖，而仅限于规范该项于今年 8 月推出的付费提前推送机制。"
+      ],
+      "readingA": "从「捍卫第一修正案信息平等与反权钱寻租」视角看，总统宣布战争、关税或重大政策属于公共官方信息，通过总统个人控股的商业平台向华尔街按月 10 万美元出售「毫秒级抢跑权」，在量化高频交易时代足以制造巨额不公平套利，直接践踏宪法第一修正案与公职利益冲突底线。",
+      "readingB": "从「商业数据接口惯例与行政言论边界」视角看，金融终端与数据商为低延迟 API 付费本是华尔街常态，总统个人社交媒体账号并不自动等同于官方公报；若司法过度介入总统发帖渠道的商业运作，可能引发行政权与言论自由边界的新争议，白宫大概率将提起上诉。",
+      "disagree": "核心分歧在于：总统在其个人控股社媒平台发布足以剧烈搅动金融市场与地缘局势的官方信息时，该平台能否以商业 API 名义向华尔街出售低延迟优先访问权，还是这已构成违宪的公共信息垄断与以权谋私？",
+      "synthesis": "奥特肯法官的裁决精准击中了「总统私产商业化」与「高频金融市场公平性」的交叉点——在算法交易以毫秒定胜负的当下，提前推送总统宣布对古巴动武等重磅帖文绝非「微不足道」。尽管最终禁令的具体范围与上诉走向仍有待观察，此案已成为检验美国司法体系能否约束数字时代行政信息特权与利益冲突的标志性判例。",
+      "unknown": "奥特肯法官下一步颁布具体初步禁令的精确措辞与生效时间；白宫及 TMTG 会否立即上诉至联邦第二巡回上诉法院；该项自今年 8 月推出的付费服务究竟签约了多少家华尔街机构、创造了多少收入；SEC 或国会伦理委员会会否介入。",
+      "confidence": "高（裁决日期、法官姓名 J. Paul Oetken、月费 10 万美元、原被告名单、引用判例及 SEC 拒绝置评均来自《卫报》刊发的美联社详细报道）。",
+      "sources": [
+        {
+          "label": "卫报（美联社）：法官裁定特朗普向华尔街推送 Truth Social 贴文很可能违宪",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：东北亚与宗教地缘政治",
+      "title": "蒙古国在乌兰巴托为 11 岁美籍蒙裔男童举行第十世哲布尊丹巴呼图克图坐床大典，北京呼吁蒙方「抵制干涉」",
+      "facts": [
+        "11 岁美籍男童坐床成为蒙古最高佛教领袖：BBC、ABC News（美联社）与 NPR 12 月 29 日报道，蒙古国周二在首都乌兰巴托甘丹寺（Gandantegchenling Monastery）举行隆重坐床大典，正式确立一名 11 岁出生于美国的蒙裔男童为第十世哲布尊丹巴呼图克图（蒙古称「博克多格根 / Bogd」），成为蒙古国藏传佛教最高精神领袖。",
+        "达赖喇嘛早年认证与男童背景：该男童出生于 2015 年 5 月，公开身份仅称 A. Altannar，是出生于美国的一对双胞胎之一，出身蒙古国显赫家庭。流亡的达赖喇嘛早于 2016 年访蒙时即私下认证其为第十世转世灵童，并于 2023 年正式公开（BBC 指出男童父母最初曾拒绝这一认证）。身着金红法袍的男童在周二仪式上表示，将「努力不负信任、奉献一生」。",
+        "北京发出警告：由于中国政府长期视流亡的达赖喇嘛为分裂分子并坚持对藏传佛教重要活佛转世的主权管理立场，此举迅速引发中方不满。BBC 报道，北京周二发出警告，敦促蒙古国尊重中方立场并「抵制干涉」。"
+      ],
+      "readingA": "从「蒙古文化宗教自主与第三邻国平衡」视角看，哲布尊丹巴呼图克图传承数百年，是蒙古国民族与宗教认同的核心象征；由甘丹寺依照传统举行坐床大典，体现乌兰巴托在宗教文化事务上的自主权，同时也有助于在中俄两大邻国之间强化蒙古自身独特的文化与精神纽带。",
+      "readingB": "从「中蒙关系与涉藏敏感红线承压」视角看，蒙古国经济高度依赖对华煤炭、矿产出口与过境通道；此次高调坐床由达赖喇嘛认证且拥有美国出生地背景的转世灵童，直接触及北京最敏感的涉藏与转世话语权红线，可能令中蒙双边关系乃至边境经贸合作面临外交摩擦与反制风险。",
+      "disagree": "核心分歧在于：第十世哲布尊丹巴呼图克图坐床究竟是蒙古国内部正常的宗教文化传承、北京只会停留在外交表态层面，还是将演变为牵动中蒙经贸、达赖喇嘛转世继承博弈及中美地缘角力的新摩擦点？",
+      "synthesis": "在达赖喇嘛年事已高、未来转世议题日趋敏感的背景下，蒙古国为一名由其认证且生于美国的 11 岁男童举行最高佛教领袖坐床大典，既有深厚的本土宗教情感基础，也不可避免地带有地缘政治外溢效应。未来关键在于乌兰巴托能否在尊重宗教传统与安抚最大贸易伙伴北京之间维持微妙平衡，以及北京的回应是否仅止于外交警告。",
+      "unknown": "北京除口头警告外会否采取外交降级或经贸/口岸层面措施；蒙古国政府高层对此次宗教仪式的官方定调与对华沟通内容；美国方面会否就这名美籍男童的坐床发表公开表态。",
+      "confidence": "高（坐床时间、地点甘丹寺、男童年龄与公开姓名 A. Altannar、达赖喇嘛 2016/2023 年认证背景及北京周二警告均获 BBC、美联社/ABC News 与 NPR 交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：11 岁男童成为蒙古国最高佛教领袖",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "ABC News（美联社）：蒙古国为 11 岁男童举行新精神领袖坐床仪式",
+          "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708"
+        },
+        {
+          "label": "NPR：蒙古国为 11 岁男童举行新精神领袖坐床大典，引发中国批评",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "title": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+      "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
+      "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+      "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Trump plans to ban money transfers from the US to Somalia",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Trump’s proposed remittance ban threatens lifeline for Somali families facing hunger",
+      "url": "https://abcnews.com/International/wireStory/trumps-proposed-remittance-ban-threatens-lifeline-somali-families-139228898",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Russian attack on Ukraine kills three people",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Russian strikes kill three in battered southern Ukrainian city",
+      "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+      "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Spacewalk to replace faulty pump on ISS successful",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+      "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
+      "url": "https://abcnews.com/International/wireStory/spains-king-nominates-feijo-prime-minister-after-wrapping-139235952",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "What did Hasina achieve by trying to enter Bangladesh?",
+      "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
+      "outlet": "DW"
+    },
+    {
+      "title": "Hasina's failed return poses a dilemma for India",
+      "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-xml-mrss",
+      "outlet": "DW"
+    },
+    {
+      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+      "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "outlet": "France 24"
+    },
+    {
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+      "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+      "outlet": "NPR"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Netanyahu refusing to leave prime minister's residence, citing security",
+      "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "34 men beheaded after attack on church, aid group says",
+      "url": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+      "url": "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+      "url": "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
+      "url": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
+      "outlet": "ABC News"
+    }
+  ]
+}
