@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-31",
+  "title": "Honewstly 早间简报｜2026-12-31",
+  "windowNote": "自上一期（北京时间 12/30 约 08:05，即 UTC 12/30 00:05）至本期（12/31 约 08:05，UTC 12/31 00:05），约 24 小时，覆盖欧美周三及亚太周四早间（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。共抓取 20 个英文主流及科技 RSS 源（18 个返回 200 且均含窗口内更新，CNBC 2 个源返回 403）、按链接去重后得 251 条头条，并交叉核验 BBC、卫报、半岛电视台、France 24、DW、NPR、纽约时报、CBS、ABC、TechCrunch、The Verge 与 Ars Technica 等报道，以下索引精选 72 条。本期全球地缘、货币政策与科技监管重大事件密集：美古冲突出现「边打边谈」信号且教皇利奥十四世呼吁对话、金正恩借此宣布扩充核与远程导弹；俄乌停火前夜互袭后完成 350 对 350 换俘并开启第二轮 48 小时跨年停火；美联储 12 月纪要释放鹰派加息信号并点名 AI 投资推升通胀；Snap 达成最高 5 亿美元青少年安全诉讼和解且希腊 1 月 1 日起禁 15 岁以下用社媒；特朗普签署《死亡赌注法案》封杀战争与死亡预测市场押注且韩国叫停 Naver 113 亿美元收购加密交易所 Upbit 母公司；法国国民议会网站遭黑客攻陷引发总理警告 AI 网攻「工业化」且 FBI 介入谷歌 Gemini 4 代码失窃案；土耳其证实俄制 S-400 已运离本土为重返美国 F-35 项目扫清障碍，不属清淡日。",
+  "thinDay": false,
+  "vsYesterday": "续报：美古局势线——昨日报安理会紧急会议美国陷入 4:1 孤立及民主党推战争权表决；本期出现「边打边谈」与外溢新变：特朗普称鲁比奥正与古方每小时保持联系并进行「极佳会谈」，CBS/纽时披露鲁比奥周一已与劳尔·卡斯特罗之孙通话，而古巴总统迪亚斯-卡内尔强硬回击「绝不向帝国下跪」，教皇利奥十四世呼吁紧急对话并尊重古巴主权，瑞士愿出面斡旋，金正恩则借袭古事件宣布扩充核与远程导弹力量。俄乌线——12/28 后再度升温：停火前夜俄军猛烈空袭基辅致 1 死及大面积断水断电，乌军无人机袭俄库尔斯克州利戈夫致 18 死（含 1 名 4 岁儿童）；随后双方在白俄罗斯完成 350 对 350 战俘交换并启动第二轮 48 小时跨年停火，克宫称 1 月或在阿布扎比重启美方斡旋和谈。新话题：美联储 12 月纪要显示几乎所有官员预计 2027 年继续加息并点名 AI 企业巨额投资推升通胀；Snap 就青少年成瘾诉讼达成最高 5 亿美元和解并设每日 90 分钟上限，同日希腊宣布 1 月 1 日起执行 15 岁以下社媒禁令；特朗普签署《死亡赌注法案》（S.4035）禁止联邦监管预测市场开设战争与死亡押注合约（紧随昨日 Polymarket 战前 61 个新账号风波），同日韩国公平交易委员会叫停 Naver 113 亿美元收购 Upbit 母公司 Dunamu；法国国民议会及选举网站遭黑客攻陷下线，总理勒科尔尼警告 AI 使网攻迈向「工业化规模」，同时 FBI 介入调查谷歌 Gemini 4 代码失窃案；土耳其证实俄制 S-400 防空系统已移出本土并致函五角大楼，为重返 F-35 战机项目扫清七年障碍。另，也门胡塞武装宣称袭击沙特港口、机场与利雅得电站（UKMTO 证实红海吉赞炼油厂一艘油轮遭击中）、印度设立选区重划委员会拟将下院席位由 543 增至 816、Meta 首席 AI 官亚历山大·王就闭门侮辱性言论公开道歉、以色列空袭黎巴嫩北部城市黎波里、苏丹向联合国提交埃塞俄比亚无人机袭击证据、厄瓜多尔遭大规模网络攻击、加州遭厄尔尼诺风暴重创致旧金山机场停机坪积水，以及卫报称中国在南海岛礁接近完工新军用跑道等列入索引；跳过昨日已详报且无实质新变的 Anthropic 叫停 Umber Finch、加沙死亡破 7.5 万、Truth Social 裁决及蒙古国十世哲布尊丹巴坐床等旧簇。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：美古冲突与多边外交博弈",
+      "title": "美古现「边打边谈」信号：特朗普称与古方「极佳会谈」、鲁比奥密电劳尔·卡斯特罗之孙；迪亚斯-卡内尔誓言绝不屈服，教皇利奥十四世呼吁对话，金正恩借此宣布扩充核与远程导弹力量",
+      "facts": [
+        "美方释放接触信号、秘密渠道曝光：CBS News 与《卫报》12 月 30 日报道，特朗普在佛州海湖庄园接待拉美盟友（「美洲之盾」会议）期间称，国务卿马可·鲁比奥正与古巴方面「按小时计」保持联系，并形容双方正在进行「极佳会谈（extremely good talks）」。CBS News 引述消息人士（最初由《纽约时报》披露）称，鲁比奥周一在美军空袭哈瓦那港后，曾与 95 岁的前古巴最高领导人劳尔·卡斯特罗之孙、贴身顾问兼保镖劳尔·吉列尔莫·罗德里格斯·卡斯特罗（绰号「小劳尔 / Raulito」）通电话。一名古巴外交官表示双方并未举行正式谈判，但确实存在一定沟通。",
+        "哈瓦那强硬表态、英方质疑美方情报：BBC 与半岛电视台报道，古巴总统迪亚斯-卡内尔周三通过国营反抗电台（Radio Rebelde）发表强硬讲话，称古巴「绝不向帝国下跪」，美军空袭反而激发了古巴民众的团结与反帝情绪，并斥责美方所谓古巴无人机威胁的说法「荒谬至极」。古巴外长抨击特朗普的「美洲之盾」会议意在「收买共谋」。此外，CBS 报道称英国首相安迪·伯纳姆（Andy Burnham）表示英方「尚未看到足以证明空袭正当性的证据」。",
+        "教皇与瑞士呼吁斡旋、朝鲜借机强硬表态：CBS/美联社与 DW 报道，美籍教皇利奥十四世（Pope Leo XIV）周三在每周例行公开接见活动尾声首次就美军袭古表态，呼吁美古双方展开紧急对话，要求将古巴人民福祉置于谈判核心并尊重古巴国家主权；瑞士亦表示愿为美古危机提供斡旋。另一方面，ABC News（美联社）与《纽约时报》报道，朝鲜最高领导人金正恩 12 月 29 日在平壤发表政策讲话，谴责美国这个「流氓国家」袭击古巴、破坏国际秩序，并誓言进一步扩充朝鲜核力量及部署更多远程导弹。"
+      ],
+      "readingA": "从「以打促谈、绕开僵局」视角看，华盛顿在有限空袭哈瓦那海军船厂后迅速通过鲁比奥直连卡斯特罗家族核心人物「小劳尔」，意在绕开意识形态表态强硬的古巴官僚体系，直接向哈瓦那真正掌权网络施压并探寻政治经济让步；特朗普同时在拉美盟友前展示强硬与「谈判敞开」的双重姿态，试图以最低军事成本撬动古巴格局变化。",
+      "readingB": "从「武力单边主义外溢与合法性赤字」视角看，即便在美方亲密盟友（如英国首相公开称未见正当证据）和梵蒂冈眼中，白宫至今未能为打击主权国家首都港口提供可信情报支撑；与此同时，空袭不仅未迫使古巴现政权公开屈服，反而给平壤等对手提供了强化核武与导弹扩充的现成正当性叙事，加剧全球核扩散与地区安全失序风险。",
+      "disagree": "核心分歧在于：鲁比奥与卡斯特罗家族之间的秘密接触，究竟标志着美古危机正走向某种可控的幕后交易与缓和，还是白宫在盟友质疑和国内战争权表决压力下用于粉饰单边动武的战术话术？",
+      "synthesis": "美军袭古 48 小时后，局势已呈现明显的「公开强硬、幕后试探、全球外溢」三重特征：华盛顿试图将军事打击转化为逼迫哈瓦那谈判的筹码，哈瓦那则在公开动员反美民族主义的同时保留非正式沟通管道，而教皇呼吁对话与金正恩借机宣布扩核则表明，西半球单边军事行动正迅速产生跨区域外交与核安全连锁反应。",
+      "unknown": "鲁比奥与「小劳尔」通话的具体议题与双方底线；瑞士或梵蒂冈的斡旋倡议会否转化为正式多边谈判机制；美国国会下周《战争权力决议》表决能否真正限制白宫后续对古军事选项；美方是否会公开其宣称的古巴无人机设施实质情报。",
+      "confidence": "高（特朗普表态、鲁比奥与「小劳尔」通话、迪亚斯-卡内尔讲话、英国首相质疑、教皇利奥十四世呼吁及金正恩平壤讲话均获 CBS、BBC、卫报、美联社/ABC News、DW 与半岛电视台交叉印证）。",
+      "sources": [
+        {
+          "label": "CBS News：特朗普称美古正进行「极佳会谈」实时追踪",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "label": "CBS News：消息人士称鲁比奥在空袭后与劳尔·卡斯特罗之孙通话",
+          "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+        },
+        {
+          "label": "CBS/美联社：教皇利奥十四世呼吁美古紧急对话并尊重古巴主权",
+          "url": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/"
+        },
+        {
+          "label": "BBC：古巴总统迪亚斯-卡内尔称「绝不向帝国下跪」",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "ABC News（美联社）：金正恩谴责美袭古巴并誓言扩充核力量",
+          "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "续报：俄乌跨年停火与换俘",
+      "title": "俄乌停火前夜互袭致库尔斯克 18 死、基辅 1 死断水断电，随后完成 350 对 350 换俘并启动第二轮 48 小时跨年停火；克宫称 1 月或在阿布扎比重启美方斡旋和谈",
+      "facts": [
+        "第二轮 48 小时停火生效，但前夜互袭惨重：BBC 与《卫报》12 月 30 日报道，俄乌之间第二轮为期 48 小时的跨年停火协议于周三格林尼治时间 21:00（基辅时间 23:00）正式生效，计划持续至 2027 年 1 月 1 日晚间。但在停火生效前数小时，双方爆发激烈远程互袭：俄罗斯库尔斯克州州长称，乌军无人机袭击边境城镇利戈夫（Lgov），造成 18 人死亡（含一名 4 岁儿童）、40 人受伤；俄军夜间对基辅及乌克兰多城能源与军事设施发动大规模导弹与无人机袭击，造成基辅至少 1 人死亡、多人受伤，一所幼儿园受损，数千户断水断电。",
+        "开战以来最大规模换俘进入尾声：France 24 与 BBC 报道，俄乌双方周三在白俄罗斯境内完成 350 对 350 名战俘的交换，这是美方斡旋下为期两天、总计 1,400 名战俘交换计划的第一阶段，预计周四继续推进剩余人员移交。",
+        "普京致电特朗普，克宫称 1 月或赴阿布扎比谈判：半岛电视台与路透社报道，克里姆林宫外交助理乌沙科夫（Yury Ushakov）周三表示，俄方主动发起普京与特朗普的通话，普京向特朗普表示俄方寻求「全面和平解决」而非短暂休战；美方特使史蒂夫·威特科夫（Steve Witkoff）与贾里德·库什纳（Jared Kushner）正推动最早于 2027 年 1 月在阿联酋阿布扎比举行新一轮美方斡旋的俄乌和谈（上一轮 11 月阿联酋会谈未获突破）。特朗普则称通话让他「强烈感到」莫斯科希望结束战争。"
+      ],
+      "readingA": "从「外交窗口逐步开启」视角看，继圣诞停火之后双方再次落实 48 小时跨年停火、顺利推进 1,400 人规模的史上最大换俘，且莫斯科主动致电华盛顿并释放 1 月赴阿布扎比谈判信号，说明在战场长期消耗和美方持续斡旋下，俄乌双方至少已建立起可重复运作的降级与人道协调机制，为 2027 年初实质性谈判铺垫条件。",
+      "readingB": "从「以战逼谈、停火难掩根本分歧」视角看，双方在停火生效前最后一刻仍全力打击对方能源基础设施与边境城镇，证明彼此都在抢夺谈判筹码而非真正放弃军事施压；普京强调「全面解决」实质上仍坚持领土与安全架构的核心诉求，若 1 月阿布扎比会谈无法触及领土归属与对乌安全保障，短暂节日停火结束后战火极可能再度升级。",
+      "disagree": "核心分歧在于：连续两轮 48 小时节日停火叠加 1,400 人大规模换俘，究竟是通往 1 月实质性和平协议的渐进台阶，还是双方借美方斡旋展示善意、同时为冬季下一阶段作战争取喘息的战术休整？",
+      "synthesis": "2026 年尾声的俄乌战场呈现鲜明悖论：人道换俘与短暂停火机制趋于常态化，但停火前夕的猛烈互袭（库尔斯克 18 死、基辅断水断电）清晰表明双方底线尚未真正松动。48 小时跨年停火能否严格维持，以及美方特使威特科夫与库什纳能否在 1 月把阿布扎比会谈转化为有约束力的停战框架，将决定 2027 年初战局走向。",
+      "unknown": "第二轮 48 小时停火在 1 月 1 日晚间结束前是否会遭大规模违反；周四剩余 700 名战俘交换能否顺利完成；1 月阿布扎比和谈的确切日期、乌方核心代表团配置及双方对领土与安全保障的最新底线。",
+      "confidence": "高（停火生效时间、库尔斯克与基辅伤亡数据、350 对 350 换俘进展及乌沙科夫关于普京-特朗普电话和 1 月阿布扎比会谈的表态均获 BBC、卫报、France 24 与半岛电视台/路透社交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：俄乌第二轮 48 小时跨年停火正式生效",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "卫报：停火生效前夕乌克兰遭俄大规模导弹与无人机袭击",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+        },
+        {
+          "label": "France 24：俄乌在白俄罗斯各交换 350 名战俘",
+          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
+        },
+        {
+          "label": "半岛电视台（路透社）：克宫称 1 月或在阿布扎比举行新一轮乌克兰和谈",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "新话题：美联储货币政策与 AI 通胀",
+      "title": "美联储 12 月会议纪要释放鹰派信号：「几乎所有」官员预计 2027 年需继续加息，点名 AI 企业巨额投资推升经济过热与通胀粘性，个别官员对加息逾 25 基点持开放态度",
+      "facts": [
+        "12 月已一致加息至 4.00%–4.25%，纪要指向 2027 年续加：据《卫报》刊发的路透社 12 月 30 日报道，美联储公布的 12 月 8–9 日政策会议纪要（由美联储主席凯文·沃什 / Kevin Warsh 主持）显示，在当月一致投票批准加息 25 个基点、将联邦基金利率目标区间上调至 4.00%–4.25% 后，「几乎所有与会者」判断在基准情景下 2027 年仍有必要进一步提高利率。新经济预测显示，官员们对未来数月还需进行两次还是三次同等幅度加息存在分歧。",
+        "归因转向 AI 资本开支与经济强劲：会议纪要反映出美联储决策层日益形成共识——当前美国通胀居高不下，已不再主要归咎于暂时性的油价或关税冲击，而是越来越多地源于美国经济本身的强劲增长，尤其是企业在人工智能（AI）技术领域的巨额资本投资，且现行货币政策「尚未紧缩到足以抑制需求」的程度。",
+        "不排除更大步幅加息：纪要同时披露，有「少数（a couple）」与会官员表示，若通胀压力未能按预期回落，他们愿意支持单次超过 25 个基点的更大幅度加息。"
+      ],
+      "readingA": "从「先发制人遏制 AI 资本过热与通胀失锚」视角看，沃什领导的美联储正果断纠正市场对「高利率已见顶」的乐观预期；当 AI 数据中心、算力与电力投资持续拉动实体需求与物价时，若不及时通过更紧缩的货币政策冷却总需求，通胀预期一旦固化，未来不得不付出的经济衰退代价将更加高昂。",
+      "readingB": "从「货币紧缩反噬非 AI 实体经济与全球金融稳定」视角看，AI 资本开支高度集中于少数现金充裕的科技巨头，对利率敏感度相对较低；继续激进加息甚至讨论超 25 基点步幅，可能难以直接压低 AI 投资热度，反而会先重创高负债中小企业、房地产市场以及背负美元债务的新兴经济体。",
+      "disagree": "核心分歧在于：面对由 AI 资本开支驱动的结构性需求与高通胀，继续上调联邦基金利率究竟是稳住通胀预期的必要之举，还是用总量紧缩工具硬压结构性繁荣、最终误伤非科技部门与全球资产定价的过度反应？",
+      "synthesis": "美联储 12 月纪要打破了此前市场对 2027 年利率趋稳的幻想，明确将「AI 企业巨额投资」定性为推升需求与粘性通胀的核心驱动力之一。在利率已升至 4.00%–4.25% 且官员讨论再加 2–3 次乃至更大步幅的背景下，2027 年全球资本市场将面临「AI 资本狂热」与「美元融资成本持续走高」之间的正面碰撞。",
+      "unknown": "2027 年初美国核心 PCE 与就业数据会否迫使美联储在首季度即启动新一轮加息；白宫与特朗普政府对沃什执掌下的持续加息路径会否公开施压；高利率持续上行对中小 AI 算力初创企业（如 Neoclouds）融资链条的实质冲击程度。",
+      "confidence": "高（12 月 8–9 日会议日期、4.00%–4.25% 利率区间、美联储主席凯文·沃什、「几乎所有」官员预计续加、点名 AI 企业投资及少数官员对超 25 基点持开放态度均直接引自路透社对美联储官方会议纪要的报道）。",
+      "sources": [
+        {
+          "label": "卫报（路透社）：美联储纪要显示官员因通胀担忧预计进一步加息",
+          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "新话题：社媒与青少年安全监管",
+      "title": "Snap 就青少年成瘾诉讼达成最高 5 亿美元和解（首付 3.5 亿美元）并设每日 90 分钟使用上限；希腊 1 月 1 日起正式实施 15 岁以下社媒禁令",
+      "facts": [
+        "Snap 赔付至多 5 亿美元并改写青少年产品规则：BBC、The Verge 与《纽约时报》12 月 30 日报道，Snapchat 母公司 Snap 宣布与美国 39 个州及地区达成和解协议，了结由 38 位州总检察长发起、指控其平台蓄意设计成瘾机制危害青少年心理健康与网络安全的调查与诉讼。Snap 预计首批支付 3.5 亿美元（分八年支付），若更多州加入，赔付总额最高可达 5 亿美元。作为协议核心条款，Snapchat 将面向美国青少年用户强制推出每日 90 分钟使用时长上限、夜间使用限制、算法推荐流新控制选项、更严格的家长监护及年龄验证功能。",
+        "希腊 1 月 1 日起全面落地 15 岁以下社媒禁令：半岛电视台（综合法新社与美联社）12 月 30 日报道，希腊总理米佐塔基斯（Kyriakos Mitsotakis）宣布，在获得欧盟委员会同意后，希腊将自 2027 年 1 月 1 日起正式实施针对 15 岁以下未成年人的社交媒体禁令。该法案于今年 10 月获希腊议会通过，涵盖 Facebook、Instagram、TikTok、LinkedIn、YouTube 与 Snapchat，要求平台实施年龄验证并对违规者施以罚款。",
+        "平台表态与全球监管浪潮：希腊数字治理部长称，Meta 与 TikTok 已承诺落实新规，将停用现有 15 岁以下用户账号并力争在 2 月底前完成，首份进展评估定于 1 月 15 日公布。半岛电视台指出，澳大利亚、英国、意大利、法国与挪威等国均已采纳或宣布类似未成年人社媒禁令。"
+      ],
+      "readingA": "从「青少年心理健康优先、倒逼算法问责」视角看，美国多州通过巨额和解迫使 Snap 直接在产品底层加上 90 分钟硬上限与算法控制，而希腊在欧盟框架下率先落地 15 岁以下法定禁令，标志着全球对社交媒体的治理正从过去流于形式的行业自律，转向「硬性年龄红线 + 强制产品改造」的新阶段。",
+      "readingB": "从「执行漏洞与隐私代价」视角看，无论是强制年龄验证还是平台停用存量账号，技术上往往需要收集更敏感的身份或生物识别数据，可能带来新的隐私泄露风险；同时，青少年容易通过 VPN、父母账号或转向监管盲区的小众应用规避限制，而巨额和解金分八年支付对头部平台商业模式的长期约束力仍有待检验。",
+      "disagree": "核心分歧在于：欧美正快速成形的「天价和解 + 强制时长/年龄禁令」组合拳，能否真正重塑社交媒体的成瘾商业模式，还是最终沦为推高合规成本与数据隐私风险、却难以阻止青少年迁移至其他灰色渠道的监管博弈？",
+      "synthesis": "同一天内大西洋两岸接连落地两项标志性动作——美国通过州际诉讼迫使 Snap 交出最高 5 亿美元赔付和 90 分钟硬上限，欧洲则由希腊打响 2027 年 1 月 1 日 15 岁以下社媒禁令第一枪——清晰表明「未成年人防沉迷」已成为全球科技监管共识度最高、落地最快的铁腕议题，2027 年 Meta、TikTok 与 YouTube 等巨头将面临更密集的跨国合规压力。",
+      "unknown": "其余尚未加入 Snap 和解的美国各州会否追加参与并推高赔付至 5 亿美元上限；美国多州针对 Meta、TikTok 等其他社交平台的同类成瘾诉讼会否参照 Snap 方案加速和解；希腊 1 月 15 日首份执行评估中平台清理低龄账号的实际效果。",
+      "confidence": "高（Snap 3.5 亿至 5 亿美元赔付金额、八年分期、90 分钟上限及参与州数，以及希腊 1 月 1 日生效日期、覆盖平台名单与 Meta/TikTok 2 月底清理承诺均获 BBC、The Verge、纽约时报与半岛电视台/美联社交叉印证）。",
+      "sources": [
+        {
+          "label": "BBC：Snapchat 母公司同意支付至多 5 亿美元了结美国儿童安全诉讼",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "The Verge：Snapchat 将为青少年增设每日 90 分钟时长上限",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        },
+        {
+          "label": "纽约时报：Snap 支付 3.5 亿美元并改造应用以了结社媒成瘾指控",
+          "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+        },
+        {
+          "label": "半岛电视台：希腊 1 月 1 日起实施 15 岁以下社媒禁令",
+          "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "新话题：预测市场监管与科技金融",
+      "title": "特朗普签署《死亡赌注法案》（S.4035）封杀联邦监管预测市场战争与死亡押注合约；韩国反垄断机构叫停 Naver 113 亿美元收购加密交易所 Upbit 母公司",
+      "facts": [
+        "美立法封杀战争与死亡预测合约：The Verge 12 月 30 日报道，白宫周二晚宣布，特朗普已正式签署由民主党参议员亚当·希夫（Adam Schiff）与共和党参议员约翰·柯蒂斯（John Curtis）共同发起的《死亡赌注法案》（Death Bets Act，S.4035）。该法案将此前由美国商品期货交易委员会（CFTC）裁量的公共利益禁令法典化并扩大范围，明令禁止 Kalshi、Polymarket 等 CFTC 注册预测市场开设任何「在上线时可合理预期主要以个人死亡结果结算」及涉及战争的押注合约。",
+        "紧随涉密内幕下注风波，体育博彩禁令也在路上：The Verge 指出，该法签署前数周，一名美军士兵因在 Polymarket 下注抓捕马杜罗行动被判电信欺诈罪（涉密信息非法使用罪名未成立）；而就在本周，分析机构 BETINT 刚曝出美军空袭古巴前有 61 个全新 Polymarket 账号精准押注。此外，希夫与柯蒂斯已进一步提出《预测市场即赌博法案》（S.4160），拟禁止体育博彩与赌场式押注合约。值得注意的是，Kalshi 已在向美国最高法院提交的文件中引用新法，试图反驳内华达等州政府争夺体育押注监管权的诉求。",
+        "韩国叫停 113 亿美元互联网+加密巨头并购：同日，半岛电视台与路透社报道，韩国公平交易委员会（FTC）周三正式否决韩国互联网巨头 Naver 旗下金融部门 Naver Financial 以 15.1 万亿韩元（约合 113.4 亿美元）收购韩国最大加密货币交易所 Upbit 运营商 Dunamu 的交易。韩国 FTC 指出，Naver 在韩国线上搜索与数字支付市场份额均约达 60%，若与 Upbit 合并，将令其掌控韩元稳定币的发行、分发与支付全链条，构成严重垄断风险。"
+      ],
+      "readingA": "从「守住金融伦理与反垄断底线」视角看，预测市场近期屡现疑似军情泄密牟利与以人命/战争为标的的合约，已突破正常信息聚合工具的伦理与国安红线，两党迅速通过 S.4035 是及时补漏；同理，韩国 FTC 否决 Naver 收购 Upbit，提前阻断了超级互联网平台借稳定币形成「支付+交易+搜索」闭环垄断的风险。",
+      "readingB": "从「监管套利与创新流向离岸」视角看，美国立法仅能直接管辖 CFTC 注册的合规平台，难以彻底封堵去中心化或离岸预测市场对地缘突发事件的押注，甚至可能出现像 Kalshi 那样反过来利用联邦立法排斥州级监管的博弈；而韩国一刀切否决本土互联网与加密龙头整合，也可能削弱韩国本土科技金融巨头在全球稳定币竞争中的规模优势。",
+      "disagree": "核心分歧在于：面对预测市场、加密交易所与稳定币等新型金融科技基础设施，美韩监管层祭出的硬性禁令与并购否决，究竟是在有效防范内幕交易与系统性垄断，还是会将交易流动性推向更难监管的离岸与链上灰色地带？",
+      "synthesis": "2026 年底美韩在同一天对两大前沿金融科技赛道划出清晰红线：华盛顿借《死亡赌注法案》遏制地缘冲突与生命安全被金融博彩化，首尔则以反垄断大棒阻止互联网巨头垄断韩元稳定币生态。这显示无论在华盛顿还是亚洲主要市场，加密与预测市场的「野蛮生长」红利期正加速让位于国家安全、伦理底线与反垄断硬约束。",
+      "unknown": "美国执法与监管机构会否就本周曝光的 Polymarket 61 个涉古巴空袭新账号展开正式调查；S.4160《预测市场即赌博法案》及美国最高法院关于联邦（CFTC）与州级博彩监管权之争的最终走向；Naver 与 Dunamu 会否就韩国 FTC 否决提出上诉或调整交易方案。",
+      "confidence": "高（S.4035 法案名称、发起议员、条文表述、Kalshi 最高法院文件引用及 S.4160 后续提案来自 The Verge；Naver Financial 15.1 万亿韩元/113.4 亿美元估值、60% 市场份额及稳定币垄断理由来自半岛电视台/路透社）。",
+      "sources": [
+        {
+          "label": "The Verge：特朗普签署禁止涉及战争与死亡的预测市场押注法案",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        },
+        {
+          "label": "半岛电视台（路透社）：韩国监管机构否决 Naver 113 亿美元收购加密交易所 Upbit 母公司",
+          "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：AI 驱动网络安全警报",
+      "title": "法国国民议会及选举官网遭黑客攻陷下线，总理勒科尔尼警告 AI 正使网攻迈向「工业化规模」；FBI 介入调查谷歌 Gemini 4 代码失窃案",
+      "facts": [
+        "法国议会与选举官网遭篡改下线，总理点名 AI 威胁：France 24 12 月 30 日报道，法国国民议会官网及议会选举信息网站（www.elections-legislatives.fr）周二夜间至周三遭黑客攻击并瘫痪，国民议会页面被篡改为黑底页面并留下「Defaced by 0xRuby」字样及卡通图案。法国总理塞巴斯蒂安·勒科尔尼（Sébastien Lecornu）周三在社交媒体警告，法国正面临规模与强度「史无前例」的网攻浪潮，「人工智能如今已使网络攻击能够以工业化规模实施，令我国及国际伙伴的网络防御能力承受严峻压力」。",
+        "紧邻 2027 年法国大选、公共机构频频中招：France 24 指出，此次攻击发生在法国 2027 年 4 月起将举行多轮总统与议会选举的敏感前夜；就在 12 月 22 日，负责发放法国记者证的机构亦披露其持有的近 15.7 万名在职及退休媒体人数据遭泄露。同日，《纽约时报》另报道厄瓜多尔遭遇重大网络攻击，引发外界对新一轮国家级与基础设施网攻潮的担忧。",
+        "FBI 介入谷歌 Gemini 4 前沿模型代码失窃案：The Verge 与 NPR 12 月 30 日跟进报道，美国联邦调查局（FBI）已介入调查谷歌在圣诞期间遭遇的黑客入侵事件——攻击者利用被盗员工凭证攻破测试环境并窃取了谷歌最新发布的 Gemini 4 Hydrogen 与 4 Carbon 两款前沿 AI 模型代码，目前联邦调查人员正追查攻击者身份，被窃取代码与数据的完整范围仍待查明。"
+      ],
+      "readingA": "从「AI 攻防失衡已进入临界点」视角看，无论是法国议会及选举网站被轻易攻陷、还是谷歌这样的顶级科技巨头核心模型代码失窃并惊动 FBI，都在印证此前微软等行业高管的警告——生成式与智能体 AI 大幅拉低了漏洞挖掘与自动化攻击门槛，传统依赖人工响应的政府与企业网防体系已明显滞后，亟需在 2027 年选举季前升级 AI 自动化防御与零信任隔离。",
+      "readingB": "从「警惕将基础安全漏洞一概归咎于 AI」视角看，谷歌失窃案源于员工凭证被盗，而诸多政府网站被篡改往往暴露的是老旧系统未打补丁、权限隔离松散或外包运维疏漏；政界将各类入侵统统归因于「AI 工业化攻击」，固然有助于争取预算与舆论关注，但若因此忽视最基本的身份认证与基础设施修补，反而可能抓错重点。",
+      "disagree": "核心分歧在于：近期从欧洲议会选举系统到美国前沿 AI 实验室频发的失窃与瘫痪事件，究竟主要由 AI 攻击工具能力跃升引发的质变所致，还是传统身份凭证与基础运维短板在年末高发期的集中暴露？",
+      "synthesis": "从法国总理公开将国民议会遇袭定性为「AI 工业化网攻」，到 FBI 接手追查谷歌 Gemini 4 核心代码失窃，网络安全正迅速从企业 IT 议题升级为大选安全与国家科技资产保护的核心战场。对各国政府与 AI 实验室而言，2027 年的当务之急不仅是防范外部 AI 自动化渗透，更是封堵内部凭证管理与关键基础设施的基础防线。",
+      "unknown": "攻陷法国国民议会网站的「0xRuby」背后是否存在国家行为体支持，以及议会内部敏感数据是否外泄；FBI 对谷歌 Gemini 4 代码失窃案的溯源进展及涉案代码是否已流入黑市或竞争对手；厄瓜多尔网络攻击的具体受影响范围。",
+      "confidence": "高（法国国民议会及选举官网下线、勒科尔尼原话与 12 月 22 日 15.7 万媒体人数据泄露来自 France 24；FBI 介入调查谷歌 Gemini 4 Hydrogen/Carbon 代码失窃来自 The Verge 与 NPR）。",
+      "sources": [
+        {
+          "label": "France 24：法国国民议会网站遭攻陷，总理勒科尔尼指责 AI 催生工业化网攻浪潮",
+          "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
+        },
+        {
+          "label": "The Verge：FBI 介入调查谷歌 Gemini 4 AI 模型代码失窃案",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "label": "NPR：黑客窃取谷歌前沿 AI 代码，美联邦调查人员追查攻击者",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：美土防务与北约格局",
+      "title": "土耳其证实已将俄制 S-400 防空系统运离本土并正式致函五角大楼，为重返美国 F-35 隐身战机项目扫清七年僵局",
+      "facts": [
+        "安卡拉致函美防长，确认 S-400 已离境：DW（综合路透社、法新社）与《纽约时报》12 月 30 日报道，土耳其国防部发表声明证实，该国采购的俄罗斯 S-400 防空导弹系统已经离开土耳其领土，土耳其国防部长已就此事正式致函美国国防部长。但声明并未披露这批 S-400 系统的具体去向（土耳其总统埃尔多安此前曾暗示可能转交印尼，但遭雅加达国防部公开否认）。",
+        "扫除美方法律障碍，重返 F-35 在望：2019 年土耳其执意采购俄制 S-400 后，美国因担忧俄方借机窃取隐身战机敏感参数，将北约盟国土耳其踢出 F-35 战机项目，并于 2020 年特朗普首个任期内对土实施制裁。美国法律明确禁止在土耳其仍持有 S-400 期间批准其重返 F-35 项目；如今硬件移出本土，意味着最大法律障碍似乎已获扫除。",
+        "特朗普此前已预告交易并挂钩俄乌调停：DW 报道指出，上月特朗普在佛州 G20 峰会间隙会晤埃尔多安后即透露，土方「已同意做必要的事、必须摆脱 S-400，实际上他们已经做到了」，但同样拒绝透露接收国。此外，特朗普还试图将对土出售 F-35 与要求土耳其在促成俄乌停火中发挥更积极作用挂钩。"
+      ],
+      "readingA": "从「北约南翼防务整合与务实交易落地」视角看，安卡拉在僵持七年后最终送走 S-400，换取重返 F-35 体系与美土防务关系解冻，既能显著补强土耳其空军在中东动荡局势下的代际战力，也有助于华盛顿将这一控制黑海海峡与中东枢纽的北约关键大国重新拉回西方防务生态。",
+      "readingB": "从「中东军力平衡与地区盟友反弹」视角看，S-400 最终去向至今成谜（是否仍留有俄方技术后门或引发第三国争议尚未可知）；更重要的是，以色列与希腊长期强烈反对土耳其获得 F-35 隐身战机，一旦美土重启交付，可能打破东地中海与中东空中力量均势，并在美国国会引发新一轮军售审查阻力。",
+      "disagree": "核心分歧在于：土耳其移出 S-400 换取重返 F-35，究竟是美土各取所需、强化北约凝聚力的务实突破，还是会因去向不明的俄制装备以及希腊、以色列的强烈担忧而在东地中海与美国国会引发新一轮安全摩擦？",
+      "synthesis": "持续七年的美土 S-400 与 F-35 死结终于迎来实质性松动：埃尔多安选择在地区冲突频发与特朗普重推交易式外交的节点上交出 S-400 筹码，为土耳其空军现代化打开大门。不过，从「运离本土」到美国国会放行、解除制裁并真正重启 F-35 交付，仍需跨过美方实地核查、接收国合规确认及地区盟友协调等多道关卡。",
+      "unknown": "这批俄制 S-400 系统的实际接收国及俄方是否同意此次第三方转移；美国国防部与国会何时会正式核验 S-400 离境并启动解除对土制裁及重返 F-35 项目的法律程序；希腊与以色列对美土潜在 F-35 交易的官方反应。",
+      "confidence": "高（土耳其国防部证实 S-400 已离境并致函美防长、未公布去向、印尼此前否认接收、2019–2020 年制裁背景及特朗普上月 G20 间隙表态均获 DW/路透社/法新社与纽约时报交叉印证）。",
+      "sources": [
+        {
+          "label": "DW（路透社/法新社）：土耳其俄制 S-400 已运离本土，为美土 F-35 交易扫清道路",
+          "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-top-1022-rdf"
+        },
+        {
+          "label": "纽约时报：寻求美制隐身战机的土耳其称已摆脱俄制导弹",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "title": "Pope calls for talks between Cuba and U.S.",
+      "url": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Black and Asian women in UK much less likely to have successful IVF, study finds",
+      "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Trump Blocks Somalis From Sending Money Home?",
+      "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities",
+      "url": "https://abcnews.com/International/wireStory/rio-de-janeiro-residents-face-scorching-heat-power-139270183",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
+      "url": "https://abcnews.com/International/wireStory/brazils-lula-taps-jorge-viana-environment-minister-snubbing-139270264",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+      "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "India sets up commission to redraw country's electoral map",
+      "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "'Germany sticks together,' says Merz in New Year's address",
+      "url": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "outlet": "NPR"
+    },
+    {
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "How does the UK honours system work?",
+      "url": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Rabbi who barricaded doors in synagogue attack honoured",
+      "url": "https://www.bbc.co.uk/news/articles/c9vggp5y64yzo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+      "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Uganda to begin pumping crude oil exports in January, president says",
+      "url": "https://abcnews.com/International/wireStory/uganda-begin-pumping-crude-oil-exports-january-president-139268629",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Long Before Castro, Dictators Ruled Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Behind Trump’s Western Hemisphere Power Play",
+      "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Greece to enforce social media ban for under-15s from January 1",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
+      "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "outlet": "Ars Technica"
+    },
+    {
+      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+      "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "California will ring in the New Year with heavy rain and snow",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Somali pirates hijack a fishing vessel as piracy resurges",
+      "url": "https://abcnews.com/International/wireStory/somali-pirates-hijack-fishing-vessel-piracy-resurges-139267281",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Snap faces multimillion-dollar payout over youth addiction claims",
+      "url": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-top-1022-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Cholera outbreak kills at least 9, infects over 700 in northern Mozambique",
+      "url": "https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Anglo American establishes $100M fund for those affected by Chile toxic spills",
+      "url": "https://abcnews.com/International/wireStory/anglo-american-establishes-100-million-fund-directly-affected-139266479",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+      "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Trump designates site of Tulsa race massacre as a national monument",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "NHS using private ambulance firms to respond to millions of 999 calls",
+      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "German police charge man with murder after fire triggers apartment collapse",
+      "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+      "outlet": "France 24"
+    }
+  ]
+}
