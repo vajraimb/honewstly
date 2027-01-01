@@ -1,0 +1,552 @@
+{
+  "date": "2027-01-01",
+  "title": "Honewstly 早间简报｜2027-01-01",
+  "windowNote": "自上一期（北京时间 12/31 约 08:05，即 UTC 12/31 00:05）至本期（1/1 约 08:05，UTC 1/1 00:05），约 24 小时，覆盖欧美周四及亚太周五早间（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。共抓取 20 个英文主流及科技 RSS 源（16 个返回 200 且均含窗口内更新，卫报 3 个源及 TechCrunch 1 个源返回 403）、按链接去重后得 222 条头条，并交叉核验 BBC、CNBC、半岛电视台、NPR、CBS、DW、FCC 与 GeekWire 等报道和公告，以下索引精选 63 条。跨年夜报道相对偏少，去重头条数由上期 251 条降至 222 条，新年庆祝、年度回顾及体育娱乐内容占比较高；科技新闻尤为清淡（BBC 科技源仅 2 条、Ars Technica 2 条、The Verge 4 条处于窗口内），但部分减少也与卫报和 TechCrunch 抓取失败有关。整体仍有多项重大地缘与贸易事件：美方据报考虑恢复对伊朗大规模打击、油价大涨；美国提高加拿大汽车关税并加征铜关税；特朗普签署中国联网汽车限制法；美袭古巴的情报依据受到质疑；俄乌跨年停火首日仍有伤亡并完成第二阶段换俘；FCC 批准 Starcloud 大型轨道数据中心星座；克什米尔雪崩造成严重伤亡。因此本期记为部分清淡，不整体列为清淡日。",
+  "thinDay": false,
+  "vsYesterday": "续报：美伊线——12/29 报道伊朗驳斥万斯与贝森特促谈信函；本期据报特朗普召集国家安全团队讨论恢复大规模打击，伊朗外长警告已准备应战，布伦特原油单日上涨 7%。美古线——由昨日「边打边谈」转向空袭情报依据争议，匿名官员称 CIA 曾评估古巴制无人机无法抵达美国，特朗普称收到以色列情报，内塔尼亚胡否认知情。俄乌线——今日完成第二阶段 350 对 350 换俘，停火首日乌方报告 3 死 11 伤，双方互指大量违规，乌方称计划 1 月 7 日前后各再交换 500 人。中美汽车线——12/18 报道国会通过《联网汽车安全法》，本期特朗普正式签署，中国外交部提出反对。新话题：美国将加拿大汽车及核心零部件关税提高至 35%，并自 1 月 1 日起对精炼铜征收 15% 关税；FCC 批准 Starcloud 部署最多 88,000 颗轨道数据中心卫星；印控克什米尔古雷兹雪崩掩埋村庄。另，联合国驻黎巴嫩临时部队（UNIFIL）任期 12 月 31 日结束、苏丹酒店遭无人机袭击致半岛电视台摄像师死亡、巴基斯坦与哥伦比亚武装袭击、莫桑比克数十名基督徒被砍头、土耳其旅游巴士事故、特朗普签署行政令禁止向索马里汇款、特朗普罕见延续乌克兰人临时保护身份、法国预防性关闭身份证和护照网站、美国 FAA 获可购入航空 AI 公司股份的选择权等列入索引；跳过前两日已详报且本期无实质新进展的美联储 12 月纪要、Snap 与希腊社媒禁令、土耳其 S-400 等旧簇。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "续报：美伊战争与能源航运",
+      "title": "据报特朗普考虑恢复对伊朗大规模军事行动、尚未作最终决定；伊朗外长称已「严阵以待」，布伦特原油单日上涨 7%",
+      "facts": [
+        "美方讨论重启大规模作战：据 BBC 转述《纽约时报》与 Axios 报道，特朗普周三（12 月 30 日）在佛罗里达州海湖庄园与国防部长赫格塞斯、美军最高将领丹·凯恩等国家安全团队会面，讨论是否恢复对伊朗的大规模作战；背景是结束战争的谈判缺乏进展，且伊朗在霍尔木兹海峡及周边加强对航运的袭击。据称特朗普尚未作出最终决定，《纽约时报》称考虑中的行动时间与规模均不明确。Axios 引述一名官员称，特朗普正在权衡是否发动新一轮打击，以促使伊朗重返谈判桌；《纽约时报》报道称顾问们对此能否奏效存在分歧，以色列军方则处于高度戒备状态。以上均来自媒体引述的匿名官员，白宫未向 CNBC 作出即时回应，五角大楼拒绝置评。",
+        "伊朗强硬回应：伊朗外长阿拉格齐周四在南部城市米纳布一所小学举行记者会，伊朗当局和联合国调查人员称该校在 2 月 28 日战争首日遭美国导弹袭击，至少 156 人死亡，其中 120 名为儿童。阿拉格齐称伊朗武装部队已「严阵以待（locked and loaded）」，警告「不要威胁我们」，并称任何重大打击都将危及整个地区、破坏通过对话结束战争的努力。CNBC 称，12 月是自开战以来霍尔木兹海峡及中东地区船只遇袭最严重的一个月。",
+        "油价与红海风险同步上升：CNBC 报道，周四布伦特原油期货收涨 7%，报每桶 90.33 美元；WTI 原油收涨 5.9%，报每桶 80.87 美元。全年 WTI 上涨近 41%，为 2021 年以来最大年度涨幅，布伦特上涨 48%。另据 CNBC，沙特主导的联军发言人周四称，伊朗支持的胡塞武装开始在红海南部部署「漂流水雷」，联军迄今已发现并清除 26 枚（此为沙特方面说法，未见独立核实）；海事安全公司 Ambrey 分析师认为，胡塞武装不太可能在曼德海峡或红海主要航道布雷。"
+      ],
+      "readingA": "从「强制外交」视角看，特朗普方面在谈判陷入僵局、海峡航运持续遇袭的情况下，重新展示军事选项，目的可能是提高伊朗继续拖延的成本，迫使其回到谈判轨道并停止袭击商船；展示军事选项本身也能向以色列等盟友及航运市场传递美国仍愿维护航道安全的信号。",
+      "readingB": "从「地区连锁升级」视角看，伊朗已明确表示将迅速回应任何新攻击，而霍尔木兹海峡和作为替代出口路线的红海同时承受安全压力。即使只是短期打击，也可能引发对油轮、管道和周边国家的报复，使今年 6 月初步协议破裂后本已脆弱的外交渠道进一步关闭。",
+      "disagree": "核心分歧在于：恢复有限或大规模军事打击，究竟能迫使伊朗重返谈判并减少对航运的袭击，还是会触发伊朗及其盟友的报复，进一步扩大中东冲突并冲击全球能源供应？",
+      "synthesis": "上周特朗普还表示「暂无立即行动计划」，如今据报已召集核心幕僚讨论恢复大规模作战，美伊局势在跨年之际明显升温。关键变量仍是特朗普最终是否下令；在决定公布前，油价和红海航运已提前反映风险。",
+      "unknown": "特朗普是否下令以及对伊朗行动的时间、目标与规模；白宫为何未正式确认此次会议内容；美国国会是否会介入限制新的军事行动；胡塞武装是否在红海主要航道布设水雷及有无船只触雷。",
+      "confidence": "中高（伊朗外长公开发言与油价收盘数据获 BBC、CNBC 交叉报道；特朗普会议内容依赖匿名美国及以色列官员；红海水雷情况主要来自沙特主导的联军声明）。",
+      "sources": [
+        {
+          "label": "BBC：伊朗警告已严阵以待，据报特朗普考虑重大打击",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "CNBC：特朗普权衡再袭伊朗，油价创五年最大年度涨幅",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "label": "CNBC：沙特军方称胡塞武装在红海南部石油咽喉部署水雷",
+          "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+        },
+        {
+          "label": "DW：伊朗外长称已准备应对美国再度打击",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "新话题：美国关税与北美贸易",
+      "title": "特朗普将加拿大汽车及核心零部件关税从 25% 提至 35%，卡尼斥其违反美墨加协定；精炼铜 15% 关税 1 月 1 日起实施",
+      "facts": [
+        "加拿大汽车关税再升级：BBC 报道，特朗普周四签署公告，将加拿大乘用车关税从 25% 提高至 35%，加拿大核心汽车零部件也将面临 35% 关税，一周后生效。白宫称此举是为了保护国家安全并应对加拿大针对美国汽车业的报复性关税；白宫发言人马修·米德尔顿称，加拿大拒绝了美国给予任何贸易伙伴中「最慷慨」的贸易协议。此前双方曾表示贸易协议似乎接近达成，但仍有关键问题未解。",
+        "加拿大强烈反对：加拿大总理马克·卡尼在 X 上称新关税「完全没有道理」，直接违反美国在加美墨协定下的义务，并警告将损害整个北美汽车业；他给出的该行业直接就业人数为加拿大 12.5 万人、墨西哥 80 万人、美国 100 万人。BBC 指出，一辆汽车在售出前会多次跨越加、美、墨边境。汽车制造商 Stellantis 已决定从 1 月起暂停其在加拿大、美国和墨西哥部分工厂的生产以控制成本。",
+        "精炼铜关税同步加码：CNBC 报道，特朗普宣布自 1 月 1 日起对精炼铜进口征收 15% 关税，2028 年 1 月 1 日起升至 30%。白宫称美国日益依赖进口铜构成国家安全问题；美国地质调查局估计，2025 年美国精炼铜消费量约 57% 依赖进口，智利是最大来源，其后为加拿大、秘鲁和墨西哥。美国铜期货周四收涨 10%，报每磅 6.031 美元，为 2025 年 7 月以来最大单日涨幅。美国商务部须在 6 月底前提交铜冶炼产能与市场报告，美方也表示将与贸易伙伴谈判调整铜制品进口。"
+      ],
+      "readingA": "从「保护本土制造与谈判施压」视角看，白宫希望通过提高关税促使加拿大在汽车、乳制品和酒类市场准入上让步，并借铜关税吸引投资、扩大美国本土冶炼能力，降低关键工业原料对海外供应的依赖。在关税生效前的一周以及铜进口谈判中，仍保留了达成协议的空间。",
+      "readingB": "从「一体化供应链与通胀成本」视角看，北美汽车零部件多次跨境流转，新增关税很可能由三国车企和美国消费者共同承担；铜又是电网、建筑和电子产品的基础投入。突然加征关税会推高制造成本，并在美联储已担忧通胀粘性的情况下进一步加剧物价压力。",
+      "disagree": "核心分歧在于：年末这两项关税能否有效迫使贸易伙伴让步并推动制造业回流美国，还是主要破坏北美一体化供应链、推高美国企业和消费者的成本？",
+      "synthesis": "在 2026 年最后一个交易日，美国同时对主要汽车贸易伙伴和关键工业金属提高关税，2027 年开局的贸易政策不确定性明显上升。加拿大汽车关税一周后生效，这段时间是双方恢复谈判的最直接窗口；铜市场的剧烈上涨则显示企业早已开始抢购库存。",
+      "unknown": "美加双方能否在一周内达成协议以避免或推迟新关税；加拿大是否会进一步反制或诉诸美墨加协定争端机制；铜关税谈判会否给予智利、加拿大等国豁免；这些措施对美国物价和汽车产量的实际影响。",
+      "confidence": "高（加拿大汽车关税幅度、生效时间、白宫与卡尼表态见 BBC，NPR、CNBC、CBS News 与 ABC News 亦有报道；铜关税幅度、时间表及市场反应由 CNBC 报道，BBC 亦确认了关税税率）。",
+      "sources": [
+        {
+          "label": "BBC：特朗普提高对加拿大汽车关税，贸易战升级",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "NPR：美国将加拿大汽车及零部件关税升至 35%",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+        },
+        {
+          "label": "CNBC：特朗普征收 15% 铜关税，铜价创 2025 年 7 月以来最大涨幅",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "续报：中美经贸与汽车科技",
+      "title": "特朗普签署两党《联网汽车安全法》，限制中国等国车辆及软硬件进入美国市场；北京强烈反对并称将维护自身权益",
+      "facts": [
+        "法案完成签署：BBC 与半岛电视台报道，特朗普签署《联网汽车安全法》（Connected Vehicle Security Act），这是在 12 月 17 日国会通过该法案之后的后续进展。半岛电视台称该法于周三签署，将拜登政府时期针对与中国、伊朗、朝鲜和俄罗斯相关车辆的限制写入法律并加以扩大。参议院 12 月 16 日以一致同意方式通过，众议院次日以 405 票对 7 票通过修正文本。",
+        "限制范围扩展至技术与股权：据半岛电视台，即使车辆在中国以外制造，若其软件或硬件来自被指定的对手国家，仍可能被禁止在美国销售。中国持股超过 25% 的相关企业在 2029 年前不得在美销售车辆，2030 年起门槛降至 20%；国会此前讨论过更严格的 20% 和 15%，因担忧影响奔驰、沃尔沃等国际品牌而有所放宽。限制将在 15 年后到期，除非商务部长在咨询国家安全和情报官员后认定仍有必要。BBC 报道称，该法还将针对中国重型卡车和公交车的禁令延长至 2032 年。",
+        "双方理由与回应：法案支持者认为联网汽车可收集驾驶者位置等大量敏感数据，外国对手可能利用车辆技术从事间谍活动、网络攻击或干扰关键基础设施，同时美国汽车业也面临中国电动车企业的竞争。中国外交部发言人毛宁周四表示，美方违背市场经济规律、泛化国家安全概念、将经贸问题政治化和武器化；中方对此强烈不满、坚决反对，并将坚决维护自身合法权益。"
+      ],
+      "readingA": "从「数据安全与关键基础设施防护」视角看，现代联网汽车持续采集位置和车辆数据并可远程联网，两党议员都认为仅靠行政规则不足以应对长期风险。通过大比数立法把限制固定下来，也为车企提供了相对明确的供应链调整方向，调整股权门槛则体现了国会兼顾盟友车企的考虑。",
+      "readingB": "从「贸易保护与中美关系」视角看，美国原本已对中国汽车征收高额关税，此次立法进一步巩固市场壁垒，可能减少美国消费者获得低价电动车的机会，并增加全球车企排查软硬件供应链的成本。在两国近期仍公开表达合作意愿的背景下，这会给维持中美经贸缓和增加压力。",
+      "disagree": "核心分歧在于：这项长期立法主要是应对联网汽车数据与网络安全风险的合理措施，还是以国家安全为由排除中国竞争者、并使全球汽车供应链进一步分裂的保护主义政策？",
+      "synthesis": "特朗普签署后，美国对中国汽车及车载技术的限制从行政规则转变为长期法律，未来政府更改这些限制的难度上升。短期内，国际车企需要核查中国供应商和股权结构；中美之间是否出现具体反制，将是 2027 年初的观察重点。",
+      "unknown": "各项限制的具体生效时间和执行细则；商务部将如何认定受限制的软硬件及审批豁免；奔驰、沃尔沃等跨国车企是否需要调整股权或供应链；中国是否采取针对性反制措施，以及该法对中美休战安排的影响。",
+      "confidence": "高（签署事实、法案内容与中国外交部回应获 BBC、半岛电视台交叉报道，DW 与 France 24 亦有报道；个别条款以各媒体转述为准）。",
+      "sources": [
+        {
+          "label": "半岛电视台：特朗普以安全为由签署针对中国汽车技术的法律",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss"
+        },
+        {
+          "label": "BBC：特朗普签署立法，禁止中国汽车进入美国市场",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "DW：特朗普签署法案，禁止中国汽车至 2042 年",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：美古冲突与情报争议",
+      "title": "匿名官员称 CIA 评估古巴制无人机无法抵达美国，CIA 谴责泄密；特朗普称曾获以色列情报，内塔尼亚胡否认知情",
+      "facts": [
+        "情报评估引发对空袭理由的质疑：据 BBC 报道，CNN 率先披露有关古巴武器的情报评估，路透社等媒体的消息人士也证实，情报部门并未认定古巴武器能够抵达美国。CBS News 引述两名美国官员称，CIA 评估认为古巴制造的无人机无法抵达美国本土。特朗普此前称周一的「精确打击」针对的是对美国构成威胁的古巴无人机和导弹。该情报评估的内容尚未由官方公开。",
+        "CIA 与美以双方各执一词：CIA 回应称，该局已就古巴无人机能力向国会提供了「大量情报产品」，并批评泄密，警告匿名泄露所谓情报评估以破坏合法国家安全关切的人将被依法追究。特朗普接受 NBC News 采访时称，他曾收到简报，以色列情报显示古巴无人机可能瞄准其位于佛罗里达州的海湖庄园；以色列前总理内塔尼亚胡否认曾就此向特朗普作简报，但其办公室不愿说明是否有相关以色列情报送达美国。特朗普还表示，美方正在努力将被困古巴的美国人带离。",
+        "古巴呼吁对话，美国发布区域警告：古巴总统迪亚斯-卡内尔指责特朗普政府散布「谎言与诽谤」，周四在 X 上呼吁开展「相互尊重、严肃且负责任的对话」。半岛电视台报道，美军空袭后哈瓦那革命广场出现古巴士兵和一辆装甲车。ABC News 报道，美国国务院在空袭后向前往加勒比地区的美国人发布警告。CBS News 称，美国航空已恢复飞越古巴大部分领空，但往返古巴的航班仍暂停至 2027 年 1 月 2 日。"
+      ],
+      "readingA": "从「政府问责与战争合法性」视角看，若美方自身情报部门并不认为古巴无人机能够打击美国本土，白宫就需要向国会和公众解释动用武力的具体依据。CIA 强调追究泄密者，而没有公开具体情报内容，难以消除外界对空袭正当性的疑问。",
+      "readingB": "从「情报碎片与威慑风险」视角看，匿名泄露的可能只是 CIA 所称多份情报中的一部分，无法完整排除其他威胁评估；古巴也可能借助其他武器或部署方式形成风险。支持特朗普的人可能认为，面对潜在威胁，政府不应等到风险被完全证实才采取行动，保护情报来源同样重要。",
+      "disagree": "核心分歧在于：泄露的情报评估是否足以动摇美国空袭古巴的安全理由，还是由于公开信息只是部分情报，尚不能据此判断特朗普政府的决策缺乏依据？",
+      "synthesis": "美古危机的焦点从现场军事行动和秘密接触，转向空袭依据本身。目前对情报内容的描述主要依赖匿名官员，特朗普与内塔尼亚胡的说法也不一致；与此同时，古巴在加强哈瓦那军事存在的同时呼吁对话，局势仍处于紧张与有限沟通并存的状态。",
+      "unknown": "CIA 提交国会的完整评估内容及古巴其他武器是否具备打击美国的能力；特朗普所称以色列情报来自何处；滞留古巴的美国公民人数及撤离安排；古巴呼吁的对话能否发展为正式谈判。",
+      "confidence": "中（特朗普采访、CIA 声明、内塔尼亚胡否认及古巴总统表态见 BBC；CIA 评估本身来自匿名官员，CNN 首发后获多家媒体消息人士印证，但情报原文未公开）。",
+      "sources": [
+        {
+          "label": "BBC：特朗普称美方正努力带离滞留古巴的美国人",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "CBS News：官员称 CIA 评估古巴制无人机无法抵达美国",
+          "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/"
+        },
+        {
+          "label": "半岛电视台：美军空袭后古巴在哈瓦那部署军车",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+        },
+        {
+          "label": "ABC News：美国国务院在袭古后发布加勒比地区警告",
+          "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+        },
+        {
+          "label": "CBS News：美国航空恢复飞越古巴大部分领空",
+          "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：俄乌跨年停火与换俘",
+      "title": "俄乌完成第二阶段 350 对 350 换俘，跨年停火首日大规模攻击减少但仍致乌方 3 死；乌方称拟于 1 月 7 日前后各再交换 500 人",
+      "facts": [
+        "停火大体维持但双方互指违规：BBC 报道，俄乌 48 小时跨年停火看来大体维持。乌克兰军方周四晚称，停火生效以来乌方有 3 人死亡、11 人受伤；哈尔科夫市长称，一次无人机袭击造成一名 16 岁男孩死亡。乌克兰总参谋部表示，当天俄罗斯没有发射导弹、使用航空炸弹或发动大规模无人机袭击，但仍记录到违规行为。半岛电视台报道，乌方指责俄军违反停火 3,940 次，主要是无人机袭击；俄罗斯国防部则称乌军违反停火 420 次，同时承认前线交火强度有所下降。双方各自统计的违规数字均未经独立核实。联合国人权事务高级专员福尔克尔·蒂尔克敦促双方「完全尊重」停火。",
+        "第二阶段换俘完成，后续交换有望推进：半岛电视台报道，双方在白俄罗斯各释放 350 名士兵。据美联社，自 12 月中旬以来已有超过 3,400 名双方战俘获释。乌克兰执政党议会党团领袖阿拉哈米亚表示，双方计划在 1 月 7 日前后再各交换 500 名战俘，与为东正教圣诞节安排的 1 月 6 日至 8 日第三次节日停火时间重合。",
+        "和平前景仍存疑虑：BBC 报道，基辅部分民众趁相对平静外出，但仍有许多居民面临停电。基辅国际社会学研究所的调查显示，80% 的乌克兰人不相信当前谈判会带来持久和平，较 2026 年 3 月上升 9 个百分点。另据 BBC，俄罗斯库尔斯克州州长称，停火前周三乌克兰无人机袭击利戈夫造成 23 人死亡，高于上期报道的 18 人。"
+      ],
+      "readingA": "从「有限降级已见成效」视角看，双方虽然互指存在大量违规，但乌方也承认当天没有出现导弹、航空炸弹和大规模无人机袭击，居民获得了短暂喘息。连续完成换俘并规划下一次更大规模交换，说明双方在第三方斡旋下能够维持一定的沟通机制。",
+      "readingB": "从「停火缺乏约束力」视角看，双方统计的违规次数差异巨大，停火期间仍有平民被无人机炸死，表明现有安排缺少有效监督。大多数乌克兰受访者不看好谈判，也反映出短期节日休战尚未触及领土和安全保障等核心分歧。",
+      "disagree": "核心分歧在于：衡量此次停火应看大规模远程打击的减少和换俘的持续落实，还是看前线及无人机袭击仍在继续、长期和平谈判依然停滞？",
+      "synthesis": "停火首日的情况与上一期的问题形成对照：协议降低了大规模攻击，并完成了第二批 700 人交换，但并未完全停止交火。当前停火将于 1 月 1 日晚间结束，届时是否恢复大规模打击，将直接影响 1 月后续停火与和谈的气氛。",
+      "unknown": "1 月 1 日晚停火结束后双方是否恢复大规模袭击；双方违规统计采用何种口径；1 月 7 日前后各交换 500 人的计划能否落实；阿布扎比谈判的确切日期与议程。",
+      "confidence": "高（停火状态、第二次 350 对 350 换俘及双方互指违规获 BBC、半岛电视台、France 24 与 CBS News 报道；伤亡和违规次数为交战方单方面数据，下一次换俘计划目前只有乌方说法）。",
+      "sources": [
+        {
+          "label": "BBC：俄乌继续交换战俘，跨年停火大体维持但互指违规",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "半岛电视台：俄乌互指违反停火并交换 700 名战俘",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+        },
+        {
+          "label": "France 24：俄乌在跨年停火首日再交换数百名战俘",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "新话题：AI 算力与太空基础设施",
+      "title": "美国 FCC 批准英伟达支持的 Starcloud 部署最多 88,000 颗轨道数据中心卫星，为第二项获批太空数据中心项目",
+      "facts": [
+        "FCC 批准大规模轨道算力星座：美国联邦通信委员会（FCC）官网显示，该委员会 12 月 31 日通过并发布决定，批准 Starcloud 运营轨道数据中心系统。半岛电视台报道，Starcloud 是华盛顿州一家成立两年、获英伟达投资的初创公司，获准在近地轨道部署最多 88,000 颗作为数据中心运行的卫星。这是 FCC 第二次批准此类项目；此前 11 月，FCC 已授权 SpaceX 为其 Starmind 项目部署最多 100 万个轨道计算模块。FCC 主席布伦丹·卡尔称，数据中心对维持美国人工智能领导地位至关重要。",
+        "部署计划与技术诉求：半岛电视台称，Starcloud 预计 2028 年开始部署星座。该公司在申请中表示，轨道数据中心能够满足 AI 不断增长的电力需求，而西方地面能源基础设施的建设速度未能跟上。GeekWire 报道，太阳能供电的轨道数据中心旨在缓解地面数据中心的电力、土地和冷却用水问题，但仍面临真空环境下散热等技术挑战；Starcloud 第二颗示范卫星 Starcloud-2 计划于 1 月搭乘 SpaceX 猎鹰 9 号发射。",
+        "科学家担忧卫星报废与环境及天文影响：美国天文学会今年 4 月曾警告 FCC，Starcloud 每颗卫星预计寿命仅五年，星座全面运行后每年需处置并更换约 17,600 颗卫星。科学家担心大量卫星再入大气层时释放铝和其他金属微粒，长期累积可能影响地球吸收和反射热量的方式。GeekWire 还提到轨道交通管理和天文观测方面的担忧；FCC 表示，审批过程中驳回了若干要求其附加环境条件的请求，理由是 FCC 规则并未授权此类条件。"
+      ],
+      "readingA": "从「缓解 AI 能源瓶颈与保持技术领先」视角看，地面数据中心面临电网容量不足和社区反对，利用太空太阳能提供算力是一种值得尝试的扩展路径。FCC 在 SpaceX 之后批准第二家公司，也有助于避免轨道计算市场由单一企业垄断，并推动发射和卫星技术继续降本。",
+      "readingB": "从「轨道公共资源与环境预防原则」视角看，数以万计、寿命仅约五年的卫星意味着持续发射和大规模再入，可能增加碰撞风险、干扰天文研究并向高层大气释放金属颗粒。在这些长期影响尚未明确时，监管机构以权限为由拒绝环境条件，使相关风险缺少明确的约束。",
+      "disagree": "核心分歧在于：在地面电力和土地约束日益突出的情况下，是否应率先批准超大规模轨道数据中心以支持 AI 发展，还是应先建立统一的轨道管理和环境影响规则再予放行？",
+      "synthesis": "此次批准显示美国正把太空数据中心从概念和示范项目推向大规模监管许可，英伟达等 AI 产业链企业也由此进入太空基础设施竞争。不过，获批数量是上限，实际部署预计 2028 年才开始，技术可行性和环境治理仍将决定项目最终规模。",
+      "unknown": "Starcloud 实际将发射多少颗卫星、融资与发射成本如何；太空散热和数据回传能否满足大规模 AI 计算需求；其他国家或国际机构是否会对超大规模星座提出协调要求；卫星再入对大气的累积影响。",
+      "confidence": "高（批准决定见 FCC 官方公告，卫星数量与项目背景获半岛电视台和 GeekWire 交叉报道；环境影响属于科学家提出的潜在风险）。",
+      "sources": [
+        {
+          "label": "半岛电视台：FCC 批准美国第二个太空数据中心项目",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss"
+        },
+        {
+          "label": "FCC：授权 Starcloud 太空数据中心",
+          "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space"
+        },
+        {
+          "label": "GeekWire：FCC 批准 Starcloud 发射 88,000 颗数据中心卫星",
+          "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "新话题：南亚自然灾害",
+      "title": "印控克什米尔古雷兹山谷雪崩掩埋村庄，各媒体报道死亡人数从至少 31 人至至少 65 人不等，暴雪阻碍救援",
+      "facts": [
+        "雪崩掩埋偏远村庄：BBC 报道，一场大规模雪崩掩埋了印控克什米尔古雷兹山谷 GG Sheikh 村的多处房屋。该村靠近分隔印控与巴控克什米尔的实际控制线。BBC 称，官员表示至少 31 人死亡、25 人失踪，一名儿童被救起；当地首席部长奥马尔·阿卜杜拉表示灾情全貌尚未查明，初步迹象显示死亡人数可能达到约 60 人。印度总理莫迪表示哀悼，并宣布向遇难者家属提供财政援助。",
+        "伤亡数字尚不一致：NPR 报道，印度科学与技术及地球科学部长吉滕德拉·辛格表示至少 65 人死亡，恶劣天气使寻回遗体十分困难。France 24 也报道雪崩造成 65 人死亡，当地民众抗议要求撤离；《纽约时报》则称至少 34 人死亡，另有数十人可能被困。不同报道之间的差异尚未得到统一说明。",
+        "交通通信中断，报道延迟引发疑问：据 BBC，道路受阻、通信状况差，大雪使直升机无法降落，国家灾害响应部队正在调派救援人员。NPR 称印度国防部长拉杰纳特·辛格表示军方正在协助救援；此次降雪被描述为十年来最大，另有 20 多人在其他涉雪事故中死亡。半岛电视台的一条视频称，据报雪崩发生于 12 月 27 日；记者扎法尔·乔杜里表示，消息迟报以及当局优先撤离游客，可能导致当地居民仍被困（此为记者个人观点，尚未核实）。"
+      ],
+      "readingA": "从「极端天气与偏远地区救援难度」视角看，古雷兹山谷冬季通常因大雪与外界隔绝数月，此次又遭遇十年来最强降雪，人员和直升机都难以进入。印度中央政府、地方当局和军方已投入救援，优先保障救援者安全、逐步打通道路是现实条件下较为可行的做法。",
+      "readingB": "从「预警与灾害响应责任」视角看，如果雪崩确实在 12 月 27 日发生、数日后才广泛见报，就需要检视偏远山区的通信、灾情上报和居民预警机制是否失灵。当地民众要求撤离的抗议，也表明部分居民认为救援和转移安排不足。",
+      "disagree": "核心分歧在于：救援进展缓慢主要是由于极端暴雪和偏远地形造成的客观困难，还是也暴露出当地灾害预警、信息报告及救援资源配置方面可以改进的问题？",
+      "synthesis": "这是本期最严重的新发自然灾害之一。各媒体给出的死亡数字差异较大，后续应以统一的官方统计为准；在天气和交通条件改善前，失踪人员的搜救仍面临很大困难。",
+      "unknown": "最终死亡、失踪和获救人数；雪崩的确切发生时间；全部埋压房屋是否已完成搜寻；幸存居民是否会被转移，以及道路和通信何时恢复。",
+      "confidence": "中（灾情发生地点、严重程度及救援受阻获 BBC、NPR、《纽约时报》、DW、France 24 与半岛电视台一致报道，但伤亡数字和发生时间存在明显分歧）。",
+      "sources": [
+        {
+          "label": "NPR：印度部长称克什米尔雪崩至少造成 65 人死亡",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        },
+        {
+          "label": "BBC：克什米尔村庄遭雪崩掩埋，至少 31 人死亡、数十人失踪",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "France 24：克什米尔雪崩致 65 死，民众抗议要求撤离",
+          "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+        },
+        {
+          "label": "半岛电视台：古雷兹雪崩在发生数日后才被报道",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+      "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "US: Trump signs bill banning Chinese cars until 2042",
+      "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+      "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "US intelligence contradicts Trump's justification for Cuba strikes",
+      "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "US State Department issues rare regional warning for Caribbean after Cuba attack",
+      "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "American Airlines resumes flights over most of Cuban airspace",
+      "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "outlet": "France 24"
+    },
+    {
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "outlet": "NPR"
+    },
+    {
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+      "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+      "outlet": "France 24"
+    },
+    {
+      "title": "UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years",
+      "url": "https://www.france24.com/en/video/20261231-un-mandate-in-lebanon-ends-peacekeeing-forces-to-withdraw-after-nearly-50-years",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "FCC approves second US data centre project in space",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Trump bans U.S. money transfers to Somalia with executive order",
+      "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+      "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "France takes down ID and passport website as a precaution after hacks",
+      "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Virginia is 5th state to declare emergency over cyberattacks",
+      "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+      "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Millions of iPhones may be vulnerable to hackers. Here's what to know.",
+      "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Lula excludes former environment minister from new cabinet",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "US: Trump signs aviation safety bill after deadly midair collision",
+      "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks",
+      "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "What’s next for the global economy in 2027?",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "outlet": "Wired"
+    }
+  ]
+}
