@@ -1,0 +1,557 @@
+{
+  "date": "2027-01-02",
+  "title": "Honewstly 早间简报｜2027-01-02",
+  "windowNote": "自上一期（北京时间 1/1 约 08:05，即 UTC 1/1 00:05）至本期（1/2 约 08:02，UTC 1/2 00:02），约 24 小时，覆盖欧美周五（元旦）及亚太周六早间（默认规格为 6 小时，此处沿用 24 小时窗口以接续上一期）。共抓取 20 个英文主流及科技 RSS 源，全部 20 个返回 HTTP 200（其中 BBC 科技源窗口内 0 条更新），按链接去重后得 262 条头条（过滤促销与益智类后 245 条），并交叉核验 CNBC、卫报、BBC、DW、NPR、CBS、半岛电视台、法国 24 台与 The Verge 等全文报道，以下索引精选 65 条。尽管欧美处于元旦假期，但窗口末段美以突然联合对伊朗发动新一轮大规模空袭并引发伊朗导弹反击，叠加中美 AI 监管同步迈出关键一步、Anthropic 与 Plaud 隐私安全事件、古巴无人机情报与冷战法案争议、俄乌停火结束、加沙元旦空袭及 UNIFIL 启动撤离、刚果（金）人道停火，整体新闻密度高，非清淡日。",
+  "thinDay": false,
+  "vsYesterday": "重大升级：美伊线——昨日仅停留在「特朗普权衡重启打击、尚未作最终决定」，本期美东周五晚间（伊朗周六凌晨）美以已正式联合发动导弹、空袭与无人机打击，爆炸波及德黑兰与马什哈德，伊朗随即发射导弹反击并拉响以色列全国防空警报，且行动距民主党接掌美国国会不足 48 小时。续报：美古线——在昨日情报争议基础上，特朗普签署备忘录要求司法部长评估动用 1954 年《共产党管制法》追究古巴政权支持者，引发强烈违宪质疑；同时美方向国会提交解密情报称古巴高度依赖中国发展无人机，古巴军工负责人则开放遭袭造船厂称无人机纯属防御用途。俄乌线——48 小时跨年停火于周五晚结束，乌全境数分钟内再响导弹警报，乌方统计停火期间 6 名平民死亡、15 人受伤，双方互指违规数千次。中美汽车线——针对昨日特朗普签署《联网汽车安全法》，中国商务部表态将适时反制。克什米尔雪崩——遇难人数由昨日 31–65 人升至至少 72 人（列索引）。新话题：美国纽约州 RAISE 法案与伊利诺伊州 AI 安全法元旦生效，中国公布 81 条《人工智能法》草案遏制失控模型；Anthropic 承认逾两年误将 Claude 聊天标题与位置数据传给第三方反欺诈平台 Sift，Plaud AI 录音硬件披露云端遭黑客入侵；以军元旦空袭加沙致约 20 人死亡，UNIFIL 任期届满启动分阶段撤离黎巴嫩；刚果（金）政府与反政府武装达成一个月人道主义停火以应对已致逾 7,000 人死亡的埃博拉疫情。另将 Google Pixel 11 最高涨价 350 美元、英国能源价格上限飙升 26%、南加州百年罕见风暴迫使玫瑰碗与玫瑰花车游行史上首次延期、哥伦比亚空袭致至少 31 死、2027 强厄尔尼诺推高航运与粮价预警等列入索引。",
+  "stories": [
+    {
+      "id": 1,
+      "tag": "突发升级：美伊战争",
+      "title": "美以联合对伊朗发动新一轮导弹、空袭与无人机打击，伊朗发射导弹反击；行动距民主党接掌美国国会不足 48 小时",
+      "facts": [
+        "美以正式重启大规模打击：美东时间周五（1 月 1 日）晚间、伊朗时间周六凌晨，美国总统特朗普在 Truth Social 宣布，美军对伊朗发动了「现代军事史上罕见」的导弹、空袭与无人机联合打击，并警告若伊朗以任何形式袭击地区能源设施，伊朗能源及其他基础设施与经济将被「同步彻底摧毁」。以色列国防军（IDF）证实参与联合行动，称打击目标涵盖伊朗中部和西部的军事指挥官、导弹发射场与防空系统，旨在削弱伊朗核计划、阻断其重建并进一步削弱伊朗政权。",
+        "伊朗境内多地爆炸与斩首传闻：伊朗国家媒体报道德黑兰、马什哈德及多地传出爆炸声，伊朗随即关闭领空。《卫报》援引以色列当地媒体称，以军战机试图在马什哈德的空袭中刺杀伊朗最高领袖穆杰塔巴·哈梅内伊（Mojtaba Khamenei），但美以官方均未证实这一说法，五角大楼亦拒绝置评。",
+        "伊朗导弹反击与以色列戒备：隶属伊朗伊斯兰革命卫队（IRGC）的塔斯尼姆通讯社称，伊朗武装部队已向美国和以色列目标发射导弹反击。IDF 证实伊朗向以色列发射导弹；以色列时间周六凌晨 1 时许全国拉响防空警报并关闭民用领空、禁止集会，约半小时后特拉维夫和耶路撒冷上空传出多声拦截爆炸。",
+        "美国国内政治与英国表态：此次打击发生在民主党主导的新一届美国国会宣誓就职前不足 48 小时。即将出任众议院民主党领袖的哈基姆·杰弗里斯（Hakeem Jeffries）周五晚在 X 发文承诺，下周初将推进「具有约束力的立法」，以结束这场「鲁莽且代价高昂的自选战争」。英国首相府表示，首相安迪·伯纳姆（Andy Burnham）在打击开始前与特朗普通话，敦促考虑军事行动以外的所有选项；BBC 获悉美军行动未使用英国基地，英国外交部已以预防性安全理由临时撤离驻德黑兰使馆人员。"
+      ],
+      "readingA": "从「先发制人与强硬威慑」视角看，12 月霍尔木兹海峡及周边商船遇袭创开战以来新高、外交谈判长期僵持，美以选择在此时重启大规模打击，既意在实质性瘫痪伊朗导弹与核重建能力、以「摧毁伊朗基建」的红线震慑其报复地区能源设施，也是在民主党国会正式就职并可能立法掣肘前争取战略主动。",
+      "readingB": "从「政治时机与全面失控」视角看，就在周四特朗普仍公开称「暂无迫在眉睫的计划」，不到 24 小时却在国会易手前夕仓促发动重击，不仅引发绕开国会制约的宪政与政治争议，而且伊朗已在数十分钟内向以色列发射导弹反击；若传闻中的最高领袖遇袭属实或能源设施遇袭，中东冲突与全球油气冲击可能彻底失控。",
+      "disagree": "核心分歧在于：这场抢在民主党国会就职前发动的美以联合重击，究竟能够有效削弱伊朗军事与核能力并迫使其克制，还是会引爆更猛烈的伊朗及地区代理人报复，并触发美国国内围绕战争权力的剧烈宪政冲突？",
+      "synthesis": "美伊冲突已从昨日的「研议阶段」骤然跨入新一轮实质交火。目前双方均已动用导弹互袭，短期焦点一是伊朗境内真实战损及最高领袖安危、二是霍尔木兹海峡及地区油气设施是否遭波及、三是下周宣誓就职的民主党国会能否实质约束白宫的战争权限。",
+      "unknown": "美以首轮打击的具体战果与人员伤亡；以色列媒体关于「在马什哈德试图刺杀穆杰塔巴·哈梅内伊」的报道是否属实；伊朗反击导弹是否造成以色列或美军基地人员伤亡与损失；中东能源设施及霍尔木兹海峡航运后续是否遭袭；周一开始的全球能源与金融市场反应。",
+      "confidence": "高（美以联合发动打击、特朗普声明、IDF 公告、伊朗反击与以色列拉响警报及爆炸声均获 CNBC、卫报、DW、NPR、BBC、CBS 多方交叉证实；关于刺杀最高领袖的细节目前仅见以媒转述，未获官方证实）。",
+      "sources": [
+        {
+          "label": "CNBC：特朗普称美军对伊朗发动空袭并警告勿袭地区能源",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        },
+        {
+          "label": "The Guardian：美以对伊朗发动空袭，德黑兰与马什哈德传出爆炸",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "label": "DW：美以重启对伊打击，伊朗发射导弹反击，杰弗里斯誓言立法止战",
+          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "label": "NPR：美以发动新一轮对伊打击，特拉维夫上空传出拦截巨响",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "label": "BBC：英国首相伯纳姆通话敦促寻找军事替代方案，英撤离驻伊使馆人员",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "CBS News：以军证实联合打击伊朗军事指挥官、导弹场与防空系统",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "AI 全球监管",
+      "title": "美国纽约州 RAISE 法案与伊利诺伊州 AI 安全法元旦生效；中国公布 81 条《人工智能法》草案遏制失控模型",
+      "facts": [
+        "美国两大州级 AI 安全法 1 月 1 日生效：据 CNBC 报道，纽约州《负责任人工智能安全与教育法案》（RAISE Act）于周五正式生效。Anthropic、Google、Meta、Microsoft、OpenAI 及 SpaceX Super Intelligence（原 xAI）六大前沿模型开发商已向纽约州金融服务部下属数字创新与治理办公室（DIGIT）注册受管。法案要求企业在发现重大安全事故后 72 小时内上报（远严于加州现行的 15 天期限）；若涉及迫在眉睫的人身物理危险，纽约州、伊利诺伊州与加州均要求 24 小时内通报公共安全部门。伊利诺伊州同期生效的类似法案还要求在 2028 年前落实强制第三方审计与公开风险缓解计划。",
+        "头部 AI 实验室立场分化与博弈：CNBC 指出，OpenAI 与 Anthropic 虽持续呼吁联邦统一立法，但均公开支持纽约州 RAISE 法案作为过渡方案；Anthropic 联合创始人 Jack Clark 曾在 2025 年 6 月法案初过时批评其定义宽泛、合规困难，但公司最终在州长 Kathy Hochul 于 2025 年 12 月签署时转为支持。",
+        "中国发布 81 条《人工智能法》草案：据《卫报》报道，中国在跨年夜（12 月 31 日）公布 81 条《人工智能法》草案，明确针对 AI 脱离人类控制、操纵人类、扩散生物与核武器以及发动自主网络攻击等极端风险，赋予监管机构在重大安全事故中中断系统、切断用户访问甚至销毁失控模型的权力，并可开展现场检查、技术测试与对企业和个人罚款。草案适用于所有在华提供或使用的 AI 系统。",
+        "中美安全协作预期与短板争议：《卫报》指出，特朗普此前以「中国未设护栏」为由反对美国联邦 AI 限制，并在 12 月 G20 峰会上称「如果他们设护栏，我们也设」。前特朗普政府 AI 顾问、现任 OpenAI 战略未来负责人 Dean Ball 表示，中国此举打破了「中国放任自流」的假设，为美中跨境安全协调创造契机。不过草案未纳入 22 国 9 月联署信呼吁的「部署前强制独立第三方测试」，而是主要依赖企业对自身防护有效性的「自我评估」。"
+      ],
+      "readingA": "从「全球护栏趋同」视角看，美中几乎在同一时间节点将前沿 AI 极端风险纳入硬性法律框架：美国州级立法把事故披露压缩至 72 小时，中国草案明确赋予政府关停失控模型的法定权限，既倒逼头部实验室提升安全透明度，也削弱了「对手不监管所以我方不能监管」的博弈借口，为中美对话建立共同底线创造了条件。",
+      "readingB": "从「执行缺口与碎片化风险」视角看，美国缺乏联邦统一标准，州级规则林立可能推高合规成本且执行力度不一；中国草案虽写明严厉应急权力，却避开了强制独立第三方上线前评估、仍以企业自评为主。在美中 AI 竞争白热化的现实下，纸面立法能否真正落地并在跨国层面互信核验仍高度存疑。",
+      "disagree": "核心分歧在于：纽约/伊利诺伊州新法与中国 81 条草案的同步落地，是全球前沿 AI 走向实质性安全协作的转折点，还是在缺乏强制独立评测与美中互信机制下的「各自筑墙」？",
+      "synthesis": "2027 年首日成为全球 AI 治理的分水岭：前沿模型已从行业自律步入法定事故报告与应急关停时代。接下来的关键观察点是白宫与新一届民主党国会是否会借中国立法契机重启联邦 AI 安全法案，以及中国草案在征求意见阶段是否补强独立评测条款。",
+      "unknown": "六大 AI 公司在纽约州 RAISE 法案下首次提交 72 小时安全报告的触发门槛与公开程度；白宫是否会回应中国《人工智能法》草案并重启中美 AI 安全对话；中国草案最终定稿时间及是否会加入强制第三方上线前测试。",
+      "confidence": "高（纽约州 DIGIT 注册名单、法案生效日期与条款来自 CNBC 直接报道；中国 81 条草案内容与 Dean Ball、特朗普 G20 表态来自《卫报》报道，但中国草案全文细节尚未经中文官方文本逐条核对）。",
+      "sources": [
+        {
+          "label": "CNBC：纽约州 RAISE 法案与伊利诺伊州 AI 安全法元旦生效，六大 AI 巨头受管",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        },
+        {
+          "label": "The Guardian：中国公布 81 条 AI 法案草案遏制失控模型，引发中美安全协议预期",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tag": "AI 隐私与安全",
+      "title": "Anthropic 承认逾两年误将 Claude 聊天标题与位置数据传给第三方反欺诈平台 Sift；AI 录音硬件 Plaud 披露云端遭黑客入侵",
+      "facts": [
+        "Anthropic 数据外传长达两年半：据 The Verge 报道，Anthropic 周五发布更新承认，自 2024 年 6 月至 2026 年 12 月期间，「无意中」将来自 Claude 网页版和桌面端所有订阅方案用户的聊天、项目与 Artifact 标题发送至第三方反欺诈平台 Sift，且 2026 年部分时段同样波及桌面端 Claude Code 与网页/桌面端 Claude Duet。Anthropic 承认，聊天标题虽常由模型自动生成摘要，但也可能「逐字引用用户提示词」；此外公司还发送了包含预填提示词的网页地址，且 Claude 移动端在 2025 年 9 月至 2026 年 7 月间可能向 Sift 分享了用户授权的位置信息。",
+        "此前连续下架设备采集模块：此次坦白发生前数日，Anthropic 刚刚因用户质疑，从 Claude 桌面应用中移除了在后台收集设备信息的「Umber Finch」与「Glistening Summit」两个模块。Anthropic 称正与 Sift 合作删除相关数据，且 Sift 保证未用于模型训练；首席技术官 Rahul Patil 在 X 上承认团队在反欺诈与隐私方面「犯了错」，承诺发布隐私原则并全面审计供应商关系与数据采集实践。",
+        "Plaud AI 录音硬件云端遭入侵：同日据 The Verge 报道，拥有逾 300 万全球用户、累计销售额据称突破 5 亿美元的头部独立 AI 录音笔/耳机品牌 Plaud 披露，公司于 12 月 15 日发现一起网络安全事件，未经授权的攻击者访问了其 AWS 云存储中「部分客户的录音、转写文本与 AI 摘要」。",
+        "披露透明度不足与「被动录音」隐患：Plaud 拒绝向 The Verge 透露受影响用户数量、泄露文件规模、黑客潜伏时长及数据去向，仅表示已切断未授权访问、报警并聘请独立安全专家确认 AWS 云端已修复，将直接通知受影响用户并提供 90 天免费服务。报道指出，这类随身 AI 录音设备的核心隐私痛点在于，被录进音频的第三方对话者往往既不知情也无法获得通知或补救。"
+      ],
+      "readingA": "从「安全工程与信任修复」视角看，两起事件暴露的是 AI 产品高速扩张期普遍存在的「反欺诈/云存储过度收集与权限失控」工程失误；Anthropic 公开承认错误、下架争议模块并承诺审计供应商，Plaud 切断 AWS 漏洞并通知受影响用户，说明随着监管收紧与社区监督增强，厂商已难以掩盖数据治理短板。",
+      "readingB": "从「结构性隐私危机」视角看，标榜「安全优先」的 Anthropic 竟在两年多里把可能含原文提示词的标题与位置数据持续发往第三方，而 Plaud 至今隐瞒受影响人数且无法保护被录制的非用户群体。这表明当 AI 助手与随身录音硬件深度介入工作与私人对话时，现有的企业自律与事后致歉已远不足以防范敏感信息外泄。",
+      "disagree": "核心分歧在于：这两起事件属于 AI 行业成长期可通过审计与工程整改解决的合规疏漏，还是揭示了云端 AI 交互与全天候录音硬件难以根治的结构性隐私风险？",
+      "synthesis": "新年伊始，软件端（Claude）与硬件端（Plaud）同时曝出隐私与安全事故，精准击中企业与个人用户采用 AI 工具时的最大顾虑。两家公司后续是否公开完整审计结果、明确受影响规模，以及会否招致监管调查或集体诉讼，将直接检验 AI 行业的隐私问责底线。",
+      "unknown": "Anthropic 误传给 Sift 的具体用户与记录规模，以及 Sift 删除数据的独立验证情况；Plaud 此次 AWS 入侵究竟波及多少客户与录音文件、黑客访问持续了多久以及数据是否已被下载或勒索；两起事件是否会触发美国或欧盟隐私监管机构调查。",
+      "confidence": "高（两起事件均来自 The Verge 对 Anthropic 官方更新、CTO Rahul Patil 公开帖文及 Plaud 官方支持页面与发言人回应的直接报道）。",
+      "sources": [
+        {
+          "label": "The Verge：Anthropic 承认逾两年误将 Claude 聊天标题与位置数据发送给 Sift",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "label": "The Verge：Plaud 披露黑客可能访问了用户私密录音、转写文本与 AI 摘要",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tag": "续报：古巴局势与美国内政",
+      "title": "特朗普下令评估动用 1954 年《共产党管制法》追究古巴政权支持者；美解密情报称古巴依赖中国发展无人机，古方坚称系防御用途",
+      "facts": [
+        "特朗普重启冷战反共法案引发舆论风暴：据《卫报》报道，特朗普周四签署总统备忘录，援引 1954 年艾森豪威尔时期通过的《共产党管制法》（Communist Control Act），指示司法部长托德·布兰奇（Todd Blanche）会同其他官员「确定是否可对与古巴共产主义政权有关的个人和组织追究该法项下的法律责任」。该法针对企图推翻美国政府的共产党关联人员，最高可判 5 年监禁，但在过去 70 年因屡遭法院限制极少启用。备忘录未点名美国民主社会主义者（DSA），但发布于 DSA 谴责美军周一空袭古巴船厂之后；与白宫关系密切的保守派律师 Mike Davis 据报称该法可适用于 DSA（该组织下周将有 5 名成员宣誓就任国会议员，纽约市长 Zohran Mamdani 亦为其成员）。多名言论自由与法律专家抨击此举「表面即违宪」、违反第一修正案。",
+        "美方向国会提交解密情报：针对外界对周一空袭哈瓦那海军造船厂正当性的质疑，美国情报官员周五向国会情报委员会提交了一份新解密的评估信函。据半岛电视台与 BBC 援引该信函报道，美方称古巴至少自 2019 年起发展无人系统、自 2024 年起测试并生产无人潜航器，测试过可改装用于单向攻击的系统，且古巴与尼加拉瓜均「高度依赖中国」获取无人机技术，并可能向俄罗斯等寻求特种部件与技术支持。评估称北京可能将向古巴输送无人机零部件视为「低风险」支持手段。",
+        "情报评估未指认「迫在眉睫威胁」：半岛电视台援引美联社报道指出，尽管该信函警告古巴若感到政权稳定受威胁可能采取危及「美国人员、利益与财产」的措施，但美国情报机构在特朗普下令空袭前并未认定古巴构成「迫在眉睫的威胁」。信函还推测，古巴 2026 年初紧急向某未具名国家求购无人机，可能部分源于美军此前抓捕委内瑞拉总统马杜罗引发的危机感。",
+        "古巴开放遭袭现场坚称防御用途：周五古巴方面组织媒体参观遭美军轰炸的哈瓦那格拉玛（Granma）军工综合体。据 BBC 与半岛电视台报道，该综合体负责人拉萨罗·埃尔南德斯（Lazaro Hernandez Gomez）证实一栋被毁建筑确系无人机生产设施，曾存放最多 30 架空中无人机与 50 艘水面无人艇，但坚称这些装备「绝不具备进攻性」、纯属防御用途；古巴总统迪亚斯-卡内尔痛斥美方关于进攻性武器的说法「彻头彻尾是诽谤与谎言」。"
+      ],
+      "readingA": "从「遏制对手渗透与提前消弭威胁」视角看，解密情报证实古巴确在借助中国等对手技术加速研发可改装为单向攻击的无人系统与潜航器，美方在哈瓦那能力成熟前实施打击并动用既有法律排查国内与古巴政权串通的势力，意在防止美国后院出现类似伊朗代理人的非对称威胁。",
+      "readingB": "从「事后拼凑理由与打压国内异见」视角看，即便是美方刚解密的情报也未认定古巴在空袭前构成迫在眉睫的威胁，而动用 70 年来几乎闲置、屡被法院限制的 1954 年反共法案剑指批评空袭的左翼组织与国会议员，本质上是借对外军事行动制造寒蝉效应、打压国内政治反对派。",
+      "disagree": "核心分歧在于：白宫解密古巴无人机情报并援引《共产党管制法》，是对真实国家安全与渗透威胁的必要回应，还是为空袭合理性补课并借机打击国内批评者的政治操作？",
+      "synthesis": "美古危机已迅速从单一军事打击外溢为双重博弈：对外，美方首次在官方解密文件中将古巴无人机能力直接与中国零部件供应挂钩，而古巴虽承认生产无人机却坚持防御属性；对内，重提 1954 年反共法案将把白宫与下周宣誓就职的民主党国会及左翼阵营推向正面司法与宪政对抗。",
+      "unknown": "司法部是否会真正依据《共产党管制法》对具体个人或组织启动调查或起诉，以及联邦法院会如何裁定其合宪性；中国官方对美方解密情报中关于无人机零部件供应指控的回应；古巴在遭袭后是否会调整其无人系统研发或寻求外部安全援助。",
+      "confidence": "高（特朗普备忘录文本与法律界反应来自《卫报》两篇详细报道；解密情报信函内容与古巴军工负责人现场表态获 BBC 与半岛电视台交叉印证）。",
+      "sources": [
+        {
+          "label": "The Guardian：特朗普援引 1954 年反共法案剑指古巴政权支持者",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        },
+        {
+          "label": "The Guardian：重提冷战反共法引发强烈抗议，DSA 成员将宣誓就任国会议员",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction"
+        },
+        {
+          "label": "Al Jazeera：美解密情报称古巴高度依赖中国发展无人机，但空袭前未见迫在眉睫威胁",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
+        },
+        {
+          "label": "BBC：古巴开放遭袭哈瓦那船厂，称存放的 80 套无人机艇均为防御用途",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tag": "续报：俄乌战争",
+      "title": "俄乌 48 小时跨年停火结束、乌全境迅速响起导弹警报；乌称停火期间 6 名平民死亡，双方互指违规数千次",
+      "facts": [
+        "停火刚结束即拉响导弹警报：由美国斡旋的俄乌 48 小时跨年停火于格林尼治时间周五（1 月 1 日）21:01（基辅时间 23:01）正式到期。据半岛电视台与法国 24 台报道，停火到期前后数分钟内，基辅及乌克兰北部和中部多地即发布导弹预警并响起防空警报（法新社驻基辅记者称首轮警报数分钟后解除）。此前 12 月首轮 48 小时圣诞停火结束一小时后，俄军曾向基辅发射弹道导弹致 1 死逾十伤，令外界高度担忧大规模空袭迅速重启。",
+        "乌方报告 6 名平民身亡：据 BBC 与半岛电视台报道，乌克兰军方称停火期间俄方违规袭击共造成 6 名平民死亡、15 人受伤（高于前一日半程时的 3 死 11 伤）；哈尔科夫市长称当地一名 16 岁少年在无人机袭击中遇难、另有两人受伤。",
+        "双方互指违规数千次，但大城市获短暂喘息：乌军总参谋部指控俄军在停火期间违规逾 5,000 次，包括逾 4,600 次无人机袭击与 761 至 990 次炮击，且到期前 24 小时前线仍记录到 44 起战斗接触；俄罗斯方面亦反指乌方违规，指控次数从最初的 420 次上调至 4,007 次。不过 BBC 与法国 24 台均指出，停火期间未见针对后方城市的大规模远程空袭，基辅民众罕见度过了两个没有空袭警报和导弹来袭的跨年夜，多地电力供应亦借机部分恢复。",
+        "第三轮假日停火定于东正教圣诞节：此次跨年停火是美国斡旋的三轮假日停火中的第二轮；各方原定于 1 月 5–7 日或 6–8 日（东正教圣诞节期间，半岛电视台与 BBC/法媒所报起止日略有出入）实施第三轮 48 小时停火。"
+      ],
+      "readingA": "从「有限缓和与试探外交」视角看，尽管前线摩擦与无人机袭扰不断，但双方在 48 小时内均避免了针对后方城市与能源枢纽的大规模导弹空袭，并同步推进了换俘，证明美方斡旋的阶段性停火机制仍具一定约束力，可为东正教圣诞停火及更长期的谈判积累操作经验。",
+      "readingB": "从「脆弱停火与战术休整」视角看，停火期间仍有 6 名平民丧生、数千次无人机与炮击违规，且停火一结束防空警报便立刻响起，说明双方根本缺乏互信与停战意愿；短暂停火更多被用于前线补给、抢修电网与重整兵力，难以转化为实质和平。",
+      "disagree": "核心分歧在于：这种「前线低烈度交火不断、但大城市免于大规模空袭」的脆弱停火，是迈向全面停战的可行垫脚石，还是仅仅给了双方重新装弹的战术喘息？",
+      "synthesis": "跨年停火呈现出「后方基本平静、前线摩擦依旧」的割裂状态。随着停火到期与警报重响，未来 48 小时内俄军是否像圣诞停火后那样立即发动大规模导弹报复，将直接决定下周东正教圣诞节第三轮停火及计划中的 500 对 500 换俘能否如期落地。",
+      "unknown": "停火到期后当夜及周六白天乌克兰全境是否实际遭到俄军导弹或大规模无人机打击；俄方关于乌军违规 4,007 次的具体伤亡或战损明细；下周东正教圣诞停火（1 月 5–7 日或 6–8 日）的具体生效时刻及能否按期执行。",
+      "confidence": "高（停火到期时间、导弹警报、乌方 6 死 15 伤及双方互指违规数千次获半岛电视台、BBC、法国 24 台三方交叉证实；各媒体对前线炮击次数和第三轮停火确切起止日期存在细微差异，已如实并列）。",
+      "sources": [
+        {
+          "label": "Al Jazeera：跨年停火刚结束，乌克兰多地拉响导弹警报",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "label": "BBC：基辅称跨年停火期间俄方袭击致 6 名平民死亡，双方互指违规逾四千次",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "France 24：脆弱的跨年停火结束，俄乌互指大规模违规但未现重大空袭",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tag": "中东多线：加沙与黎巴嫩",
+      "title": "元旦以军空袭加沙致约 20 名巴勒斯坦人死亡；驻黎巴嫩联合国维和部队（UNIFIL）在任期结束后启动分阶段撤离",
+      "facts": [
+        "加沙元旦再遭致命空袭：据 BBC 援引加沙医疗部门及目击者报道，2027 年元旦当天以色列对加沙地带发动空袭和炮击，造成 20 名巴勒斯坦人死亡（《纽约时报》与法国 24 台稍早报道至少 18 死），其中加沙中部 10 人、北部 8 人、南部 2 人。在加沙城，一户民宅在跨年后数分钟遭以军炮击，导致一家七口丧生，包括两名 5 岁和 14 岁儿童及一名 37 岁女性。",
+        "以军与哈马斯各执一词：以色列军方称，此次行动在加沙多地精准打击了逾五名武装分子，确认打死 5 名哈马斯军事翼成员，包括一名据称在 2023 年 10 月 7 日潜入以色列的狙击手。BBC 指出，自以色列新任总理加迪·埃森科特（Gadi Eisenkot）誓言终结哈马斯在加沙统治并上任以来，以军几乎每日发动袭击，已致数十名巴勒斯坦人死亡；哈马斯则指责以色列借停火为掩护持续袭击平民。",
+        "UNIFIL 结束 48 年任期启动撤离：在黎巴嫩方向，据半岛电视台与 DW 报道，自 1978 年起在黎以边境充当缓冲的联合国驻黎巴嫩临时部队（UNIFIL，现有约 7,500 名人员）在 2026 年 12 月 31 日任期届满后，于周五宣布启动「安全有序的分阶段缩编与撤离」，预计 2027 年底前完成。",
+        "过渡安排与边境紧张：为避免骤然撤离引发安全真空，UNIFIL 获授权在 2027 年撤离过渡期内继续执行四项有限任务：协助黎巴嫩政府军排雷、支持黎巴嫩海军、向安理会报送信息以及维持黎以两军联络机制。DW 指出，以色列和美国一直力主 UNIFIL 撤出，法国则主张保留部分职能；撤离启动之际，以军仍持续对黎巴嫩境内目标发动打击（包括 12 月 30 日空袭黎北部据称属于真主党的武器运输），黎巴嫩总统约瑟夫·奥恩称之为「危险升级」，《纽约时报》另报真主党抗议活动致 24 名黎安全人员受伤。"
+      ],
+      "readingA": "从「安全重塑与去武装化」视角看，以方认为哈马斯与真主党仍在利用停火间隙重组武装，因此必须通过持续定点清除遏制威胁；同时美以认为驻扎近半个世纪的 UNIFIL 未能真正阻止真主党在黎南扩军，有序撤离并将防务移交黎巴嫩正规军才是打破僵局的必要步骤。",
+      "readingB": "从「人道恶化与缓冲真空」视角看，元旦加沙空袭再次波及整户平民与儿童，显示所谓停火在地面上几近名存实亡；而就在美以与伊朗全面重启交火的敏感时刻，UNIFIL 撤离意味着黎以边境延续 48 年的国际观察与缓冲机制正式退场，一旦黎巴嫩军队无力填补真空，黎南极易再度爆发全面战事。",
+      "disagree": "核心分歧在于：以军在加沙与黎巴嫩的持续军事施压叠加 UNIFIL 撤出，究竟能迫使哈马斯与真主党去武装并由黎正规军接管秩序，还是会彻底瓦解边境缓冲、在美伊新战事背景下引爆更广泛的黎以与加沙人道灾难？",
+      "synthesis": "加沙的元旦伤亡与 UNIFIL 启动撤离，共同指向中东多条战线在 2027 年开局便进入「低约束、高摩擦」阶段。随着美以当晚重启对伊朗大规模空袭、IDF 明确表示正严密监视黎巴嫩真主党动向，黎以边境在失去 UNIFIL 完整授权后的首轮安全考验可能比预期来得更快。",
+      "unknown": "在美以重启对伊朗空袭后，真主党是否会从黎巴嫩南部对以色列发动大规模报复，从而打乱 UNIFIL 的有序撤离计划；加沙空袭中平民与武装分子的实际比例（缺乏独立现场核查）；黎巴嫩政府军能否获得足够装备与政治授权以在 2027 年底前全面接管黎南防务。",
+      "confidence": "高（加沙元旦空袭伤亡与以军声明来自 BBC 及《纽约时报》/法媒交叉报道，但双方对平民与武装分子身份的说法无法独立核实；UNIFIL 撤离时间表与四项过渡任务来自官方声明并获半岛电视台、DW 证实）。",
+      "sources": [
+        {
+          "label": "BBC：元旦以军袭击加沙致 20 名巴勒斯坦人死亡，含一家七口",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "label": "Al Jazeera：任期届满后联合国驻黎维和部队 UNIFIL 启动分阶段撤离",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+        },
+        {
+          "label": "DW：安全局势紧张背景下，7,500 名 UNIFIL 维和人员启动撤离黎巴嫩",
+          "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tag": "非洲冲突与公共卫生",
+      "title": "刚果（金）政府与反政府武装联盟达成一个月「人道主义停火」，以应对已致逾 7,000 人死亡的埃博拉疫情",
+      "facts": [
+        "一个月人道主义停火生效：据《卫报》与法国 24 台报道，刚果民主共和国（刚果（金））政府与反政府武装联盟「国家重建阵线」（FRN）周四晚间正式生效一项为期一个月的「人道主义暂停」停火协议，覆盖资源丰富的东部北基伍省与南基伍省。该协议由美国、卡塔尔、瑞士以及代表非洲联盟的多哥共同斡旋达成。",
+        "冲突背景与武装联盟重组：《卫报》介绍，在邻国卢旺达支持下，反政府武装于 2025 年初占领了刚果（金）东部两座最大城市，战乱已迫使超过 500 万人流离失所。FRN 于 2026 年 10 月宣布成立，由前总统约瑟夫·卡比拉（Joseph Kabila）领导，整合了 M23 武装与刚果河联盟（AFC）等约十余支反政府派别。",
+        "埃博拉疫情严峻亟需通道：停火最紧迫的动因是失控的公共卫生危机。据《卫报》援引数据，自去年 5 月宣布爆发埃博拉疫情以来，当地已累计确诊 14,324 例、死亡超过 7,000 人。尽管多数病例位于更北部的伊图里省，但近三分之一集中在战火频仍的北基伍省；救援机构此前警告，持续交火令疫苗接种、病例追踪与医疗援助极难推进。",
+        "停火条款：联合声明称，各方同意在所有受影响地区便利人道主义准入以及人员与物资的自由流动，在人道暂停期间，各方及其盟友将在所有活跃战线上停止敌对行动。"
+      ],
+      "readingA": "从「人道窗口与外交破冰」视角看，超过 7,000 人死于埃博拉的严峻现实迫使交战各方暂时搁置分歧，美、卡、瑞、非盟四方联手促成全战线停火，不仅为卫生机构在北基伍省阻断疫情传播争取了宝贵的 30 天黄金窗口，也可能为后续更广泛的政治谈判建立初步互信。",
+      "readingB": "从「履约脆弱与治标不治本」视角看，刚果（金）东部此前多次停火协议均迅速破裂，反政府联盟内部派系林立且牵涉卢旺达等地缘利益与矿产控制权。一个月的人道暂停并未触及领土控制、外国介入与政权归属等核心矛盾，若缺乏强力第三方监督，疫情尚未受控前战火便可能重燃。",
+      "disagree": "核心分歧在于：这份由疫情危机倒逼出的一月停火，究竟能否在地面得到切实遵守并有效遏制北基伍省的埃博拉传播，还是会像过往协议一样沦为短暂喘息？",
+      "synthesis": "当武装冲突与高致死率传染病叠加，人道主义停火成为各方共同承受最小代价的罕见交集。未来两周医疗队能否真正安全进入北基伍省高发区、以及前线是否出现大规模违约，将是检验该协议成色的直接试金石。",
+      "unknown": "停火协议是否配套了独立的国际监督与违约问责机制；卢旺达方面对此次停火的实际配合程度；世卫组织与无国界医生等机构在北基伍省开展大规模防疫所需的疫苗、防护物资与资金是否到位；一个月期满后是否会延长停火。",
+      "confidence": "中高（停火协议生效、斡旋方、北基伍/南基伍覆盖范围与 14,324 例确诊/逾 7,000 人死亡数据获《卫报》详细报道，停火消息亦获法国 24 台独立印证；战地实际执行情况尚待后续观察）。",
+      "sources": [
+        {
+          "label": "The Guardian：刚果（金）政府与反政府武装达成一个月人道主义停火以遏制埃博拉疫情",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+        },
+        {
+          "label": "France 24：刚果（金）与卢旺达支持的反政府武装联盟达成一月停火",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+        }
+      ]
+    }
+  ],
+  "index": [
+    {
+      "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "US, Israel launch new strikes on Iran",
+      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "outlet": "NPR"
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Inside the lobbying war over the US AI laws",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "outlet": "The Verge"
+    },
+    {
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
+      "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "outlet": "TechCrunch"
+    },
+    {
+      "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
+      "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "outlet": "Ars Technica"
+    },
+    {
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Cuba relying on China to develop drones, US intel assessment claims",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
+      "url": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
+      "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
+      "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
+      "outlet": "ABC News"
+    },
+    {
+      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "8 injured in NYC truck explosion; mayor says blast appears accidental",
+      "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+      "outlet": "France 24"
+    },
+    {
+      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+      "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "outlet": "France 24"
+    },
+    {
+      "title": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+      "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+      "outlet": "CBS News"
+    },
+    {
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+      "outlet": "The Guardian"
+    },
+    {
+      "title": "Macron delivers his final New Year's address ahead of departure this spring",
+      "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+      "outlet": "France 24"
+    },
+    {
+      "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+      "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+      "outlet": "France 24"
+    },
+    {
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "outlet": "BBC"
+    },
+    {
+      "title": "Storm Eric disrupts New Year travel, cuts power across France",
+      "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "outlet": "CNBC"
+    },
+    {
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "outlet": "Al Jazeera"
+    },
+    {
+      "title": "Can Japan break China's grip on rare earths?",
+      "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+      "outlet": "DW"
+    },
+    {
+      "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+      "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+      "outlet": "The New York Times"
+    },
+    {
+      "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+      "outlet": "The New York Times"
+    }
+  ]
+}
